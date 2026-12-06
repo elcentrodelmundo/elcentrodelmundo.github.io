@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¿Ganamos más o gastamos más? · El Centro del Mundo</title>
+<meta name="description" content="Ingresos y gastos del sector público del Ecuador por periodo presidencial, 2000–2026, con el crecimiento del PIB de cada gobierno. Por Freddy Ortega.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../revista/estilo.css?v=12">
+<style>
+.art{max-width:860px;margin:0 auto;padding:34px max(4vw,16px) 0}
+.lede{font-size:19px;line-height:1.7;margin:28px 0 0}
+.lede2{font-size:19px;line-height:1.7;margin:18px 0 0}
+.lede::first-letter{float:left;font:700 64px/.85 "Oswald",sans-serif;color:var(--cobre);margin:6px 10px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:30px 0 0}
+.kpis div{background:#fff;padding:16px}
+.kpis b{display:block;font:700 clamp(28px,4vw,36px)/1.1 "Oswald",sans-serif;color:var(--azul);white-space:nowrap}
+.kpis small{color:var(--mut);font:400 13px/1.4 "Inter",sans-serif}
+.ilu img{display:block;width:100%;height:auto}
+.ilu figcaption{font:400 13px "Inter",sans-serif;color:var(--mut);padding-top:8px}
+.heroc{margin:26px 0 0;padding:16px 14px 10px;background:var(--suave);border:1px solid var(--line)}
+.heroc .t{font:700 15px "Inter",sans-serif;margin:0 0 4px}
+.fig{position:relative;min-height:340px}.fig canvas{position:absolute;inset:0;width:100%;height:100%}
+.blk{max-width:1100px;margin:0 auto;padding:44px max(4vw,16px) 0}
+.blk.gris{background:var(--suave);max-width:none;padding-bottom:40px;margin-top:44px}
+.blk.gris>.in{max-width:1100px;margin:0 auto}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.lg{display:flex;flex-wrap:wrap;gap:12px;font:400 13px "Inter",sans-serif;color:var(--mut);margin:8px 0}.lg i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.pc{background:#fff;border:1px solid var(--line);padding:16px 16px 14px;font:400 14px/1.5 "Inter",sans-serif}
+.pc h3{font:700 22px/1.1 "Oswald",sans-serif;text-transform:uppercase;margin:0}
+.pc .per{color:var(--mut);font-size:13px;margin:4px 0 10px}
+.pc dl{display:grid;grid-template-columns:auto auto;gap:4px 12px;margin:10px 0 0}
+.pc dt{color:var(--mut)}.pc dd{margin:0;text-align:right;font-weight:600;white-space:nowrap}
+.sem{display:flex;align-items:center;gap:10px;margin-top:4px}
+.sem .bar{flex:1;height:10px;background:#eef0e2;border-radius:5px;position:relative;overflow:hidden}
+.sem .bar span{position:absolute;inset:0 auto 0 0;border-radius:5px}
+.tag{font:700 12px "Inter",sans-serif;padding:3px 8px;border-radius:4px;white-space:nowrap}
+.tag.good{background:#e3f3d6;color:#2c5c0a}.tag.warn{background:#fbeec7;color:#6b4a00}.tag.crit{background:#f8dcd2;color:#7a2a12}
+.txt2 p,.txt2{font:400 17px/1.7 "Source Serif 4",Georgia,serif;max-width:76ch;margin:0 0 14px}
+.lect{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}.lect>div{border-left:4px solid #c7d40d;padding:4px 0 4px 14px}.lect h3{font:700 18px/1.2 "Oswald",sans-serif;text-transform:uppercase;margin:0 0 6px}.lect p{font:400 15px/1.6 "Inter",sans-serif;margin:0;color:#33403a}
+.met{font:400 14px/1.6 "Inter",sans-serif;color:var(--mut);max-width:72ch}
+.cta{display:inline-block;margin-top:14px;padding:12px 18px;background:var(--grad);border:1px solid #d5dc7a;border-radius:6px;font:600 15px "Inter",sans-serif;text-decoration:none;color:var(--ink)}
+.coment{max-width:860px;margin:40px auto 0;padding:28px max(4vw,16px) 0;border-top:1px solid var(--line)}
+.fuentes{max-width:1100px;margin:40px auto 0;padding:0 max(4vw,16px)}
+.flinks{list-style:none;padding:0;margin:10px 0 16px;display:grid;gap:8px}.flinks li{padding:10px 14px;border-left:4px solid #c7d40d;background:var(--suave)}.flinks a{font-weight:600;color:var(--ink);text-decoration:none}.flinks a:hover{text-decoration:underline}.flinks span{display:block;font-size:13px;color:var(--mut)}
+.volver{display:inline-block;margin-top:14px;font:600 15px "Inter",sans-serif;color:var(--cobre);text-decoration:none}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0 0;font:500 14px "Inter",sans-serif}.share>span:first-child{color:var(--mut)}.share a,.share button{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font:600 13px "Inter",sans-serif;cursor:pointer}.share a:hover,.share button:hover{border-color:var(--ink)}.share .ok{color:#3f4c0a;font-size:13px}
+</style>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+window.OneSignalDeferred=window.OneSignalDeferred||[];
+OneSignalDeferred.push(async function(OneSignal){
+  await OneSignal.init({appId:"ecaeba86-72ee-4277-9803-f3d34081e9bc",serviceWorkerPath:"OneSignalSDKWorker.js",serviceWorkerParam:{scope:"/"},notifyButton:{enable:false}});
+  const b=document.getElementById('bell');if(!b)return;
+  const upd=()=>{const on=OneSignal.Notifications.permission&&OneSignal.User.PushSubscription.optedIn;b.querySelector('.tx').textContent=on?'Avisos activados':'Recibir avisos';b.classList.toggle('on',!!on);};
+  upd();OneSignal.Notifications.addEventListener('permissionChange',upd);OneSignal.User.PushSubscription.addEventListener('change',upd);
+  b.onclick=async()=>{if(OneSignal.Notifications.permission){await OneSignal.User.PushSubscription.optIn();}else{await OneSignal.Notifications.requestPermission();}upd();};
+});
+</script>
+<style>
+.mast{background:radial-gradient(circle at 94% 55%,rgba(199,212,13,.38),rgba(219,227,100,.12) 18%,transparent 34%),#fff}
+.bell{--x:50%;--y:50%;position:relative;overflow:hidden;isolation:isolate;margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;cursor:pointer;white-space:nowrap;
+font:600 14px "Inter",system-ui,sans-serif;color:#1b2016;-webkit-tap-highlight-color:transparent;
+background:linear-gradient(135deg,rgba(255,255,255,.62),rgba(255,255,255,.16) 55%,rgba(199,212,13,.22));
+-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);
+border:1px solid rgba(255,255,255,.75);
+box-shadow:inset 0 1px 1px rgba(255,255,255,.95),inset 0 -3px 8px rgba(122,135,0,.18),inset 0 0 0 1px rgba(170,180,20,.28),0 10px 28px -10px rgba(110,122,0,.55),0 2px 6px rgba(27,32,22,.08);
+transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
+.bell::before{content:"";position:absolute;inset:1px 10% auto;height:48%;border-radius:999px;background:linear-gradient(rgba(255,255,255,.85),rgba(255,255,255,0));pointer-events:none;z-index:-1}
+.bell::after{content:"";position:absolute;inset:-40%;background:radial-gradient(circle at var(--x) var(--y),rgba(255,255,255,.75),transparent 28%);opacity:0;transition:opacity .3s;pointer-events:none;z-index:-1}
+.bell:hover::after{opacity:.6}
+.bell:hover{transform:translateY(-1px) scale(1.03)}
+.bell.press{transform:scale(.9);transition:transform .12s}
+.bell.jelly{animation:jelly .6s cubic-bezier(.34,1.56,.64,1)}
+.bell .ic{display:inline-block;transform-origin:50% 10%}
+.bell.jelly .ic{animation:ring .7s ease}
+.bell .rip{position:absolute;border-radius:50%;width:12px;height:12px;margin:-6px 0 0 -6px;background:radial-gradient(circle,rgba(255,255,255,.95),rgba(199,212,13,.45) 60%,transparent 70%);transform:scale(0);animation:rip .65s ease-out forwards;pointer-events:none;z-index:-1}
+.bell.on{color:#3f4c0a}
+@keyframes jelly{0%{transform:scale(.9)}30%{transform:scale(1.08,.94)}50%{transform:scale(.97,1.04)}70%{transform:scale(1.02,.99)}100%{transform:scale(1)}}
+@keyframes ring{0%,100%{transform:rotate(0)}15%{transform:rotate(18deg)}30%{transform:rotate(-16deg)}45%{transform:rotate(12deg)}60%{transform:rotate(-8deg)}75%{transform:rotate(4deg)}}
+@keyframes rip{to{transform:scale(22);opacity:0}}
+@media(max-width:520px){.bell{font-size:13px;padding:0 14px;min-height:44px}}
+@media(prefers-reduced-motion:reduce){.bell,.bell .ic{animation:none!important;transition:none!important}}
+</style>
+<script>
+addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('bell');if(!b)return;let ac=null;
+const snd=()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();const t=ac.currentTime,o=ac.createGain();o.gain.value=.22;o.connect(ac.destination);
+[[1318.5,0,.35],[1975.5,.0,.22],[2637,.06,.28]].forEach(([f,d,len])=>{const s=ac.createOscillator(),g=ac.createGain();s.type='sine';s.frequency.value=f;g.gain.setValueAtTime(0,t+d);g.gain.linearRampToValueAtTime(.5,t+d+.005);g.gain.exponentialRampToValueAtTime(.0001,t+d+len);s.connect(g);g.connect(o);s.start(t+d);s.stop(t+d+len+.02);});
+const n=ac.createBuffer(1,ac.sampleRate*.03,ac.sampleRate),c=n.getChannelData(0);for(let i=0;i<c.length;i++)c[i]=(Math.random()*2-1)*Math.exp(-i/(c.length*.15));const ns=ac.createBufferSource(),hp=ac.createBiquadFilter();hp.type='highpass';hp.frequency.value=3000;ns.buffer=n;ns.connect(hp);hp.connect(o);ns.start(t);}catch(e){}};
+b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.setProperty('--x',(e.clientX-r.left)/r.width*100+'%');b.style.setProperty('--y',(e.clientY-r.top)/r.height*100+'%');});
+b.addEventListener('pointerdown',e=>{b.classList.remove('jelly');b.classList.add('press');const r=b.getBoundingClientRect(),s=document.createElement('span');s.className='rip';s.style.left=(e.clientX-r.left)+'px';s.style.top=(e.clientY-r.top)+'px';b.appendChild(s);setTimeout(()=>s.remove(),700);snd();});
+const up=()=>{if(!b.classList.contains('press'))return;b.classList.remove('press');void b.offsetWidth;b.classList.add('jelly');};
+b.addEventListener('pointerup',up);b.addEventListener('pointerleave',up);b.addEventListener('animationend',e=>{if(e.animationName==='jelly')b.classList.remove('jelly');});});
+</script>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+<a class="logo" href="../" aria-label="El Centro del Mundo, portada"><svg viewBox="0 0 60 60" aria-hidden="true"><defs><linearGradient id="lg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdfdf6"/><stop offset="1" stop-color="#c7d40d"/></linearGradient></defs><rect width="60" height="60" rx="12" fill="url(#lg0)"/><g fill="#1b2016" stroke="#1b2016" stroke-width="1" stroke-linejoin="round"><path d="M38.2,39.3L38.0,39.9L37.9,40.1L37.8,40.8L37.6,41.1L37.4,41.6L37.2,42.1L36.6,43.4L36.8,44.1L36.6,44.6L35.9,45.1L35.3,45.9L35.1,46.4L34.7,47.0L34.3,47.0L33.8,46.9L33.1,46.7L32.8,46.5L32.5,46.1L32.2,45.3L32.2,44.6L31.8,44.5L30.6,44.4L29.9,43.9L29.2,43.5L28.8,43.3L28.4,43.4L27.8,44.2L27.3,44.3L27.7,43.0L26.9,42.7L26.8,42.3L26.9,41.9L27.4,41.7L28.0,41.7L28.7,41.1L28.5,41.0L28.4,40.4L28.4,40.2L28.4,39.9L28.3,39.6L28.3,39.2L28.1,39.0L27.9,38.6L27.7,38.4L27.9,38.3L28.0,38.2L28.7,38.2L29.2,37.6L29.4,37.9L29.7,37.6L30.0,36.9L30.2,36.3L30.6,35.2L31.0,34.4L30.9,33.7L30.5,33.3L30.4,32.5L30.4,32.2L30.3,32.0L30.3,31.7L30.6,31.4L30.5,31.4L30.2,31.6L30.1,32.3L30.1,34.0L29.6,34.4L29.3,34.3L29.5,33.8L29.8,33.7L29.9,33.6L29.6,33.6L29.5,33.2L29.7,33.0L29.7,32.8L29.4,33.0L28.4,34.4L28.2,34.4L28.1,34.6L28.3,35.0L27.6,34.7L27.3,34.5L25.9,33.3L25.0,32.9L24.6,32.6L24.2,32.1L24.2,32.0L24.5,32.1L25.2,32.0L25.5,31.0L25.7,30.7L25.4,29.6L25.0,29.1L25.2,28.6L25.5,28.3L25.5,27.9L25.1,27.0L24.8,26.0L25.1,25.7L25.4,25.5L25.7,25.4L26.0,25.5L26.3,25.5L26.7,24.8L27.1,23.7L27.4,23.9L27.8,23.9L27.3,23.5L27.1,23.0L27.1,22.4L27.5,21.8L27.9,21.5L28.9,20.6L29.1,20.2L29.4,19.4L29.4,18.6L29.5,18.8L29.6,18.5L29.3,17.9L29.5,17.5L29.2,17.1L29.0,16.8L29.4,16.1L29.9,15.9L30.5,15.7L30.8,15.4L31.4,15.2L31.5,15.8L31.4,15.7L31.5,15.3L32.4,14.8L33.2,14.7L33.7,14.7L34.6,14.0L34.9,14.5L35.2,14.0L35.3,13.9L35.5,13.7L35.7,13.6L35.6,13.3L35.8,12.9L36.5,13.6L36.9,13.7L37.2,14.1L37.7,14.2L38.9,15.1L40.6,15.8L40.7,16.0L41.1,16.2L42.0,16.5L42.8,17.0L43.2,18.2L44.3,18.6L44.9,18.6L45.7,18.9L46.1,19.2L46.9,19.2L47.4,19.1L47.9,19.3L48.6,18.4L48.9,18.3L49.2,18.0L49.8,18.3L50.1,18.4L50.6,18.5L51.0,19.3L51.8,19.9L52.4,20.1L53.0,20.2L53.8,20.7L54.6,21.1L54.1,21.3L53.3,21.1L52.8,21.1L52.9,21.4L53.3,21.6L53.8,22.4L54.2,23.0L54.6,23.2L54.7,23.3L54.8,23.8L54.6,24.0L54.6,24.3L54.8,25.4L55,25.6L54.3,25.6L53.9,25.7L53.2,28.5L52.5,29.3L51.2,30.9L49.7,32.3L48.1,33.5L46.7,34.4L43.4,35.5L41.0,36.3L39.6,37.8L39.2,38.5L39.3,39.0L38.9,39.1L38.4,38.5L38.3,38.8Z"/><path d="M16.5,27.6L16.7,27.9L16.0,27.7L16.4,27.6ZM12.1,27.0L12.5,27.0L12.6,27.2L12.7,27.2L12.7,27.3L12.6,27.4L12.6,27.5L12.4,27.6L12.1,27.6L11.9,27.4L12.0,27.1ZM18.3,24.1L18.6,24.1L18.5,24.5L18.0,24.9L17.9,25.1L17.7,25.4L17.3,25.5L17.1,25.6L16.9,25.5L16.6,25.4L16.8,25.2L17.1,24.8L17.4,24.7L17.7,24.4L18.0,24.2L18.3,24.1ZM13.4,23.2L13.4,23.3L13.6,23.3L13.6,23.7L13.7,23.9L13.6,24.1L13.4,24.3L13.3,24.4L12.9,24.6L12.7,24.6L12.3,24.5L12.2,24.4L12.0,24.2L11.8,24.1L11.8,23.6L12.0,23.3L12.3,23.2L12.5,23.2L12.6,23.2L13.3,23.1L13.4,23.1ZM6.9,21.9L7.2,22.1L7.2,22.9L6.7,23.1L6.5,23.0L6.2,22.9L6.1,22.9L6.1,22.8L5.9,22.5L5.8,22.0L6.7,21.9L6.9,21.9ZM10.5,21.3L11.1,21.5L11.7,22.0L11.7,22.0L11.6,22.3L11.3,22.4L10.6,22.3L10.3,22.3L10.1,21.9L10.2,21.5L10.4,21.3L10.5,21.3ZM7.5,19.7L7.7,20.0L7.8,20.3L8.0,20.5L8.2,20.5L8.3,20.8L8.4,21.7L8.7,22.0L8.7,22.1L9.3,22.5L9.4,22.6L9.6,22.7L9.5,22.8L9.6,23.3L9.4,23.6L9.5,23.6L9.9,23.8L10.0,24.0L10.1,24.2L10.4,24.4L10.5,24.5L10.2,24.6L10.1,25.4L9.8,25.6L9.5,25.6L9.1,25.8L8.3,26.0L7.1,25.9L7.0,25.7L6.9,25.5L6.7,25.2L7.0,24.6L7.7,24.1L7.9,24.1L8.2,24.0L8.3,24.1L8.5,24.1L8.6,24.0L8.7,23.7L8.9,23.6L8.7,23.4L8.4,23.2L8.1,22.7L8.0,22.4L7.9,22.4L7.5,22.1L7.2,21.8L7.3,21.5L7.2,21.2L7.1,20.9L7.0,20.5L6.4,20.7L6.1,20.6L6.2,20.5L6.7,20.1L6.9,19.9L7.2,19.8L7.4,19.7ZM12.2,19.1L12.0,19.0L11.8,18.9L11.8,18.7L12.1,18.5L12.4,18.7L12.4,19.0ZM5.0,13.2L5,13.2L5.0,13.1Z"/></g><path d="M2 30.0 H58" stroke="#c7d40d" stroke-width="2"/><path d="M2 30.0 H58" stroke="#fdfdf6" stroke-width="0.8" stroke-dasharray="2 1.5"/></svg>
+<div><b>EL CENTRO DEL MUNDO</b><span>Blog para curiosos</span></div></a>
+<button type="button" class="bell" id="bell"><span class="ic" aria-hidden="true">🔔</span><span class="tx">Recibir avisos</span></button>
+</div></header>
+<nav class="nav" aria-label="Secciones"><div class="wrap">
+<a href="../">Portada</a><a href="../#economia">Economía</a><a href="../#mineria">Minería</a><a href="../#finanzas-publicas" class="on">Finanzas públicas</a><a href="../#comercio-exterior">Comercio exterior</a><a href="../datos/">Datos</a>
+</div></nav>
+
+<article class="art">
+<p class="cat">ECONOMÍA · FINANZAS PÚBLICAS</p>
+<h1 class="tit">¿Ganamos más o gastamos más?</h1>
+<p class="meta">5 de diciembre de 2026 / Por <b>Freddy Ortega</b></p>
+
+<figure class="ilu" style="margin:26px 0 0"><img src="../revista/img/balanza.jpg" alt="Balanza antigua inclinada: pocas monedas de un lado y sacos de dinero del otro" width="1400" height="781"><figcaption>Por cada dólar que entró al sector público entre 2000 y 2026, salieron 1,09. Imagen ilustrativa.</figcaption></figure>
+
+
+<p class="lede">Entre 2000 y agosto de 2026, el sector público no financiero del Ecuador ingresó USD 744.072 millones y gastó USD 808.410 millones: por cada dólar que entró, salieron 1,09. La respuesta corta es que gastamos más, y casi siempre desde 2009. Los tres gobiernos que siguieron a la dolarización, Gustavo Noboa, Lucio Gutiérrez y Alfredo Palacio, cerraron sus periodos con superávit y la economía creció cerca de 4,8% al año. Rafael Correa administró el mayor volumen de ingresos de la historia gracias al auge petrolero y tuvo superávit en 2007 y 2008, pero cerró su década gastando 12,6% más de lo que ingresó, con un déficit promedio de 4,5% del PIB y un crecimiento de 3,8% anual. Lenín Moreno mantuvo una relación parecida (1,13) en medio de la caída del petróleo, el ajuste con el FMI y la pandemia, y el PIB se contrajo 0,7% por año. Guillermo Lasso redujo la brecha a 1,04 con el rebote de 2021 y un crecimiento promedio de 5,7%. Daniel Noboa, hasta agosto de 2026, también está en 1,04: su 2024 tuvo apagones y una caída del PIB de 1,9%, pero 2026 va con superávit. Sumados, los déficits desde 2007 llegan a unos USD 67.400 millones, que se cubrieron con deuda. Los datos dejan un patrón: en los años de bonanza el gasto sube con los ingresos, y cuando los ingresos caen, el gasto tarda mucho más en bajar.</p>
+<p class="lede2"><strong>¿Por qué importa tener déficit?</strong> Cuando el Estado gasta más de lo que ingresa, la diferencia se cubre con deuda, y esa deuda se paga después con intereses. Un déficit no es malo en sí mismo: si financia inversión productiva, como energía, carreteras, agua o educación, esa obra puede generar el crecimiento y los impuestos que luego la pagan. El problema es el gasto público excesivo sin inversión. Cuando el déficit cubre sobre todo sueldos, bienes y servicios o subsidios, la deuda se acumula sin aumentar la capacidad del país para pagarla, y cada año una parte mayor del presupuesto se va en intereses en lugar de salud, educación o seguridad.</p>
+<p class="lede2">Eso es lo que muestran los datos. Entre 2007 y 2016 el déficit vino acompañado de mucha inversión: el gasto de capital llegó a ser el 32% del gasto público con Rafael Correa, el nivel más alto de la serie, y los intereses apenas pesaban 2,7% tras la recompra de deuda de 2008 y 2009. Desde 2017 el déficit siguió, pero la inversión cayó: 22% con Lenín Moreno, 19% con Guillermo Lasso y 16% con Daniel Noboa, mientras el gasto corriente pasó de absorber el 77% de los ingresos a cerca del 88%. La deuda externa pública, que era de USD 10.452 millones en enero de 2008 (17% del PIB), subió a USD 26.897 millones al final del gobierno de Correa, a USD 45.388 millones (42% del PIB) al final del de Moreno, en medio de la pandemia y el programa con el FMI, y llegó a USD 53.445 millones en agosto de 2026, estable en torno al 40% del PIB desde 2023. Hoy los intereses ya son el 6,5% del gasto, más del doble que hace una década.</p>
+<p class="lede2">En resumen, el Ecuador pasó de tener superávit con poca inversión (2000–2006), a déficit con mucha inversión (2007–2016), y después a déficit con poca inversión y más intereses (2017–2025), la combinación más difícil de sostener. Invertir tampoco garantiza nada por sí solo: el retorno depende del costo, la calidad y la utilidad de cada obra. Y no todo depende de quién gobierna: el precio del petróleo, la pandemia y la dolarización pesan tanto como las decisiones de cada gobierno. La pregunta que dejan los datos no es solo cuánto gastamos, sino en qué.</p>
+
+<figure class="heroc" style="margin-left:0;margin-right:0">
+<p class="t">Ingresos y gastos del sector público, millones de USD por año</p>
+<div class="lg"><span><i style="background:#3f4c0a"></i>Ingresos</span><span><i style="background:#d0612c"></i>Gastos</span><span><i style="background:#f8dcd2"></i>Déficit (gastamos más)</span><span><i style="background:#e3f3d6"></i>Superávit</span></div>
+<div class="fig"><canvas id="h" role="img" aria-label="Ingresos y gastos del sector público no financiero del Ecuador por año, 2000 a 2026, con franjas por presidente"></canvas></div>
+<p class="note" style="margin:6px 0 0">Franjas: gobierno que estuvo la mayor parte del año. 2026: enero a agosto.</p>
+</figure>
+<div class="kpis">
+<div><b>1,09</b><small>Dólares gastados por cada dólar ingresado, 2000–2026</small></div>
+<div><b>17 años</b><small>Seguidos con déficit, de 2009 a 2025</small></div>
+<div><b>$67.400M</b><small>Déficit acumulado desde 2007</small></div>
+<div><b>3 de 7</b><small>Gobiernos que cerraron con superávit</small></div>
+</div>
+</article>
+
+<section class="blk gris"><div class="in">
+<p class="cat">SEMÁFORO POR GOBIERNO</p>
+<h2>Cuánto gastó cada presidente por cada dólar que entró</h2>
+<p class="sub">Gasto total ÷ ingreso total en todo el periodo. Verde: gastó igual o menos de lo que ingresó. Amarillo: hasta 10% más. Rojo: más de 10% por encima.</p>
+<div class="row" id="ord"><button data-o="t" class="on">Orden cronológico</button><button data-o="r">Del más ahorrador al más gastador</button></div>
+<div class="cards" id="cards"></div>
+<p class="note" style="margin-top:12px">Jamil Mahuad gobernó solo 21 días de 2000 dentro de la serie y no se incluye. Crecimiento del PIB: promedio anual real de los años en que cada presidente gobernó la mayor parte del año (cuentas nacionales disponibles hasta 2024).</p>
+</div></section>
+
+<section class="blk">
+<p class="cat">DEUDA E INVERSIÓN</p>
+<h2>La deuda y en qué se gastó</h2>
+<p class="sub">La deuda externa pública, el peso del gasto de capital, los intereses y el gasto corriente frente a los ingresos, año por año y coloreados por gobierno.</p>
+<div class="row"><button data-d="deuda" class="on">Deuda externa pública</button><button data-d="cap">Gasto de capital</button><button data-d="int">Intereses</button><button data-d="cur">Gasto corriente / ingresos</button></div>
+<div class="fig"><canvas id="dch" role="img" aria-label="Deuda externa pública, gasto de capital, intereses y gasto corriente del Ecuador por año"></canvas></div>
+<p class="note" id="dnote"></p>
+</section>
+
+<section class="blk">
+<p class="cat">CUENTAS NACIONALES</p>
+<h2>¿Y la economía creció?</h2>
+<p class="sub">Crecimiento real del PIB por año y PIB per cápita, coloreados por el gobierno de cada año.</p>
+<div class="row"><button data-p="g" class="on">Crecimiento anual</button><button data-p="pc">PIB per cápita</button></div>
+<div class="lg" id="lgp"></div>
+<div class="fig"><canvas id="p" role="img" aria-label="Crecimiento real del PIB de Ecuador por año 2000 a 2024 por gobierno"></canvas></div>
+<p class="note">PIB real en dólares encadenados de 2018. En 2025 el Banco Central reportó un crecimiento de 3,7%, que aún no está en la serie retropolada.</p>
+</section>
+
+<section class="blk">
+<p class="cat">MÉTODO</p>
+<h2>Cómo se hizo</h2>
+<p class="met">Los ingresos, gastos y resultado global son del Sector Público No Financiero (SPNF), base devengado, en millones de dólares corrientes: 2000–2011 de la serie histórica del BCE y el MEF, y 2012–agosto 2026 del boletín de Operaciones del SPNF del Banco Central (cifras de 2023 en adelante son provisionales). Cada mes se asigna al presidente que gobernaba a mitad de mes. El crecimiento y el PIB per cápita vienen de las series retropoladas de cuentas nacionales 1965–2024 del BCE. Son sumas nominales: no corrigen por inflación ni por el tamaño de la economía, por eso se muestra también el déficit como porcentaje del PIB.</p>
+<a class="cta" href="../tablero/">Ver el tablero completo mes a mes →</a>
+</section>
+
+<div class="art" style="padding-top:0"><div class="share" aria-label="Compartir">
+<span>Compartir:</span>
+<button type="button" data-sh="native">Compartir</button>
+<a data-sh="wa" target="_blank" rel="noopener">WhatsApp</a>
+<a data-sh="fb" target="_blank" rel="noopener">Facebook</a>
+<a data-sh="x" target="_blank" rel="noopener">X</a>
+<button type="button" data-sh="copy">Copiar enlace</button>
+<span class="ok" aria-live="polite"></span>
+</div>
+<script>{const u=location.href.split('#')[0],t=document.title.split(' · ')[0];const e=encodeURIComponent;
+document.querySelectorAll('.share').forEach(b=>{const q=s=>b.querySelector('[data-sh="'+s+'"]');
+q('wa').href='https://wa.me/?text='+e(t+' '+u);q('fb').href='https://www.facebook.com/sharer/sharer.php?u='+e(u);q('x').href='https://twitter.com/intent/tweet?text='+e(t)+'&url='+e(u);
+const n=q('native');if(!navigator.share)n.remove();else n.onclick=()=>navigator.share({title:t,url:u}).catch(()=>{});
+q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{b.querySelector('.ok').textContent='Enlace copiado';}).catch(()=>{b.querySelector('.ok').textContent=u;});};});}</script>
+</div>
+<section class="coment" id="comentarios">
+<p class="cat">COMENTARIOS</p>
+<h2>¿Qué opinas?</h2>
+<p class="sub">Deja tu comentario con datos y argumentos. Para comentar se inicia sesión con una cuenta gratuita de GitHub.</p>
+<script src="https://utteranc.es/client.js" repo="fredyaldairo-commits/finanzas-publicas-ecuador" issue-term="pathname" label="comentarios" theme="github-light" crossorigin="anonymous" async></script>
+</section>
+
+<div class="fuentes note">
+<p><b>Fuentes:</b> Banco Central del Ecuador, Operaciones del Sector Público No Financiero (millones de dólares, 2012–agosto 2026); BCE y Ministerio de Economía y Finanzas (2000–2011); BCE, series retropoladas de cuentas nacionales 1965–2024.</p>
+<p><b>Enlaces a las fuentes</b></p>
+<ul class="flinks"><li><a href="../datos/#finanzas" target="_blank" rel="noopener">Descargar los datos de este artículo</a> <span>CSV y Excel originales del BCE usados en los gráficos.</span></li><li><a href="https://www.bce.fin.ec/" target="_blank" rel="noopener">Banco Central del Ecuador</a> <span>Operaciones del SPNF, deuda externa y cuentas nacionales.</span></li><li><a href="https://www.finanzas.gob.ec/" target="_blank" rel="noopener">Ministerio de Economía y Finanzas</a> <span>Estadísticas fiscales y boletines de deuda pública.</span></li><li><a href="../tablero/" target="_blank" rel="noopener">Tablero de finanzas públicas mes a mes</a> <span>Serie mensual 2000–2026 con semáforo por gobierno.</span></li></ul>
+<p>Elaboración: Freddy Ortega, con datos públicos.</p>
+<a class="volver" href="../">← Volver a la portada</a>
+</div>
+
+<footer class="pie"><div class="wrap">
+<span class="tag">BLOG NO OFICIAL</span>
+<p class="lema">Dile sí a los datos, no al relato</p>
+<div class="cols">
+<div><b>EL CENTRO DEL MUNDO</b><p>Blog para curiosos.</p></div>
+<div><strong>Sobre el blog</strong><p>Blog con fines académicos y de divulgación: comunicar la economía del Ecuador de forma clara y plasmar ideas con datos públicos, gráficos y mapas.</p></div>
+<div><strong>¿Quieres publicar?</strong><p>¿Tienes un tema que te gustaría plasmar con evidencia? Escríbenos a <b>fredyaldairo@gmail.com</b> y lo trabajamos juntos. <a href="mailto:fredyaldairo@gmail.com?subject=Propuesta%20de%20publicaci%C3%B3n%20%E2%80%93%20El%20Centro%20del%20Mundo&body=Hola%2C%0A%0AQuiero%20proponer%20una%20publicaci%C3%B3n%20para%20El%20Centro%20del%20Mundo.%0A%0ANombre%3A%0ATema%3A%0ADatos%20que%20usar%C3%A9%20%28fuente%29%3A%0AResumen%20%283%20a%205%20l%C3%ADneas%29%3A%0A%0AGracias." style="color:inherit;font-weight:700">Escribir correo</a></p></div>
+<div><strong>Aviso</strong><p>No es un medio oficial ni representa a ninguna institución. Las proyecciones son ejercicios propios y se indican como tales.</p></div>
+</div></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+{
+const G2={"pp":{"Mahuad":{"intsh":36.4,"suesh":3.5,"d0":null,"d1":null,"capsh":20.0,"cur":48.1},"G. Noboa":{"intsh":19.1,"suesh":27.7,"d0":null,"d1":null,"capsh":25.3,"cur":73.0},"Gutiérrez":{"intsh":11.3,"suesh":34.7,"d0":null,"d1":null,"capsh":21.9,"cur":71.9},"Palacio":{"intsh":8.9,"suesh":31.9,"d0":null,"d1":null,"capsh":19.6,"cur":74.9},"Correa":{"intsh":2.7,"suesh":24.0,"d0":[2008,1,10452,17.1],"d1":[2017,5,26897,25.7],"capsh":32.0,"cur":76.5},"Moreno":{"intsh":6.4,"suesh":27.1,"d0":[2017,5,26897,25.7],"d1":[2021,5,45388,42.3],"capsh":21.6,"cur":88.4},"Lasso":{"intsh":4.7,"suesh":25.3,"d0":[2021,5,45388,42.3],"d1":[2023,11,47679,39.5],"capsh":18.9,"cur":84.2},"D. Noboa":{"intsh":6.5,"suesh":24.8,"d0":[2023,11,47679,39.5],"d1":[2026,8,53445,39.5],"capsh":16.1,"cur":87.7}},"annsh":{"2000":[20.4,27.0,75.1],"2001":[28.5,20.1,71.4],"2002":[25.7,13.7,72.0],"2003":[22.2,12.4,74.2],"2004":[21.5,10.6,72.0],"2005":[20.6,9.1,77.1],"2006":[19.6,9.0,70.9],"2007":[27.2,7.0,65.7],"2008":[32.2,3.2,66.8],"2009":[32.4,1.7,75.8],"2010":[29.9,1.7,72.9],"2011":[29.9,1.6,70.4],"2012":[31.7,1.8,73.4],"2013":[35.4,2.0,78.3],"2014":[34.3,2.2,79.9],"2015":[31.0,3.2,81.8],"2016":[32.9,3.7,87.6],"2017":[27.8,5.2,84.4],"2018":[23.8,6.2,81.9],"2019":[19.2,7.0,88.7],"2020":[18.7,7.4,99.6],"2021":[23.2,3.6,80.3],"2022":[17.5,4.2,82.5],"2023":[16.7,5.6,91.5],"2024":[15.7,6.2,87.2],"2025":[16.1,6.5,90.5],"2026":[15.8,7.6,81.0]},"dy":{"2008":[10090,16.5,12],"2009":[7393,12.3,12],"2010":[8673,12.7,12],"2011":[10055,12.7,12],"2012":[10872,12.4,12],"2013":[12920,13.4,12],"2014":[17582,17.1,12],"2015":[20226,20.8,12],"2016":[25680,26.3,12],"2017":[31750,30.4,12],"2018":[35730,33.2,12],"2019":[41496,38.6,12],"2020":[45369,47.3,12],"2021":[46534,43.4,12],"2022":[48339,41.6,12],"2023":[47809,39.6,12],"2024":[49421,39.9,12],"2025":[51740,39.7,12],"2026":[53445,39.5,8]}};
+const G={"pres":[{"k":"Mahuad","n":"Jamil Mahuad","ini":"2000-01-01","fin":"2000-01-21","meses":1,"ing":243,"gas":146,"res":97,"ratio":0.602,"defpib":6.62,"yrs":[],"g":null,"pc0":null,"pc1":null},{"k":"G. Noboa","n":"Gustavo Noboa","ini":"2000-01-22","fin":"2003-01-14","meses":35,"ing":15208,"gas":14860,"res":348,"ratio":0.977,"defpib":0.52,"yrs":[2000,2001,2002],"g":4.72,"pc0":4044,"pc1":4421},{"k":"Gutiérrez","n":"Lucio Gutiérrez","ini":"2003-01-15","fin":"2005-04-19","meses":28,"ing":18098,"gas":16663,"res":1435,"ratio":0.921,"defpib":1.8,"yrs":[2003,2004],"g":4.84,"pc0":4421,"pc1":4690},{"k":"Palacio","n":"Alfredo Palacio","ini":"2005-04-20","fin":"2007-01-14","meses":20,"ing":17397,"gas":16224,"res":1173,"ratio":0.933,"defpib":1.62,"yrs":[2005,2006],"g":4.87,"pc0":4690,"pc1":4977},{"k":"Correa","n":"Rafael Correa","ini":"2007-01-15","fin":"2017-05-23","meses":125,"ing":304436,"gas":342764,"res":-38328,"ratio":1.126,"defpib":-4.54,"yrs":[2007,2008,2009,2010,2011,2012,2013,2014,2015,2016],"g":3.83,"pc0":4977,"pc1":6071},{"k":"Moreno","n":"Lenín Moreno","ini":"2017-05-24","fin":"2021-05-23","meses":48,"ing":147837,"gas":166767,"res":-18930,"ratio":1.128,"defpib":-4.54,"yrs":[2017,2018,2019,2020],"g":-0.67,"pc0":6071,"pc1":5575},{"k":"Lasso","n":"Guillermo Lasso","ini":"2021-05-24","fin":"2023-11-22","meses":30,"ing":108526,"gas":112765,"res":-4239,"ratio":1.039,"defpib":-1.46,"yrs":[2021,2022,2023],"g":5.66,"pc0":5575,"pc1":6463},{"k":"D. Noboa","n":"Daniel Noboa","ini":"2023-11-23","fin":"2026-08-31","meses":33,"ing":132327,"gas":138223,"res":-5896,"ratio":1.045,"defpib":-1.68,"yrs":[2024],"g":-1.94,"pc0":6463,"pc1":6290}],"ann":{"2000":[4135,3898,237,12],"2001":[4955,4947,8,12],"2002":[6361,6161,200,12],"2003":[6910,6587,324,12],"2004":[8176,7493,683,12],"2005":[9146,8880,266,12],"2006":[11263,9928,1335,12],"2007":[13631,12305,1325,12],"2008":[22108,21761,347,12],"2009":[18378,20610,-2232,12],"2010":[23178,24123,-944,12],"2011":[31190,31290,-100,12],"2012":[35335,37965,-2630,12],"2013":[37300,45208,-7908,12],"2014":[38900,47275,-8375,12],"2015":[36192,42921,-6729,12],"2016":[33070,43179,-10109,12],"2017":[36290,42384,-6094,12],"2018":[41001,44063,-3062,12],"2019":[39058,42842,-3785,12],"2020":[31531,38623,-7092,12],"2021":[38462,40245,-1782,12],"2022":[45199,45223,-24,12],"2023":[43610,47883,-4274,12],"2024":[46177,47769,-1592,12],"2025":[46364,50053,-3689,12],"2026":[36152,34794,1357,8]},"gr":{"2000":5.02,"2001":4.21,"2002":4.93,"2003":2.88,"2004":6.83,"2005":5.4,"2006":4.34,"2007":1.9,"2008":6.56,"2009":1.09,"2010":4.03,"2011":8.48,"2012":5.78,"2013":7.21,"2014":4.23,"2015":0.12,"2016":-0.69,"2017":5.97,"2018":1.04,"2019":0.17,"2020":-9.25,"2021":9.42,"2022":5.87,"2023":1.83,"2024":-1.94},"pc":{"1999":4044,"2000":4179,"2001":4286,"2002":4421,"2003":4468,"2004":4690,"2005":4856,"2006":4977,"2007":4980,"2008":5213,"2009":5178,"2010":5289,"2011":5633,"2012":5851,"2013":6162,"2014":6312,"2015":6212,"2016":6071,"2017":6334,"2018":6293,"2019":6203,"2020":5575,"2021":6069,"2022":6389,"2023":6463,"2024":6290},"PRES":[["Mahuad","2000-01-01","2000-01-21"],["G. Noboa","2000-01-22","2003-01-14"],["Gutiérrez","2003-01-15","2005-04-19"],["Palacio","2005-04-20","2007-01-14"],["Correa","2007-01-15","2017-05-23"],["Moreno","2017-05-24","2021-05-23"],["Lasso","2021-05-24","2023-11-22"],["D. Noboa","2023-11-23","2099-01-01"]],"FULL":{"Mahuad":"Jamil Mahuad","G. Noboa":"Gustavo Noboa","Gutiérrez":"Lucio Gutiérrez","Palacio":"Alfredo Palacio","Correa":"Rafael Correa","Moreno":"Lenín Moreno","Lasso":"Guillermo Lasso","D. Noboa":"Daniel Noboa"}};
+const TX='#5b6672',GR='#e3e7ec',IN='#3f4c0a',GA='#d0612c';
+const PC={'G. Noboa':'#7f8f9c','Gutiérrez':'#a08a5c','Palacio':'#5f8a8b','Correa':'#3f6fb5','Moreno':'#8a6bbd','Lasso':'#2f8f5b','D. Noboa':'#c7a200','Mahuad':'#999'};
+const presAt=t=>{for(const p of G.PRES)if(t>=p[1]&&t<=p[2])return p[0];return null;};
+const yrs=Object.keys(G.ann).sort();
+const yPres=y=>presAt(y+'-07-01');
+const fm=v=>Math.round(v).toLocaleString('es-EC');
+const fr=v=>v.toFixed(2).replace('.',',');
+const bands={id:'bands',beforeDatasetsDraw(c,_,o){const{ctx,chartArea:a,scales:{x}}=c;ctx.save();let s=0;const L=o.labels;
+for(let i=1;i<=L.length;i++){if(i===L.length||o.pres[i]!==o.pres[s]){const x0=Math.max(a.left,x.getPixelForValue(s)-(x.getPixelForValue(1)-x.getPixelForValue(0))/2),x1=Math.min(a.right,x.getPixelForValue(i-1)+(x.getPixelForValue(1)-x.getPixelForValue(0))/2);
+ctx.fillStyle=(s/1)%2?'rgba(27,32,22,.035)':'rgba(199,212,13,.10)';ctx.fillRect(x0,a.top,x1-x0,a.bottom-a.top);
+ctx.fillStyle='#5b6672';ctx.font='600 10px Inter,sans-serif';ctx.textAlign='center';const nm=o.pres[s];if(x1-x0>22)ctx.fillText(nm.replace('D. Noboa','D.Noboa').replace('G. Noboa','G.Noboa'),(x0+x1)/2,a.top+11);s=i;}}ctx.restore();}};
+const H=yrs.map(y=>G.ann[y]);
+new Chart(document.getElementById('h'),{type:'line',data:{labels:yrs.map(y=>y==='2026'?'2026*':y),datasets:[
+{label:'Ingresos',data:H.map(a=>a[0]),borderColor:IN,backgroundColor:IN,borderWidth:2.5,pointRadius:2,fill:false},
+{label:'Gastos',data:H.map(a=>a[1]),borderColor:GA,backgroundColor:GA,borderWidth:2.5,pointRadius:2,pointStyle:'rect',borderDash:[6,3],fill:{target:0,above:'rgba(208,97,44,.18)',below:'rgba(120,170,60,.22)'}}]},
+plugins:[bands],options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},layout:{padding:{top:4}},
+plugins:{legend:{display:false},bands:{labels:yrs,pres:yrs.map(yPres)},tooltip:{callbacks:{title:t=>{const y=yrs[t[0].dataIndex];return y+(y==='2026'?' (ene–ago)':'')+' · '+G.FULL[yPres(y)];},afterBody:t=>{const a=H[t[0].dataIndex];return (a[2]>=0?'Superávit: $':'Déficit: $')+fm(Math.abs(a[2]))+'M · gastó '+fr(a[1]/a[0])+' por dólar';},label:c=>c.dataset.label+': $'+fm(c.raw)+'M'}}},
+scales:{x:{ticks:{color:TX,maxRotation:60,autoSkip:true,maxTicksLimit:14,font:{size:11}},grid:{display:false}},y:{ticks:{color:TX,callback:v=>'$'+(v/1000)+'B'},grid:{color:GR}}}}});
+
+const st=r=>{const x=Math.round(r*100)/100;return x<=1?['good','Verde']:x<=1.10?['warn','Amarillo']:['crit','Rojo'];};
+const P=G.pres.filter(o=>o.k!=='Mahuad');
+const fd=d=>{const[y,m,dd]=d.split('-');return +dd+' '+['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'][+m-1]+' '+y;};
+function cards(o){const L=o==='r'?[...P].sort((a,b)=>a.ratio-b.ratio):P;
+document.getElementById('cards').innerHTML=L.map(p=>{const s=st(p.ratio);const w=Math.min(100,(p.ratio/1.3)*100);const col=s[0]==='good'?'#5a9a1e':s[0]==='warn'?'#d9a400':'#c7542a';
+return `<div class="pc"><h3>${p.n}</h3><p class="per">${fd(p.ini)} – ${p.k==='D. Noboa'?'en curso (datos a ago 2026)':fd(p.fin)} · ${p.meses} meses</p>
+<div class="sem"><span class="tag ${s[0]}">${s[1]} · ${fr(p.ratio)}</span><div class="bar"><span style="width:${w}%;background:${col}"></span></div></div>
+<dl><dt>Ingresos</dt><dd>$${fm(p.ing)}M</dd><dt>Gastos</dt><dd>$${fm(p.gas)}M</dd><dt>${p.res>=0?'Superávit':'Déficit'}</dt><dd style="color:${p.res>=0?'#2c5c0a':'#7a2a12'}">$${fm(Math.abs(p.res))}M</dd>
+<dt>Resultado / PIB</dt><dd>${p.defpib>0?'+':''}${String(p.defpib.toFixed(1)).replace('.',',')}%</dd>
+<dt>Crecimiento del PIB</dt><dd>${p.g==null?'n/d':(p.g>0?'+':'')+p.g.toFixed(1).replace('.',',')+'% anual'}</dd>
+<dt>PIB per cápita</dt><dd>${p.pc0?'$'+fm(p.pc0)+' → $'+fm(p.pc1):'n/d'}</dd>
+<dt>Gasto de capital</dt><dd>${G2.pp[p.k].capsh.toFixed(0)}% del gasto</dd><dt>Intereses</dt><dd>${G2.pp[p.k].intsh.toFixed(1).replace('.',',')}% del gasto</dd>
+<dt>Deuda externa pública</dt><dd>${G2.pp[p.k].d0?'$'+fm(G2.pp[p.k].d0[2])+'M → $'+fm(G2.pp[p.k].d1[2])+'M':'sin dato (desde 2008)'}</dd></dl></div>`;}).join('');}
+document.querySelectorAll('[data-o]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-o]').forEach(x=>x.classList.toggle('on',x===b));cards(b.dataset.o);});
+cards('t');
+
+let dv='deuda',dch;
+const DN={deuda:'Saldo de la deuda externa pública al cierre de cada año (2026: agosto), en millones de USD; la línea punteada es el % del PIB.',cap:'Gasto de capital como % del gasto total del SPNF.',int:'Pago de intereses como % del gasto total del SPNF.',cur:'Gasto corriente (gasto total menos gasto de capital) como % de los ingresos totales. Por encima de 100%, ni el gasto corriente se cubre con ingresos.'};
+function dchart(){if(dch)dch.destroy();document.getElementById('dnote').textContent=DN[dv];
+let ys,ds,yfmt;
+if(dv==='deuda'){ys=Object.keys(G2.dy).sort();ds=[{type:'bar',label:'Millones USD',data:ys.map(y=>G2.dy[y][0]),backgroundColor:ys.map(y=>PC[yPres(y)]||'#999'),borderRadius:3,yAxisID:'y'},{type:'line',label:'% del PIB',data:ys.map(y=>G2.dy[y][1]),borderColor:'#1b2016',borderDash:[5,4],pointRadius:2,borderWidth:2,yAxisID:'y1'}];}
+else{ys=Object.keys(G2.annsh).sort();const ix={cap:0,int:1,cur:2}[dv];ds=[{type:'bar',label:'%',data:ys.map(y=>G2.annsh[y][ix]),backgroundColor:ys.map(y=>PC[yPres(y)]||'#999'),borderRadius:3}];}
+const sc={x:{ticks:{color:TX,maxRotation:60,autoSkip:true,maxTicksLimit:13,font:{size:11}},grid:{display:false}},y:{ticks:{color:TX,callback:v=>dv==='deuda'?'$'+(v/1000)+'B':v+'%'},grid:{color:GR},beginAtZero:true}};
+if(dv==='deuda')sc.y1={position:'right',ticks:{color:TX,callback:v=>v+'%'},grid:{display:false},beginAtZero:true};
+dch=new Chart(document.getElementById('dch'),{data:{labels:ys.map(y=>y==='2026'?'2026*':y),datasets:ds},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:{callbacks:{title:t=>{const y=ys[t[0].dataIndex];return y+' · '+(G.FULL[yPres(y)]||'');},label:c=>dv==='deuda'?(c.dataset.yAxisID==='y1'?c.raw.toFixed(1).replace('.',',')+'% del PIB':'$'+fm(c.raw)+' millones'):c.raw.toFixed(1).replace('.',',')+'%'}}},scales:sc}});}
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{dv=b.dataset.d;document.querySelectorAll('[data-d]').forEach(x=>x.classList.toggle('on',x===b));dchart();});
+dchart();
+const gy=Object.keys(G.gr).sort();let pv='g',pc;
+document.getElementById('lgp').innerHTML=['G. Noboa','Gutiérrez','Palacio','Correa','Moreno','Lasso','D. Noboa'].map(k=>`<span><i style="background:${PC[k]}"></i>${G.FULL[k]}</span>`).join('');
+function pib(){if(pc)pc.destroy();const ys=pv==='g'?gy:Object.keys(G.pc).sort().filter(y=>y>='2000');const dat=ys.map(y=>pv==='g'?G.gr[y]:G.pc[y]);const cols=ys.map(y=>PC[yPres(y)]||'#999');
+pc=new Chart(document.getElementById('p'),{type:pv==='g'?'bar':'line',data:{labels:ys,datasets:[{data:dat,backgroundColor:cols,borderColor:pv==='g'?cols:'#3f4c0a',pointBackgroundColor:cols,pointRadius:pv==='g'?0:4,borderWidth:pv==='g'?0:2.5,borderRadius:3,segment:{borderColor:c=>PC[yPres(ys[c.p1DataIndex])]||'#3f4c0a'}}]},
+options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{title:t=>ys[t[0].dataIndex]+' · '+G.FULL[yPres(ys[t[0].dataIndex])],label:c=>pv==='g'?(c.raw>0?'+':'')+c.raw.toFixed(1).replace('.',',')+'% real':'$'+fm(c.raw)+' por persona (USD 2018)'}}},
+scales:{x:{ticks:{color:TX,maxRotation:60,autoSkip:true,maxTicksLimit:13,font:{size:11}},grid:{display:false}},y:{ticks:{color:TX,callback:v=>pv==='g'?v+'%':'$'+v.toLocaleString('es-EC')},grid:{color:GR}}}}});}
+document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{pv=b.dataset.p;document.querySelectorAll('[data-p]').forEach(x=>x.classList.toggle('on',x===b));pib();});
+pib();
+}
+</script>
+</body>
+</html>

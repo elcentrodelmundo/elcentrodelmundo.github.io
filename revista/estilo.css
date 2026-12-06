@@ -1,0 +1,46 @@
+/* El Centro del Mundo: estilo común de portada y artículos.
+   Fondo blanco y degradado blanco → lima (#fdfdf6 → #c7d40d). Tinta verde oscuro. */
+:root{color-scheme:light;--bg:#ffffff;--ink:#1b2016;--mut:#5a6152;--line:#e6e9d8;--azul:#2f3a12;--azul2:#4a5a10;--cobre:#6f7c00;--oro:#c7d40d;--suave:#f8faea;
+--grad:linear-gradient(120deg,#fdfdf6 0%,#ecf0ad 35%,#dbe364 65%,#c7d40d 100%)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Source Serif 4",Georgia,serif;overflow-x:clip}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1100px;margin:0 auto;padding:0 max(4vw,16px)}
+
+/* Cabecera */
+.mast{background:#fff;border-bottom:1px solid var(--line)}
+.mast .wrap{display:flex;align-items:center;gap:16px;padding-top:24px;padding-bottom:20px}
+.logo{display:flex;align-items:center;gap:14px;text-decoration:none}
+.logo svg{width:60px;height:60px;flex:none}
+.logo b{display:block;font:800 clamp(30px,6.4vw,56px)/.95 "Oswald","Arial Narrow",sans-serif;letter-spacing:.5px;color:var(--ink)}
+.logo span{display:block;font:500 14px/1.3 "Inter",system-ui,sans-serif;color:var(--mut);margin-top:6px}
+.logo span em{font-style:normal;color:var(--azul);font-weight:700}
+.nav{background:var(--grad);position:sticky;top:0;z-index:5;border-bottom:1px solid #d5dc7a}
+.nav .wrap{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none}
+.nav a{flex:none;color:var(--ink);text-decoration:none;font:600 14px/1 "Inter",system-ui,sans-serif;padding:16px 14px;border-bottom:3px solid transparent}
+.nav a:hover,.nav a.on{border-bottom-color:var(--ink)}
+.nav a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+
+/* Tipografía de revista */
+.cat{font:700 14px/1 "Inter",system-ui,sans-serif;color:var(--cobre);letter-spacing:.3px;margin:0 0 12px}
+.tit{font:700 clamp(32px,6vw,54px)/1.04 "Oswald","Arial Narrow",sans-serif;text-transform:uppercase;color:var(--ink);margin:0;text-wrap:balance}
+.meta{font:400 15px/1.4 "Inter",system-ui,sans-serif;color:var(--mut);margin:16px 0 0}
+.meta b{color:var(--azul);font-weight:600}
+h2{font:700 clamp(24px,3.6vw,32px)/1.1 "Oswald","Arial Narrow",sans-serif;text-transform:uppercase;color:var(--ink);margin:0 0 8px;text-wrap:balance}
+.sub{color:var(--mut);margin:0 0 18px;max-width:68ch;font-size:16px}
+.note{font:400 13px/1.5 "Inter",system-ui,sans-serif;color:var(--mut)}
+button{font:500 14px "Inter",system-ui,sans-serif;min-height:44px;padding:0 16px;border-radius:6px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+button.on{border-color:var(--ink);background:var(--ink);color:#fff}
+
+/* Pie */
+.pie{background:var(--grad);color:var(--ink);margin-top:40px;border-top:1px solid #d5dc7a}
+.pie .wrap{padding-top:28px;padding-bottom:28px;font:400 14px/1.6 "Inter",system-ui,sans-serif}
+.pie b{font:700 20px "Oswald",sans-serif;letter-spacing:.5px}
+
+.pie .lema{font:700 clamp(20px,3vw,26px)/1.2 "Oswald",sans-serif;text-transform:uppercase;margin:0 0 10px}
+.pie .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:14px}
+.pie .cols p{margin:4px 0 0}
+.pie .tag{display:inline-block;border:1.5px solid var(--ink);border-radius:4px;padding:2px 8px;font:700 12px "Inter",sans-serif;letter-spacing:.4px;margin-bottom:12px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
