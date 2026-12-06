@@ -34,6 +34,7 @@
 .fuentes{max-width:1100px;margin:40px auto 0;padding:0 max(4vw,16px)}
 .coment{max-width:860px;margin:40px auto 0;padding:28px max(4vw,16px) 0;border-top:1px solid var(--line)}
 .flinks{list-style:none;padding:0;margin:10px 0 16px;display:grid;gap:8px}.flinks li{padding:10px 14px;border-left:4px solid #c7d40d;background:var(--suave)}.flinks a{font-weight:600;color:var(--ink);text-decoration:none}.flinks a:hover{text-decoration:underline}.flinks span{display:block;font-size:13px;color:var(--mut)}
+.vistas{font:500 14px "Inter",sans-serif;color:var(--mut);margin:6px 0 0}.vistas b{color:var(--ink)}
 .volver{display:inline-block;margin-top:14px;font:600 15px "Inter",sans-serif;color:var(--cobre);text-decoration:none}
 .share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0 0;font:500 14px "Inter",sans-serif}.share>span:first-child{color:var(--mut)}.share a,.share button{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font:600 13px "Inter",sans-serif;cursor:pointer}.share a:hover,.share button:hover{border-color:var(--ink)}.share .ok{color:#3f4c0a;font-size:13px}
 </style>
@@ -83,6 +84,7 @@ b.addEventListener('pointerdown',e=>{b.classList.remove('jelly');b.classList.add
 const up=()=>{if(!b.classList.contains('press'))return;b.classList.remove('press');void b.offsetWidth;b.classList.add('jelly');};
 b.addEventListener('pointerup',up);b.addEventListener('pointerleave',up);b.addEventListener('animationend',e=>{if(e.animationName==='jelly')b.classList.remove('jelly');});});
 </script>
+<script data-goatcounter="https://elcentrodelmundo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="mast"><div class="wrap">
@@ -158,6 +160,9 @@ b.addEventListener('pointerup',up);b.addEventListener('pointerleave',up);b.addEv
 <p><b>Enlaces a las fuentes</b></p>
 <ul class="flinks"><li><a href="../datos/#mineria" target="_blank" rel="noopener">Descargar los datos de este artículo</a> <span>CSV y Excel originales del BCE usados en los gráficos.</span></li><li><a href="https://www.bce.fin.ec/" target="_blank" rel="noopener">Banco Central del Ecuador</a> <span>Cuentas nacionales y exportaciones por producto y país.</span></li><li><a href="https://www.recursosyenergia.gob.ec/wp-content/uploads/2025/05/7.3.2-Informe-Exportaciones-Mineras-2024-VF-signed-Subsanado.pdf" target="_blank" rel="noopener">Ministerio de Energía y Minas: informe de exportaciones mineras 2024</a> <span>Serie histórica de exportaciones mineras.</span></li><li><a href="https://www.supercias.gob.ec/" target="_blank" rel="noopener">Superintendencia de Compañías</a> <span>Ranking empresarial 2025: ventas y utilidades de Aurelian y Ecuacorriente.</span></li><li><a href="https://www.usgs.gov/centers/national-minerals-information-center/ecuador" target="_blank" rel="noopener">USGS: Minerals Yearbook Ecuador</a> <span>Producción minera y destinos, en inglés.</span></li></ul>
 <p>Elaboración: Freddy Ortega, con datos públicos.</p>
+<p class="vistas" id="vistas" hidden>👁 <b id="vn"></b> lecturas</p>
+<script>fetch('https://elcentrodelmundo.goatcounter.com/counter/'+encodeURIComponent(location.pathname)+'.json').then(r=>r.ok?r.json():null).then(d=>{if(d&&d.count){document.getElementById('vn').textContent=d.count;document.getElementById('vistas').hidden=false;}}).catch(()=>{});</script>
+
 <a class="volver" href="../">← Volver a la portada</a>
 </div>
 
