@@ -85,7 +85,8 @@
 .kpis{max-width:760px;margin-left:auto;margin-right:auto}
 .blk h2{font-size:clamp(24px,3.2vw,34px)}
 @media(max-width:600px){.fig{height:250px}#sc{min-height:0}.blk .fig:has(#sc){height:300px}.fig2{height:300px}}
-.cat .ci{width:17px;height:17px;vertical-align:-3px;margin-right:7px}
+.cat .ci{width:22px;height:22px;vertical-align:-5px;margin-right:8px;color:#cf2f2b}
+.kpis .ki{float:right;width:30px;height:30px;fill:none;stroke:#c7a200;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
 </style>
 <script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
 <script>
@@ -150,7 +151,7 @@ b.addEventListener('pointerup',up);b.addEventListener('pointerleave',up);b.addEv
 <h1 class="tit">Diciembre gasta, ¿enero paga?</h1>
 <p class="meta">7 de diciembre de 2026 / Por <b>Freddy Ortega</b></p>
 
-<figure class="ilu" style="margin:26px 0 0"><img src="../revista/img/navidad.svg" alt="Gráfico ilustrativo de barras mensuales donde diciembre es un regalo mucho más alto que los demás meses" width="1400" height="780"><figcaption>Diciembre es el mes más alto del año en ventas. La pregunta es qué pasa después. Imagen ilustrativa.</figcaption></figure>
+<figure class="ilu" style="margin:26px 0 0"><img src="../revista/img/navidad.jpg" alt="Árbol de Navidad inclinado lleno de billetes, con un gorro de Papá Noel y un tren de juguete que carga una moneda" width="1400" height="788"><figcaption>Diciembre es el mes más alto del año en ventas. La pregunta es qué pasa después. Imagen ilustrativa generada con IA.</figcaption></figure>
 
 <p class="lede">Cada diciembre el Ecuador vende como en ningún otro mes. En 2025 las ventas declaradas al SRI llegaron a USD 34.788 millones, 54% más que en noviembre, y ese solo mes concentró el 13% de las ventas del año. En El Oro el salto es todavía mayor: las ventas se duplicaron de noviembre a diciembre y diciembre pesó el 15% del año. Después llega enero, y las ventas caen a cerca del 59% de lo que fueron en diciembre en el país y al 52% en El Oro. A simple vista parece que enero paga la fiesta. Pero esa caída ocurre todos los años, haya sido buena o mala la Navidad. Lo que importa es comparar cada enero con el enero anterior, y hecha esa comparación, los datos de 2015 a 2026 no muestran que una Navidad fuerte deje un comienzo de año débil. Diciembre funciona más como termómetro que como motor: cuando la economía viene creciendo, crecen la Navidad y el primer trimestre siguiente, y cuando viene frenada, se frenan los dos.</p>
 
@@ -295,6 +296,7 @@ for(let j=1;j<s.length;j++)if(i<=s[j][0]){const[a,ca]=s[j-1],[b,cb]=s[j];const t
 const CI={estrella:'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z',bola:'M12 8a6.5 6.5 0 1 1 0 13a6.5 6.5 0 1 1 0-13M10 8V5.5h4V8M12 5.5V3.5M6 14.5h12',campana:'M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15zM10 19.5a2 2 0 0 0 4 0M12 5V3',copo:'M12 2v20M3.3 7l17.4 10M20.7 7L3.3 17M9.5 3.5L12 6l2.5-2.5M9.5 20.5L12 18l2.5 2.5',baston:'M9 21V8a4 4 0 0 1 8 0v1M9 13l3-2M9 17l3-2',regalo:'M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7c-2-4-6-3-5 0M12 7c2-4 6-3 5 0',vela:'M9 21h6V10H9zM12 10V8M12 4.5c1.2 1.2 1.2 2.3 0 3c-1.2-.7-1.2-1.8 0-3M6 21h12'};
 const ORD=['estrella','copo','bola','regalo','campana','baston','vela'];
 document.querySelectorAll('.art>.cat,.blk .cat').forEach((c,i)=>{const k=ORD[i%ORD.length];c.insertAdjacentHTML('afterbegin',`<svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${CI[k]}"/></svg>`);});
+document.querySelectorAll('.kpis>div').forEach((d,i)=>{const P=['M4 10h16v10H4zM3 7h18v3H3zM12 7v13M12 7C10 3 6 4 7 7M12 7c2-4 6-3 5 0','M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 16.4 6.7 19.4l1.2-6L3.4 9.3l6-.7z','M7 14V4a2 2 0 0 1 4 0v10a4 4 0 1 1-4 0zM9 9v7M18 3v9M14.2 5.2l7.6 4.6M21.8 5.2l-7.6 4.6','M6 16v-5a6 6 0 0 1 12 0v5l2 3H4zM10 19a2 2 0 0 0 4 0M12 5V3'];d.insertAdjacentHTML('afterbegin',`<svg class="ki" viewBox="0 0 24 24" aria-hidden="true"><path d="${P[i%4]}"/></svg>`);});
 /* 1. calendario */
 const hm=document.getElementById('hm'),hs=document.getElementById('hmsel');
 const setHM=k=>{const o=idx(k);let h='<span></span>'+MC.map(m=>`<span class="h">${m}</span>`).join('');
@@ -330,7 +332,7 @@ el('text',{x:C,y:C+14,'text-anchor':'middle',style:'font:700 30px Oswald,sans-se
 el('text',{x:C,y:C+44,'text-anchor':'middle',style:'font:500 15px Inter,sans-serif;fill:#5b6672'},cy).textContent='se repite cada año';
 const G=ST.map((s,i)=>{const[x,y]=P(i);const g=el('g',{class:'st',tabindex:0,role:'button','aria-label':(i+1)+'. '+s.t},cy);
 el('circle',{class:'b',cx:x,cy:y,r:NR,fill:'#fff',stroke:'#3f4c0a','stroke-width':3},g);
-const ig=el('g',{class:'ico',transform:`translate(${x-18},${y-30}) scale(1.5)`},g);ICO[s.ic].forEach(d=>el('path',{d:d,pathLength:1,fill:'none',stroke:'#3f4c0a','stroke-width':1.7,'stroke-linecap':'round','stroke-linejoin':'round'},ig));
+const ig=el('g',{class:'ico',transform:`translate(${x-21},${y-34}) scale(1.75)`},g);ICO[s.ic].forEach(d=>el('path',{d:d,pathLength:1,fill:'none',stroke:'#3f4c0a','stroke-width':1.5,'stroke-linecap':'round','stroke-linejoin':'round'},ig));
 el('text',{class:'n',x:x,y:y+30,'text-anchor':'middle',style:'font:700 17px Oswald,sans-serif;fill:#3f4c0a'},g).textContent=String(i+1);
 const ly=y+NR+20>585?y-NR-10:y+NR+20;el('text',{x:x,y:ly,'text-anchor':'middle',style:'font:700 16px Inter,sans-serif;fill:#1b2016;paint-order:stroke;stroke:#f6f7ee;stroke-width:5px'},g).textContent=s.t;
 g.onclick=()=>{auto=false;show(i);};g.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();auto=false;show(i);}};return g;});
@@ -387,6 +389,6 @@ const er=[2021,2022,2023,2024,2025].map(y=>[y+'→'+String(y+1).slice(2),LB[y+'-
 dumb(document.getElementById('emp'),er,{min:2,max:6,step:1,u:'%',c1:OS,c2:CO,l1:'Diciembre',l2:'Enero siguiente',arrow:true,aria:'Desempleo en diciembre y en el enero siguiente',lab:x=>f1(x[1])+'% → '+f1(x[2])+'%'});
 }
 </script>
-<script src="../revista/navidad.js?v=1"></script>
+<script src="../revista/navidad.js?v=2"></script>
 </body>
 </html>

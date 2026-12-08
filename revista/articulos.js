@@ -10,7 +10,7 @@ window.ARTICULOS = [
     resumen: "Cada diciembre las ventas suben 54% en el país y se duplican en El Oro, y cada enero caen. Pero una Navidad fuerte no deja un comienzo de año débil: la Navidad es termómetro, no motor. Ventas del SRI, consumo de los hogares y empleo, 2015–2026.",
     url: "/navidad/",
     portada: "navidad",
-    imagen: "/revista/img/navidad.svg"
+    imagen: "/revista/img/navidad.jpg"
   },
   {
     titulo: "¿Ganamos más o gastamos más?",
