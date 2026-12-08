@@ -29,15 +29,37 @@ const css=`
 @keyframes ecmToca{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
 .ecm-nieve{position:fixed;inset:0;z-index:9998;pointer-events:none}
 .ecmx{position:fixed;inset:0;z-index:9999;overflow:hidden}
-.ecmx .fondo{position:absolute;inset:0;background:radial-gradient(120% 90% at 50% 40%,rgba(253,253,246,.96),rgba(236,240,173,.94) 70%,rgba(199,212,13,.9));opacity:0}
 .ecmx .clon{position:absolute;left:0;top:0;transform-origin:0 0;overflow:visible;z-index:2;filter:drop-shadow(0 18px 30px rgba(27,32,22,.25))}
 .ecmx{cursor:pointer}
-.ecmx .cara{position:absolute;inset:0;clip-path:polygon(0 0,0 0,0 0);background:radial-gradient(120% 90% at 50% 30%,#2a3220,#141a10);z-index:1}
-.ecmx .cuerda{position:absolute;inset:0;width:100%;height:100%;z-index:3;overflow:visible;pointer-events:none}
-.ecmx .cuerda .cs{stroke:rgba(0,0,0,.16);stroke-width:3;stroke-linecap:round}.ecmx .cuerda .cl{stroke:#c7a200;stroke-width:2;stroke-linecap:round}
-.ecmx .bola{position:absolute;left:0;top:0;opacity:0;width:40px;height:48px;z-index:4;transform-origin:20px 4px;filter:drop-shadow(5px 9px 6px rgba(0,0,0,.3))}
-.ecmx .nums{position:absolute;inset:0;z-index:3;pointer-events:none}
-.ecmx .nums span{position:absolute;left:0;top:0;font:700 15px Oswald,sans-serif;color:#c7d40d;letter-spacing:.3px;white-space:nowrap;text-shadow:0 0 6px rgba(20,26,16,.55),0 1px 0 #1b2016;padding:0 4px}
+.ecmx .fondo{position:absolute;inset:0;opacity:0;background:radial-gradient(110% 80% at 50% 38%,#1d4a2c,#0e2417 60%,#07150d)}
+.ecmx .estrellas{position:absolute;inset:0;background-image:radial-gradient(1.5px 1.5px at 12% 18%,#fff,transparent),radial-gradient(1px 1px at 28% 72%,#fff,transparent),radial-gradient(1.5px 1.5px at 45% 12%,#ffe9a8,transparent),radial-gradient(1px 1px at 63% 30%,#fff,transparent),radial-gradient(2px 2px at 82% 16%,#fff,transparent),radial-gradient(1px 1px at 90% 64%,#ffe9a8,transparent),radial-gradient(1.5px 1.5px at 8% 86%,#fff,transparent),radial-gradient(1px 1px at 72% 88%,#fff,transparent),radial-gradient(1.2px 1.2px at 36% 44%,#fff,transparent),radial-gradient(1.2px 1.2px at 58% 58%,#ffe9a8,transparent);animation:ecmTit 2.4s ease-in-out infinite alternate}
+@keyframes ecmTit{from{opacity:.45}to{opacity:1}}
+.ecmx .saludo{position:absolute;left:0;right:0;text-align:center;opacity:0;padding:0 16px}
+.ecmx .saludo b{display:block;font:800 clamp(34px,9vw,58px)/1 Oswald,sans-serif;text-transform:uppercase;letter-spacing:.5px;background:linear-gradient(90deg,#fdfdf6,#ecf0ad,#c7d40d,#ffd23f,#fdfdf6);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:ecmBrillo 3s linear infinite}
+.ecmx .saludo span{display:block;margin-top:10px;font:500 14px Inter,sans-serif;color:#cfe0c4}
+@keyframes ecmBrillo{to{background-position:-200% 0}}
+/* decoración del mapa */
+.logo svg .dec .lz{animation:ecmChase 1.6s steps(3) infinite}
+.logo svg .dec .l1{animation-delay:-.53s}.logo svg .dec .l2{animation-delay:-1.06s}
+@keyframes ecmChase{0%,100%{opacity:1}33%{opacity:.35}66%{opacity:.75}}
+.logo svg .dec .fo{animation:ecmFo 1.4s ease-in-out infinite;animation-delay:calc(var(--i)*-.11s)}
+@keyframes ecmFo{0%,100%{opacity:1}50%{opacity:.4}}
+.logo svg .dec .oro{filter:drop-shadow(0 0 1.5px #ffd23f)}
+.logo svg .dec .destellos path{transform-box:fill-box;transform-origin:center;animation:ecmDest 2.2s ease-in-out infinite;animation-delay:calc(var(--i)*-.45s)}
+@keyframes ecmDest{0%,100%{transform:scale(.2);opacity:0}50%{transform:scale(1);opacity:1}}
+/* entrada en secuencia (versión grande) */
+.logo svg .dec.anim .nieveTop{animation:ecmCae .9s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes ecmCae{from{transform:translateY(-14px);opacity:0}to{transform:none;opacity:1}}
+.logo svg .dec.anim .rev{stroke-dasharray:1;animation:ecmTraza 1.6s ease-in-out .35s both}
+@keyframes ecmTraza{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+.logo svg .dec.anim .guirn{animation:ecmAparece .5s ease 1.4s both}
+.logo svg .dec.anim .fo{animation:ecmEnc .35s ease both,ecmFo 1.4s ease-in-out infinite;animation-delay:calc(1.5s + var(--i)*.08s),calc(2.6s + var(--i)*-.11s)}
+@keyframes ecmEnc{from{opacity:0;transform:scale(0)}to{opacity:1}}
+.logo svg .dec.anim .fo{transform-box:fill-box;transform-origin:center}
+.logo svg .dec.anim .oro{animation:ecmAparece .8s ease 2.2s both}
+.logo svg .dec.anim .destellos{animation:ecmAparece .6s ease 2.5s both}
+@keyframes ecmAparece{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.logo svg .dec *{animation:none!important}}
 .ecmx .hielo{position:absolute;width:9px;height:9px;background:#bfe0f0;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);z-index:3}
 `;
 const st=document.createElement('style');st.textContent=css;document.head.appendChild(st);
@@ -102,60 +124,61 @@ function nevar(ms){const c=document.createElement('canvas');c.className='ecm-nie
  if(k<ms)requestAnimationFrame(f);else c.remove();})(t0);}
 
 let corriendo=false;
+/* decoración navideña del mapa: nieve encima, luces en el contorno,
+   guirnalda en la línea ecuatorial, Galápagos que brillan y destellos */
+function decorar(sv,grande){
+ if(sv.querySelector('.dec'))return;
+ const m=sv.querySelector('g.mapa');if(!m)return;const ps=m.querySelectorAll('path');const tierra=ps[0],islas=ps[1];
+ const d=el('g',{class:'dec'+(grande?' anim':'')});const gp=sv.querySelector('.gorro');if(gp)sv.insertBefore(d,gp.parentNode);else sv.appendChild(d);
+ const df=el('defs',{},d);const mk=el('mask',{id:'mlu'+(grande?'g':'p')},df);
+ el('path',{class:'rev',d:tierra.getAttribute('d'),fill:'none',stroke:'#fff','stroke-width':6,pathLength:1},mk);
+ // luces en el contorno
+ const lu=el('g',{class:'luces',mask:`url(#mlu${grande?'g':'p'})`},d);
+ [['#ff4d3d',0],['#ffd23f',2.6],['#5cc8ff',5.2]].forEach(([c,o],i)=>el('path',{class:'lz l'+i,d:tierra.getAttribute('d'),fill:'none',stroke:c,'stroke-width':1.5,'stroke-linecap':'round','stroke-dasharray':'0 7.8','stroke-dashoffset':-o},lu));
+ // nieve sobre el recuadro
+ el('path',{class:'nieveTop',d:'M2 13C2 6 6 2 12 2H48C54 2 58 6 58 13C56 15.5 54 15.5 52.5 13.5C50.5 16 47.5 16.5 45.5 13.8C43 16.8 39.5 16.6 37.5 13.6C35 16 32 16 30.5 13.7C28 16.5 24.5 16.3 22.8 13.6C20.5 15.8 17.6 15.6 16 13.4C13.8 16.4 10 16 8.5 13.3C6.5 15.5 3.8 15.3 2 13Z',fill:'#fff',stroke:'#d6e9f4','stroke-width':.6},d);
+ // guirnalda ecuatorial
+ const gz=el('g',{class:'guirn'},d);el('path',{d:'M2 30Q16 33 30 30T58 30',fill:'none',stroke:'#2f5d1c','stroke-width':1},gz);
+ for(let i=0;i<13;i++){const x=4+i*4.33,y=30+Math.sin(i/12*Math.PI*2)*-1.1+1.2;el('circle',{class:'fo',cx:x,cy:y,r:1.15,fill:['#ff4d3d','#ffd23f','#5cc8ff','#ff8fd0'][i%4],style:`--i:${i}`},gz);}
+ // Galápagos doradas
+ if(islas){el('path',{class:'oro',d:islas.getAttribute('d'),fill:'#ffd23f'},d);}
+ // destellos
+ const ds=el('g',{class:'destellos'},d);[[8,40],[52,44],[47,8],[14,50],[56,34]].forEach(([x,y],i)=>el('path',{d:`M${x} ${y-2.6}L${x+.7} ${y-.7}L${x+2.6} ${y}L${x+.7} ${y+.7}L${x} ${y+2.6}L${x-.7} ${y+.7}L${x-2.6} ${y}L${x-.7} ${y-.7}Z`,fill:'#fff',style:`--i:${i}`},ds));
+}
 function jugar(){
  if(corriendo)return;corriendo=true;if(pista){pista.remove();pista=null;}try{localStorage.setItem('ecm_nav_toque','1');}catch(e){}
- cascabeles();nevar(RM?3000:10000);
- if(RM){logo.classList.remove('helado');setTimeout(()=>corriendo=false,1200);return;}
+ cascabeles();nevar(RM?3000:9000);
+ if(RM){logo.classList.remove('helado');decorar(svg,false);setTimeout(()=>corriendo=false,1200);return;}
  const r=svg.getBoundingClientRect(),W=innerWidth,H=innerHeight;
- const S=Math.min(W*.56,H*.38,340),k=S/r.width,cx=W/2,cy=H*.42,tx=cx-S/2,ty=cy-S/2;
+ const S=Math.min(W*.66,H*.42,380),k=S/r.width,cx=W/2,cy=H*.40,tx=cx-S/2,ty=cy-S/2;
  const ov=document.createElement('div');ov.className='ecmx';ov.setAttribute('aria-hidden','true');
- ov.innerHTML='<div class="fondo"></div><div class="cara"></div><svg class="cuerda"><line class="cs"/><line class="cl"/></svg><div class="nums"></div>';
+ ov.innerHTML=`<div class="fondo"><i class="estrellas"></i></div><div class="saludo" style="top:${cy+S/2+34}px"><b>¡Feliz Navidad!</b><span>Dile sí a los datos, también en diciembre</span></div>`;
+ const old=svg.querySelector('.dec');if(old)old.remove();
  const clon=svg.cloneNode(true);clon.classList.add('clon');clon.style.width=r.width+'px';clon.style.height=r.height+'px';clon.style.transform=`translate(${r.left}px,${r.top}px)`;
  const wrap=document.createElement('div');wrap.className='helado logo';wrap.style.cssText='position:absolute;inset:0;pointer-events:none;z-index:2';wrap.appendChild(clon);ov.appendChild(wrap);
- const bola=document.createElement('div');bola.className='bola';bola.innerHTML='<svg viewBox="0 0 40 48"><path d="M16 9h8v5h-8z" fill="#c7a200"/><circle cx="20" cy="6" r="3.2" fill="none" stroke="#c7a200" stroke-width="1.6"/><circle cx="20" cy="30" r="16" fill="#cf2f2b"/><path d="M5 27c10 4 20 4 30 0" stroke="#fff" stroke-width="2" fill="none" opacity=".85"/><path d="M6.5 34c9 3.5 18 3.5 27 0" stroke="#c7a200" stroke-width="1.6" fill="none"/><circle cx="13" cy="22" r="3.4" fill="#fff" opacity=".35"/></svg>';ov.appendChild(bola);
  document.body.appendChild(ov);svg.style.visibility='hidden';
- const fondo=ov.querySelector('.fondo'),cara=ov.querySelector('.cara'),cs=ov.querySelector('.cs'),cl=ov.querySelector('.cl'),nums=ov.querySelector('.nums');
- const A=[];const an=(e,kf,o)=>{const x=e.animate(kf,Object.assign({fill:'forwards',easing:'cubic-bezier(.2,.8,.2,1)'},o));A.push(x);return x;};
+ const fondo=ov.querySelector('.fondo'),sal=ov.querySelector('.saludo');
+ const an=(e,kf,o)=>e.animate(kf,Object.assign({fill:'forwards',easing:'cubic-bezier(.2,.8,.2,1)'},o));
  const at=(x,y)=>`translate(${x}px,${y}px)`;
  // 1) deshielo
  an(clon,[{transform:at(r.left,r.top)+' rotate(0)'},{transform:at(r.left,r.top)+' rotate(-4deg)'},{transform:at(r.left,r.top)+' rotate(4deg)'},{transform:at(r.left,r.top)+' rotate(-2deg)'},{transform:at(r.left,r.top)+' rotate(0)'}],{duration:650,easing:'ease-in-out'});
  setTimeout(()=>{wrap.classList.remove('helado');logo.classList.remove('helado');
-  for(let i=0;i<10;i++){const h=document.createElement('i');h.className='hielo';ov.appendChild(h);const g=Math.random()*Math.PI*2,d=40+Math.random()*60,x0=r.left+r.width/2,y0=r.top+r.height/2;
-   an(h,[{transform:at(x0,y0)+' scale(1)',opacity:1},{transform:at(x0+Math.cos(g)*d,y0+Math.sin(g)*d+50)+' scale(.3) rotate(160deg)',opacity:0}],{duration:900,easing:'cubic-bezier(.2,.6,.4,1)'});}},380);
- // 2) crece hasta el centro
- setTimeout(()=>{an(fondo,[{opacity:0},{opacity:1}],{duration:700});
-  an(clon,[{transform:at(r.left,r.top)+' scale(1)'},{transform:at(tx,ty)+` scale(${k})`}],{duration:950,easing:'cubic-bezier(.5,0,.2,1)'});},900);
- // 3) péndulo: una cuerda cruza por el medio, invierte la página y por ella pasan números
- const base=Math.max(.72*H,Math.min(1.9*H,1.25*W)),px=W/2,py=Math.min(.7*H-base,-(W/2)/Math.tan(.72)),L=.86*H-py;
- const s={a:.62,w:0};let raf=0,t0=0,last=0,acc=0,fase='baja',sube=0,spawn=0;
- const der=(a)=>{const c=Math.cos(a),sn=Math.sin(a),f=q=>(q[0]-px)*c-(q[1]-py)*sn,B=[[0,0],[W,0],[W,H],[0,H]],o=[];for(let i=0;i<4;i++){const P=B[i],Q=B[(i+1)%4],fa=f(P),fb=f(Q);if(fa>=0)o.push(P);if((fa>=0)!==(fb>=0)){const t=fa/(fa-fb);o.push([P[0]+(Q[0]-P[0])*t,P[1]+(Q[1]-P[1])*t]);}}return o;};
- const rnd=()=>{const t=Math.random();if(t<.25)return(Math.random()*100).toFixed(1).replace('.',',')+'%';if(t<.45)return Math.round(Math.random()*90000).toLocaleString('es-EC');if(t<.6)return(Math.random()*3).toFixed(2).replace('.',',');if(t<.75)return String(2000+Math.floor(Math.random()*27));if(t<.88)return(Math.random()<.5?'+':'−')+(Math.random()*20).toFixed(1).replace('.',',');return '$'+Math.round(Math.random()*999);};
- const N=[];
- const paso=(now)=>{raf=requestAnimationFrame(paso);if(!t0){t0=last=now;}const dt=Math.min(.05,(now-last)/1000);last=now;const T=(now-t0)/1000;
-  acc+=dt;while(acc>=1/240){const amp=Math.acos(Math.max(-1,1-((s.w*s.w)/(2*4.6)+(1-Math.cos(s.a)))));const pump=fase==='baja'&&T>.8?Math.max(-.7,Math.min(.9,9*(.62-amp)))*s.w/(Math.abs(s.w)+.25):0;
-   s.w+=(-4.6*Math.sin(s.a)-.2*s.w+pump)/240;s.a+=s.w/240;acc-=1/240;}
-  const drop=fase==='sube'?Math.max(0,1-(T-sube)/.8):(()=>{const u=Math.max(0,T-.05);const kk=1-Math.exp(-5.2*u)*Math.cos(7.5*u);return .4+.6*Math.min(1.04,kk);})();
-  const rl=L*drop,ex=px+rl*Math.sin(s.a),ey=py+rl*Math.cos(s.a);
-  const P=der(s.a);cara.style.clipPath=drop>0.02&&P.length?'polygon('+P.map(q=>q[0].toFixed(1)+'px '+q[1].toFixed(1)+'px').join(',')+')':'polygon(0 0,0 0,0 0)';
-  for(const [ln,dx,dy] of [[cs,6,9],[cl,0,0]]){ln.setAttribute('x1',px+dx);ln.setAttribute('y1',py+dy);ln.setAttribute('x2',ex+dx);ln.setAttribute('y2',ey+dy);}
-  bola.style.transform=`translate(${ex-20}px,${ey-4}px) rotate(${(-s.a*57.3).toFixed(1)}deg)`;bola.style.opacity=drop>0.05?1:0;
-  // números que bajan por la cuerda
-  if(fase==='baja'&&now-spawn>110){spawn=now;const e=document.createElement('span');e.textContent=rnd();nums.appendChild(e);N.push({e,u:-py/rl*0.98+Math.random()*.04,v:.18+Math.random()*.12,side:Math.random()<.5?-1:1});}
-  const c=Math.cos(s.a),sn=Math.sin(s.a);
-  for(let i=N.length-1;i>=0;i--){const n=N[i];n.u+=n.v*dt;const d=n.u*rl;const x=px+d*sn+n.side*c*14,y=py+d*Math.cos(s.a)-n.side*sn*14;
-   if(n.u>1||y>H+30||fase==='sube'&&drop<.3){n.e.remove();N.splice(i,1);continue;}
-   n.e.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) translate(${n.side<0?'-100%':'0'},-50%)`;}
- };
- setTimeout(()=>{raf=requestAnimationFrame(paso);},1900);
- // 4) la cuerda sube y el mapa regresa a su puesto con el gorrito
+  for(let i=0;i<12;i++){const h=document.createElement('i');h.className='hielo';ov.appendChild(h);const g=Math.random()*Math.PI*2,dd=40+Math.random()*70,x0=r.left+r.width/2,y0=r.top+r.height/2;
+   an(h,[{transform:at(x0,y0)+' scale(1)',opacity:1},{transform:at(x0+Math.cos(g)*dd,y0+Math.sin(g)*dd+50)+' scale(.3) rotate(160deg)',opacity:0}],{duration:900,easing:'cubic-bezier(.2,.6,.4,1)'});}},380);
+ // 2) crece hasta el centro, sobre una noche de Navidad
+ setTimeout(()=>{an(fondo,[{opacity:0},{opacity:1}],{duration:800});
+  an(clon,[{transform:at(r.left,r.top)+' scale(1)'},{transform:at(tx,ty)+` scale(${k})`}],{duration:1000,easing:'cubic-bezier(.5,0,.2,1)'});},900);
+ // 3) se vuelve navideño: nieve, luces, guirnalda, islas doradas, destellos
+ setTimeout(()=>{decorar(clon,true);const g=clon.querySelector('.gorro');if(g){g.classList.add('bote');}},1950);
+ setTimeout(()=>an(sal,[{opacity:0,transform:'translateY(16px) scale(.96)'},{opacity:1,transform:'none'}],{duration:700}),4200);
+ // 4) regresa a su puesto, ya decorado y con el gorrito
  let fin=null;
- const volver=()=>{if(fin)return;clearTimeout(tv);fin=true;fase='sube';sube=t0?(performance.now()-t0)/1000:0;if(!t0){t0=performance.now();}
-  an(cara,[{opacity:1},{opacity:0}],{duration:700,delay:300});
-  const s2=svg.getBoundingClientRect();
-  an(clon,[{transform:getComputedStyle(clon).transform},{transform:at(s2.left,s2.top)+' scale(1)'}],{duration:900,delay:500,easing:'cubic-bezier(.5,0,.2,1)'});
-  an(fondo,[{opacity:1},{opacity:0}],{duration:700,delay:800});
-  setTimeout(()=>{cancelAnimationFrame(raf);ov.remove();svg.style.visibility='';const g=svg.querySelector('.gorro');if(g){g.classList.remove('bote');void g.getBBox();g.classList.add('bote');}corriendo=false;},1550);};
- const tv=setTimeout(volver,8200);
+ const volver=()=>{if(fin)return;clearTimeout(tv);fin=true;if(!clon.querySelector('.dec'))decorar(clon,true);
+  const s2=svg.getBoundingClientRect();an(sal,[{opacity:1},{opacity:0}],{duration:300});
+  an(clon,[{transform:getComputedStyle(clon).transform},{transform:at(s2.left,s2.top)+' scale(1)'}],{duration:950,delay:150,easing:'cubic-bezier(.5,0,.2,1)'});
+  an(fondo,[{opacity:getComputedStyle(fondo).opacity},{opacity:0}],{duration:700,delay:450});
+  setTimeout(()=>{ov.remove();decorar(svg,false);svg.style.visibility='';const g=svg.querySelector('.gorro');if(g){g.classList.remove('bote');void g.getBBox();g.classList.add('bote');}corriendo=false;},1150);};
+ const tv=setTimeout(volver,7600);
  ov.addEventListener('click',()=>volver());
  addEventListener('keydown',function esc(e){if(e.key==='Escape'){volver();removeEventListener('keydown',esc);}});
 }
