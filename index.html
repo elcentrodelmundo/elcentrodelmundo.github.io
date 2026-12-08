@@ -168,7 +168,7 @@ b.addEventListener('pointerup',up);b.addEventListener('pointerleave',up);b.addEv
 const sec=document.getElementById('intro');
 let seen=false;try{seen=localStorage.getItem('ecm_intro_v1')==='1';}catch(e){}
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-addEventListener('DOMContentLoaded',()=>{const f=(window.ARTICULOS||[])[0];const e=document.getElementById('ultima');if(f&&e)e.href=f.url;});
+addEventListener('DOMContentLoaded',()=>{const f=(window.ARTICULOS||[])[0];if(f)document.getElementById('ultima').href=f.url;});
 const close=()=>{if(!sec.isConnected)return;sec.classList.add('fuera');document.documentElement.style.overflow='';try{tl&&tl.kill();}catch(e){}
 try{if(AC){master.gain.setTargetAtTime(0,AC.currentTime,.25);setTimeout(()=>AC.close(),1200);}}catch(e){}setTimeout(()=>sec.remove(),700);};
 let tl=null,AC=null,master=null,padOn=false;
