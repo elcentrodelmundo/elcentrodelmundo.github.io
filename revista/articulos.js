@@ -3,6 +3,16 @@
 // secciones válidas: "Economía", "Minería", "Finanzas públicas", "Comercio exterior", "Datos"
 window.ARTICULOS = [
   {
+    titulo: "Diciembre gasta, ¿enero paga?",
+    secciones: ["Economía", "Datos"],
+    fecha: "7 de diciembre de 2026",
+    autor: "Freddy Ortega",
+    resumen: "Cada diciembre las ventas suben 54% en el país y se duplican en El Oro, y cada enero caen. Pero una Navidad fuerte no deja un comienzo de año débil: la Navidad es termómetro, no motor. Ventas del SRI, consumo de los hogares y empleo, 2015–2026.",
+    url: "/navidad/",
+    portada: "navidad",
+    imagen: "/revista/img/navidad.svg"
+  },
+  {
     titulo: "¿Ganamos más o gastamos más?",
     secciones: ["Economía", "Finanzas públicas", "Datos"],
     fecha: "5 de diciembre de 2026",
