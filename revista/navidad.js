@@ -112,54 +112,134 @@ function nevar(ms){const c=document.createElement('canvas');c.className='ecm-nie
  if(k<ms)requestAnimationFrame(f);else c.remove();})(t0);}
 
 
-/* cada 5 minutos: nieve en toda la página y pasa Santa en su trineo */
-const SANTA_SVG=`<svg viewBox="0 0 320 120" aria-hidden="true">
-<g class="estela"><circle cx="2" cy="72" r="1.6"/><circle cx="-14" cy="66" r="1.2"/><circle cx="-28" cy="76" r="1"/></g>
-<path d="M20 92 C70 100 120 100 150 90" fill="none" stroke="#c7a200" stroke-width="3" stroke-linecap="round"/>
-<path d="M150 90 c10 -4 12 -14 4 -16" fill="none" stroke="#c7a200" stroke-width="3" stroke-linecap="round"/>
-<path d="M40 86 l-4 8 M110 86 l4 8" stroke="#c7a200" stroke-width="2.5"/>
-<path d="M14 64 h104 q14 0 18 -24 h6 q-2 44 -34 48 H30 q-16 0 -16 -14z" fill="#c0272d"/>
-<path d="M16 70 h100 q12 0 16 -20" fill="none" stroke="#ffd23f" stroke-width="2"/>
-<path d="M18 40 q2 -20 24 -18 q18 2 16 24 q-20 6 -40 -6z" fill="#8a5a2b"/><path d="M30 26 q10 4 20 0" stroke="#5e3b19" stroke-width="2" fill="none"/>
-<circle cx="78" cy="48" r="17" fill="#d62f2f"/><rect x="62" y="52" width="32" height="5" fill="#1b2016"/><rect x="75" y="51" width="6" height="7" fill="#ffd23f"/>
-<circle cx="80" cy="27" r="9" fill="#f5c9a3"/>
-<path d="M71 29 q9 18 18 0 q-2 4 -9 4 q-7 0 -9 -4z" fill="#fff"/>
-<path d="M70 23 q4 -16 20 -10 q6 3 8 10 z" fill="#d62f2f"/><rect x="69" y="20" width="22" height="5" rx="2.5" fill="#fff"/><circle cx="99" cy="25" r="3.4" fill="#fff"/>
-<circle cx="83" cy="27" r="1.2" fill="#1b2016"/>
-<g class="brazo"><path d="M90 44 l14 -14" stroke="#d62f2f" stroke-width="6" stroke-linecap="round"/><circle cx="105" cy="29" r="4" fill="#fff"/></g>
-<path d="M120 50 C150 40 175 44 196 52 M120 52 C160 54 220 56 252 52" fill="none" stroke="#7a4a1c" stroke-width="1.4"/>
-<g class="reno r1"><ellipse cx="208" cy="58" rx="20" ry="8.5" fill="#8b5a2b"/><path d="M222 54 l10 -14 l8 2 l-4 8 l-8 10z" fill="#8b5a2b"/><path d="M233 41 l-4 -10 M233 41 l6 -9 M231 35 l-6 -2 M236 35 l5 -4" stroke="#5e3b19" stroke-width="1.8" stroke-linecap="round"/><circle cx="240" cy="44" r="2" fill="#5e3b19"/>
-<g class="patas"><path d="M194 63 l-12 6 M198 64 l-10 9 M218 63 l12 5 M222 62 l13 2" stroke="#6b4423" stroke-width="2.6" stroke-linecap="round"/></g><path d="M188 55 l-6 -3" stroke="#8b5a2b" stroke-width="3" stroke-linecap="round"/></g>
-<g class="reno r2"><ellipse cx="266" cy="52" rx="20" ry="8.5" fill="#9b6631"/><path d="M280 48 l10 -14 l8 2 l-4 8 l-8 10z" fill="#9b6631"/><path d="M291 35 l-4 -10 M291 35 l6 -9 M289 29 l-6 -2 M294 29 l5 -4" stroke="#5e3b19" stroke-width="1.8" stroke-linecap="round"/><circle cx="299" cy="38" r="3" fill="#e2231a"/>
-<g class="patas"><path d="M252 57 l-12 6 M256 58 l-10 9 M276 57 l12 5 M280 56 l13 2" stroke="#6b4423" stroke-width="2.6" stroke-linecap="round"/></g><path d="M246 49 l-6 -3" stroke="#9b6631" stroke-width="3" stroke-linecap="round"/></g>
+/* cada 5 minutos: nieve en toda la página y pasa Santa en su trineo, con cascabeles */
+const RENO=(id,nariz)=>`<g class="reno ${id}">
+<path class="cola" d="M-33 -6c-7-5-10 1-5 4z" fill="#f4efe6"/>
+<g class="pata ph1" style="transform-origin:-20px 4px"><path d="M-20 4L-34 14L-46 15" stroke="url(#gPata)" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M-46 15l-5 1" stroke="#2b1c10" stroke-width="5" stroke-linecap="round"/></g>
+<g class="pata ph2" style="transform-origin:-14px 6px"><path d="M-14 6L-24 17L-36 20" stroke="url(#gPata)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M-36 20l-5 1" stroke="#2b1c10" stroke-width="4.5" stroke-linecap="round"/></g>
+<ellipse cx="0" cy="0" rx="35" ry="14.5" fill="url(#gReno)"/>
+<ellipse cx="-2" cy="7" rx="26" ry="6" fill="#e2c39b" opacity=".75"/>
+<g class="pata pf1" style="transform-origin:22px 4px"><path d="M22 4L36 14L50 12" stroke="url(#gPata)" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M50 12l5-1" stroke="#2b1c10" stroke-width="5" stroke-linecap="round"/></g>
+<g class="pata pf2" style="transform-origin:16px 6px"><path d="M16 6L26 18L40 19" stroke="url(#gPata)" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M40 19l5 0" stroke="#2b1c10" stroke-width="4.5" stroke-linecap="round"/></g>
+<path d="M20 -8C28 -16 33 -27 37 -33L49 -29C45 -19 40 -7 30 4Z" fill="url(#gReno)"/>
+<path d="M28 -18C31 -23 34 -28 37 -31" stroke="#f4efe6" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+<g class="cabeza" style="transform-origin:42px -30px">
+<path d="M45 -38C42 -49 37 -55 30 -60M41 -49C35 -51 31 -49 29 -45M38 -54C40 -61 45 -63 50 -66M50 -38C52 -49 57 -55 64 -60M55 -49C61 -50 64 -47 66 -43M59 -55C58 -61 60 -65 64 -68" stroke="#7a5230" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<ellipse cx="50" cy="-32" rx="12" ry="8" fill="url(#gReno)" transform="rotate(12 50 -32)"/>
+<ellipse cx="60" cy="-28" rx="7" ry="5.5" fill="#c99a6a"/>
+<path d="M43 -38l-10-6l5 9z" fill="#8a5a30"/><path d="M42 -38.5l-6-3.4l3 5z" fill="#e8c9a6"/>
+<circle cx="52" cy="-35" r="1.7" fill="#1b1209"/><circle cx="52.5" cy="-35.6" r=".5" fill="#fff"/>
+${nariz?'<circle class="brillo" cx="66" cy="-28" r="8" fill="url(#gNariz)"/><circle cx="66" cy="-28" r="3.4" fill="#ff2a1f"/>':'<circle cx="66" cy="-28" r="3" fill="#2b1c10"/>'}
+</g>
+<path d="M20 -12C27 -4 29 5 24 13" stroke="#b3201c" stroke-width="4.5" fill="none"/>
+<g class="cascabeles"><circle cx="24.5" cy="-5" r="2.8" fill="url(#gOro)"/><circle cx="26.5" cy="1.5" r="2.8" fill="url(#gOro)"/><circle cx="25.5" cy="8" r="2.8" fill="url(#gOro)"/></g>
+<path d="M-12 -14C0 -17 12 -16 20 -12" stroke="#b3201c" stroke-width="3.5" fill="none"/>
+</g>`;
+const SANTA_SVG=`<svg viewBox="0 0 470 190" aria-hidden="true">
+<defs>
+<linearGradient id="gTraje" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ef4b43"/><stop offset=".6" stop-color="#c62026"/><stop offset="1" stop-color="#8e1218"/></linearGradient>
+<linearGradient id="gPiel" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbd9c0"/><stop offset="1" stop-color="#e9a78a"/></linearGradient>
+<linearGradient id="gPiel2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d9e2ea"/></linearGradient>
+<linearGradient id="gTrineo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d32f2f"/><stop offset=".55" stop-color="#9b1515"/><stop offset="1" stop-color="#5e0b0b"/></linearGradient>
+<linearGradient id="gOro" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1b8"/><stop offset=".5" stop-color="#e5b53a"/><stop offset="1" stop-color="#a87412"/></linearGradient>
+<linearGradient id="gReno" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98450"/><stop offset=".6" stop-color="#8a5a30"/><stop offset="1" stop-color="#5f3c1d"/></linearGradient>
+<linearGradient id="gPata" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a5a30"/><stop offset="1" stop-color="#4e3117"/></linearGradient>
+<linearGradient id="gSaco" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b98d5c"/><stop offset="1" stop-color="#6f4a24"/></linearGradient>
+<radialGradient id="gNariz"><stop offset="0" stop-color="#ff5a4a" stop-opacity=".9"/><stop offset="1" stop-color="#ff2a1f" stop-opacity="0"/></radialGradient>
+</defs>
+<g class="estela"><circle cx="4" cy="132" r="2"/><circle cx="-14" cy="124" r="1.5"/><circle cx="-30" cy="136" r="1.2"/><circle cx="-46" cy="128" r="1"/></g>
+<path d="M30 160H168C190 160 204 148 202 132C200 120 186 120 186 131" fill="none" stroke="url(#gOro)" stroke-width="5" stroke-linecap="round"/>
+<path d="M58 140V160M146 140V160" stroke="url(#gOro)" stroke-width="4"/>
+<path d="M44 56C36 44 46 30 60 34C72 26 88 34 86 50C92 60 84 76 70 76H52C38 76 34 64 44 56Z" fill="url(#gSaco)"/>
+<rect x="48" y="30" width="20" height="18" rx="2" fill="#2e7d32"/><path d="M58 30v18M48 39h20" stroke="#ffd54f" stroke-width="3"/>
+<rect x="66" y="38" width="16" height="15" rx="2" fill="#1e5aa8"/><path d="M74 38v15M66 45.5h16" stroke="#e53935" stroke-width="3"/>
+<path d="M54 27c-4-6 2-8 4-3c2-5 8-3 4 3" stroke="#ffd54f" stroke-width="2" fill="none"/>
+<g class="santa">
+<g class="brazo2" style="transform-origin:106px 76px"><path d="M106 76C100 66 96 56 94 46" stroke="url(#gTraje)" stroke-width="11" stroke-linecap="round" fill="none"/><rect x="87" y="44" width="14" height="6" rx="3" fill="url(#gPiel2)" transform="rotate(-20 94 47)"/><circle cx="93" cy="39" r="6" fill="#1f1f1f"/></g>
+<ellipse cx="118" cy="88" rx="29" ry="27" fill="url(#gTraje)"/>
+<path d="M118 62V114" stroke="url(#gPiel2)" stroke-width="7"/>
+<rect x="90" y="93" width="56" height="8" fill="#1d1d1d"/><rect x="113" y="91" width="11" height="12" rx="2" fill="none" stroke="url(#gOro)" stroke-width="2.6"/>
+<circle cx="124" cy="48" r="15" fill="url(#gPiel)"/>
+<path d="M110 50C107 70 116 82 128 82C141 82 146 68 142 52C136 58 120 60 110 50Z" fill="url(#gPiel2)"/>
+<path d="M113 60c3 6 2 12-1 16M121 64c2 6 2 11 0 15M131 64c1 6 0 11-2 15M138 60c0 6-1 10-4 14" stroke="#c9d4dd" stroke-width="1.4" fill="none"/>
+<path d="M120 57C124 52 132 52 136 56C141 52 146 54 146 58C140 61 128 61 120 57Z" fill="#fff"/>
+<circle cx="138" cy="52" r="3.4" fill="#f08c7c"/>
+<circle cx="131" cy="54" r="4" fill="#f4a08f" opacity=".55"/>
+<path d="M128 42c2-2 6-2 8 0" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+<circle cx="132" cy="46" r="1.7" fill="#2b1c10"/>
+<path class="gorro2" d="M108 40C104 24 92 18 78 26C76 30 80 34 84 32C92 28 100 32 104 42Z" fill="url(#gTraje)"/>
+<path d="M107 42C110 26 130 22 140 36Z" fill="url(#gTraje)"/>
+<rect x="104" y="35" width="40" height="9" rx="4.5" fill="url(#gPiel2)"/>
+<circle class="pompon" cx="79" cy="29" r="6.5" fill="url(#gPiel2)"/>
+<path d="M140 80C152 82 160 84 168 84" stroke="url(#gTraje)" stroke-width="10" stroke-linecap="round" fill="none"/>
+<circle cx="170" cy="84" r="6.2" fill="#1f1f1f"/>
+</g>
+<path d="M22 104C20 78 42 68 56 80C62 86 58 98 50 100L156 104C176 104 186 90 188 76L198 78C198 112 178 140 140 140H52C32 140 24 126 22 104Z" fill="url(#gTrineo)"/>
+<path d="M50 100L156 104C174 104 184 92 187 80" fill="none" stroke="url(#gOro)" stroke-width="3.5"/>
+<path d="M40 82c-6 0-8 8-2 10c5 2 9-4 5-8" fill="none" stroke="url(#gOro)" stroke-width="3"/>
+<path d="M70 120c10-8 20 8 30 0c10-8 20 8 30 0" fill="none" stroke="url(#gOro)" stroke-width="2.5"/>
+<path class="riendas" d="M172 84C220 80 250 98 283 94M172 84C240 64 340 76 391 74" fill="none" stroke="#6b2a1a" stroke-width="1.8"/>
+<g transform="translate(262,104)">${RENO('r1',false)}</g>
+<g transform="translate(370,86)">${RENO('r2',true)}</g>
 </svg>`;
 const st2=document.createElement('style');st2.textContent=`
-.ecm-santa{position:fixed;left:0;top:0;z-index:9997;width:clamp(190px,30vw,300px);pointer-events:none;will-change:transform}
-.ecm-santa svg{width:100%;height:auto;display:block;overflow:visible;filter:drop-shadow(0 8px 10px rgba(27,32,22,.25))}
-.ecm-santa .brazo{transform-box:fill-box;transform-origin:0% 100%;animation:ecmSaluda .6s ease-in-out infinite alternate}
-@keyframes ecmSaluda{from{transform:rotate(-12deg)}to{transform:rotate(18deg)}}
-.ecm-santa .patas{transform-box:fill-box;transform-origin:center;animation:ecmGalope .35s ease-in-out infinite alternate}
-.ecm-santa .r2 .patas{animation-delay:-.17s}
-@keyframes ecmGalope{from{transform:scaleX(.85) rotate(-4deg)}to{transform:scaleX(1.1) rotate(4deg)}}
+.ecm-santa{position:fixed;left:0;top:0;z-index:9997;width:clamp(240px,40vw,440px);pointer-events:none;will-change:transform}
+.ecm-santa svg{width:100%;height:auto;display:block;overflow:visible;filter:drop-shadow(0 10px 12px rgba(20,26,16,.28))}
+.ecm-santa .brazo2{transform-box:view-box;animation:ecmSaluda .55s ease-in-out infinite alternate}
+@keyframes ecmSaluda{from{transform:rotate(-14deg)}to{transform:rotate(16deg)}}
+.ecm-santa .pata{transform-box:view-box}
+.ecm-santa .pf1,.ecm-santa .ph2{animation:ecmPata .42s ease-in-out infinite alternate}
+.ecm-santa .pf2,.ecm-santa .ph1{animation:ecmPata .42s ease-in-out infinite alternate-reverse}
+@keyframes ecmPata{from{transform:rotate(-14deg)}to{transform:rotate(16deg)}}
+.ecm-santa .cabeza{transform-box:view-box;animation:ecmCab .84s ease-in-out infinite alternate}
+@keyframes ecmCab{from{transform:rotate(-4deg)}to{transform:rotate(4deg)}}
+.ecm-santa .r2 .pata,.ecm-santa .r2 .cabeza{animation-delay:-.21s}
+.ecm-santa .cascabeles{animation:ecmCasc .12s linear infinite alternate}
+@keyframes ecmCasc{from{transform:translateY(-.8px)}to{transform:translateY(.8px)}}
+.ecm-santa .brillo{animation:ecmBri 1s ease-in-out infinite alternate}
+@keyframes ecmBri{from{opacity:.4}to{opacity:1}}
+.ecm-santa .santa{animation:ecmRebote .84s ease-in-out infinite alternate}
+@keyframes ecmRebote{from{transform:translateY(0)}to{transform:translateY(1.5px)}}
 .ecm-santa .estela circle{fill:#ffd23f;animation:ecmChispa .5s ease-in-out infinite alternate}
 @keyframes ecmChispa{from{opacity:.2}to{opacity:1}}
-.ecm-chispa{position:fixed;left:0;top:0;width:6px;height:6px;z-index:9996;pointer-events:none;background:#ffd23f;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
+.ecm-chispa{position:fixed;left:0;top:0;width:7px;height:7px;z-index:9996;pointer-events:none;background:#ffd23f;clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%)}
 @media(prefers-reduced-motion:reduce){.ecm-santa{display:none}}`;document.head.appendChild(st2);
+
+/* sonido: el navegador solo permite audio después de que la persona toque la página */
+let actx=null;
+const desbloquear=()=>{try{actx=actx||new (window.AudioContext||window.webkitAudioContext)();actx.resume();}catch(e){}};
+['pointerdown','keydown','touchstart'].forEach(ev=>addEventListener(ev,desbloquear,{passive:true}));
+function sonidoSanta(dur){
+ if(!actx||actx.state!=='running')return;
+ const t0=actx.currentTime,out=actx.createGain();out.gain.setValueAtTime(0,t0);out.gain.linearRampToValueAtTime(.5,t0+1.2);out.gain.setValueAtTime(.5,t0+dur-2);out.gain.linearRampToValueAtTime(0,t0+dur);out.connect(actx.destination);
+ // cascabeles del trineo: golpes metálicos cortos y desordenados
+ const nb=actx.createBuffer(1,actx.sampleRate*.08,actx.sampleRate),nd=nb.getChannelData(0);for(let i=0;i<nd.length;i++)nd[i]=(Math.random()*2-1)*Math.pow(1-i/nd.length,4);
+ for(let t=0;t<dur;t+=.09+Math.random()*.06){const at=t0+t;
+  const n=actx.createBufferSource();n.buffer=nb;const bp=actx.createBiquadFilter();bp.type='bandpass';bp.frequency.value=5200+Math.random()*2500;bp.Q.value=4;const g=actx.createGain();g.gain.value=.22;n.connect(bp);bp.connect(g);g.connect(out);n.start(at);
+  [3800,5600,7300].forEach((f,j)=>{const o=actx.createOscillator(),gg=actx.createGain();o.type='sine';o.frequency.value=f*(1+Math.random()*.03);gg.gain.setValueAtTime(0,at);gg.gain.linearRampToValueAtTime(.05/(j+1),at+.002);gg.gain.exponentialRampToValueAtTime(.0001,at+.16);o.connect(gg);gg.connect(out);o.start(at);o.stop(at+.18);});}
+ // melodía de campanitas: estribillo de "Jingle Bells" (dominio público, 1857)
+ const N={C:523.25,D:587.33,E:659.25,F:698.46,G:783.99};
+ const M=[['E',1],['E',1],['E',2],['E',1],['E',1],['E',2],['E',1],['G',1],['C',1.5],['D',.5],['E',4],['F',1],['F',1],['F',1.5],['F',.5],['F',1],['E',1],['E',1],['E',.5],['E',.5],['E',1],['D',1],['D',1],['E',1],['D',2],['G',2]];
+ let tt=t0+1,b=.24;
+ M.forEach(([k,d])=>{const f=N[k];[[1,.16],[2,.05],[3.01,.025]].forEach(([h,a])=>{const o=actx.createOscillator(),g=actx.createGain();o.type='sine';o.frequency.value=f*h;g.gain.setValueAtTime(0,tt);g.gain.linearRampToValueAtTime(a,tt+.008);g.gain.exponentialRampToValueAtTime(.0001,tt+Math.max(.5,d*b*2.2));o.connect(g);g.connect(out);o.start(tt);o.stop(tt+Math.max(.55,d*b*2.3));});tt+=d*b;});
+}
 let visitando=false;
 function visitaSanta(){
  if(visitando||document.hidden||(typeof corriendo!=='undefined'&&corriendo)||document.getElementById('intro'))return;
  if(RM){nevar(5000);return;}
- visitando=true;nevar(11000);
+ visitando=true;nevar(12000);
  const s=document.createElement('div');s.className='ecm-santa';s.innerHTML=SANTA_SVG;document.body.appendChild(s);
- const W=innerWidth,H=innerHeight,w=s.offsetWidth,y0=H*(.12+Math.random()*.12),dur=9000,t0=performance.now();let last=0;
+ const W=innerWidth,H=innerHeight,w=s.offsetWidth,y0=H*(.1+Math.random()*.12),dur=10000,t0=performance.now();let last=0;
+ sonidoSanta(dur/1000);
  (function f(t){const u=(t-t0)/dur;if(u>=1){s.remove();visitando=false;return;}
-  const x=-w+(W+w*2)*u,y=y0+Math.sin(u*Math.PI*3)*18-u*30,rot=Math.cos(u*Math.PI*3)*-4;
+  const x=-w+(W+w*2)*u,y=y0+Math.sin(u*Math.PI*3)*16-u*34,rot=Math.cos(u*Math.PI*3)*-3.5;
   s.style.transform=`translate(${x}px,${y}px) rotate(${rot}deg)`;
-  if(t-last>70){last=t;const c=document.createElement('i');c.className='ecm-chispa';document.body.appendChild(c);const cx=x+w*.04,cy=y+w*.25;
-   c.animate([{transform:`translate(${cx}px,${cy}px) scale(1)`,opacity:1},{transform:`translate(${cx-20}px,${cy+30+Math.random()*30}px) scale(.2)`,opacity:0}],{duration:1100,easing:'ease-out'}).onfinish=()=>c.remove();}
+  if(t-last>60){last=t;const c=document.createElement('i');c.className='ecm-chispa';document.body.appendChild(c);const cx=x+w*.02,cy=y+w*.29;
+   c.animate([{transform:`translate(${cx}px,${cy}px) scale(1)`,opacity:1},{transform:`translate(${cx-24}px,${cy+30+Math.random()*34}px) scale(.2)`,opacity:0}],{duration:1200,easing:'ease-out'}).onfinish=()=>c.remove();}
   requestAnimationFrame(f);})(t0);
 }
 setTimeout(visitaSanta,8000);setInterval(visitaSanta,5*60*1000);
+
 
 if(!ANIM)return;
 
