@@ -238,7 +238,13 @@ function visitaSanta(){
    c.animate([{transform:`translate(${cx}px,${cy}px) scale(1)`,opacity:1},{transform:`translate(${cx-24}px,${cy+30+Math.random()*34}px) scale(.2)`,opacity:0}],{duration:1200,easing:'ease-out'}).onfinish=()=>c.remove();}
   requestAnimationFrame(f);})(t0);
 }
-setTimeout(visitaSanta,8000);setInterval(visitaSanta,5*60*1000);
+/* horario: una visita de bienvenida por sesión y luego cada 10 a 15 minutos,
+   contando el tiempo entre páginas (portada y artículos) para no interrumpir la lectura */
+const prox=()=>Date.now()+(10+Math.random()*5)*60*1000;
+const leer=()=>{try{return +sessionStorage.getItem('ecm_santa_prox')||0;}catch(e){return 0;}};
+const fijar=v=>{try{sessionStorage.setItem('ecm_santa_prox',String(v));}catch(e){}};
+if(!leer())fijar(Date.now()+8000);
+setInterval(()=>{if(Date.now()>=leer()&&!visitando&&!document.hidden){fijar(prox());visitaSanta();}},4000);
 
 
 if(!ANIM)return;
