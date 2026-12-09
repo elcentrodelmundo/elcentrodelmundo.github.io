@@ -202,7 +202,7 @@ function jugar(){
  const r=svg.getBoundingClientRect(),W=innerWidth,H=innerHeight;
  const S=Math.min(W*.66,H*.42,380),k=S/r.width,cx=W/2,cy=H*.40,tx=cx-S/2,ty=cy-S/2;
  const ov=document.createElement('div');ov.className='ecmx';ov.setAttribute('aria-hidden','true');
- ov.innerHTML=`<div class="fondo"><i class="estrellas"></i></div><div class="saludo" style="top:${cy+S/2+34}px"><b>¡Se acercan las fiestas!</b><span>Feliz diciembre, curiosos</span></div>`;
+ ov.innerHTML=`<div class="fondo"><i class="estrellas"></i></div><div class="saludo" style="top:${cy+S/2+34}px"><b>¡Se aproximan las fiestas!</b><span>Feliz diciembre, curiosos</span></div>`;
  const old=svg.querySelector('.dec');if(old)old.remove();
  const clon=svg.cloneNode(true);clon.classList.add('clon');clon.style.width=r.width+'px';clon.style.height=r.height+'px';clon.style.transform=`translate(${r.left}px,${r.top}px)`;
  const wrap=document.createElement('div');wrap.className='helado logo';wrap.style.cssText='position:absolute;inset:0;pointer-events:none;z-index:2';wrap.appendChild(clon);ov.appendChild(wrap);
