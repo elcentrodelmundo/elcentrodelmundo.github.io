@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sube el sueldo, ¿y los precios? · El Centro del Mundo</title>
+<meta name="description" content="El salario básico sube a USD 500 en 2027. ¿La inflación se lo come? Sueldo, precios e informalidad en el Ecuador dolarizado, comparado con América Latina y los países nórdicos. Datos oficiales 2001–2025. Por Freddy Ortega.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../revista/estilo.css?v=12">
+<style>
+.art{max-width:860px;margin:0 auto;padding:34px max(4vw,16px) 0}
+.lede{font-size:19px;line-height:1.7;margin:28px 0 0}
+.lede2{font-size:19px;line-height:1.7;margin:18px 0 0}
+.lede::first-letter{float:left;font:700 64px/.85 "Oswald",sans-serif;color:var(--cobre);margin:6px 10px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:30px 0 0}
+.kpis div{background:#fff;padding:16px}
+.kpis b{display:block;font:700 clamp(28px,4vw,36px)/1.1 "Oswald",sans-serif;color:var(--azul);white-space:nowrap}
+.kpis small{color:var(--mut);font:400 13px/1.4 "Inter",sans-serif}
+.ilu img{display:block;width:100%;height:auto}
+.ilu figcaption{font:400 13px "Inter",sans-serif;color:var(--mut);padding-top:8px}
+.heroc{margin:26px 0 0;padding:16px 14px 10px;background:var(--suave);border:1px solid var(--line)}
+.heroc .t{font:700 15px "Inter",sans-serif;margin:0 0 4px}
+.fig{position:relative;min-height:340px}.fig canvas{position:absolute;inset:0;width:100%;height:100%}
+.blk{max-width:1100px;margin:0 auto;padding:44px max(4vw,16px) 0}
+.blk.gris{background:var(--suave);max-width:none;padding-bottom:40px;margin-top:44px}
+.blk.gris>.in{max-width:1100px;margin:0 auto}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.lg{display:flex;flex-wrap:wrap;gap:12px;font:400 13px "Inter",sans-serif;color:var(--mut);margin:8px 0}.lg i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.pc{background:#fff;border:1px solid var(--line);padding:16px 16px 14px;font:400 14px/1.5 "Inter",sans-serif}
+.pc h3{font:700 22px/1.1 "Oswald",sans-serif;text-transform:uppercase;margin:0}
+.pc .per{color:var(--mut);font-size:13px;margin:4px 0 10px}
+.pc dl{display:grid;grid-template-columns:auto auto;gap:4px 12px;margin:10px 0 0}
+.pc dt{color:var(--mut)}.pc dd{margin:0;text-align:right;font-weight:600;white-space:nowrap}
+.sem{display:flex;align-items:center;gap:10px;margin-top:4px}
+.sem .bar{flex:1;height:10px;background:#eef0e2;border-radius:5px;position:relative;overflow:hidden}
+.sem .bar span{position:absolute;inset:0 auto 0 0;border-radius:5px}
+.tag{font:700 12px "Inter",sans-serif;padding:3px 8px;border-radius:4px;white-space:nowrap}
+.tag.good{background:#e3f3d6;color:#2c5c0a}.tag.warn{background:#fbeec7;color:#6b4a00}.tag.crit{background:#f8dcd2;color:#7a2a12}
+.txt2 p,.txt2{font:400 17px/1.7 "Source Serif 4",Georgia,serif;max-width:76ch;margin:0 0 14px}
+.lect{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}.lect>div{border-left:4px solid #c7d40d;padding:4px 0 4px 14px}.lect h3{font:700 18px/1.2 "Oswald",sans-serif;text-transform:uppercase;margin:0 0 6px}.lect p{font:400 15px/1.6 "Inter",sans-serif;margin:0;color:#33403a}
+.met{font:400 14px/1.6 "Inter",sans-serif;color:var(--mut);max-width:72ch}
+.cta{display:inline-block;margin-top:14px;padding:12px 18px;background:var(--grad);border:1px solid #d5dc7a;border-radius:6px;font:600 15px "Inter",sans-serif;text-decoration:none;color:var(--ink)}
+.coment{max-width:860px;margin:40px auto 0;padding:28px max(4vw,16px) 0;border-top:1px solid var(--line)}
+.fuentes{max-width:1100px;margin:40px auto 0;padding:0 max(4vw,16px)}
+.flinks{list-style:none;padding:0;margin:10px 0 16px;display:grid;gap:8px}.flinks li{padding:10px 14px;border-left:4px solid #c7d40d;background:var(--suave)}.flinks a{font-weight:600;color:var(--ink);text-decoration:none}.flinks a:hover{text-decoration:underline}.flinks span{display:block;font-size:13px;color:var(--mut)}
+.vistas{font:500 14px "Inter",sans-serif;color:var(--mut);margin:6px 0 0}.vistas b{color:var(--ink)}
+.volver{display:inline-block;margin-top:14px;font:600 15px "Inter",sans-serif;color:var(--cobre);text-decoration:none}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0 0;font:500 14px "Inter",sans-serif}.share>span:first-child{color:var(--mut)}.share a,.share button{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font:600 13px "Inter",sans-serif;cursor:pointer}.share a:hover,.share button:hover{border-color:var(--ink)}.share .ok{color:#3f4c0a;font-size:13px}
+.hm{display:grid;grid-template-columns:44px repeat(12,1fr);gap:3px;font:600 11px "Inter",sans-serif;color:#5b6672}
+.hm .h{text-align:center;padding-bottom:2px}.hm .y{display:flex;align-items:center}
+.hm .c{aspect-ratio:1/1;border-radius:4px;cursor:pointer;border:2px solid transparent;transition:transform .15s}
+.hm .c.sel{border-color:#1b2016;transform:scale(1.08)}.hm .c.na{background:repeating-linear-gradient(45deg,#eef0e2,#eef0e2 3px,#fff 3px,#fff 6px);cursor:default}
+.hmleg{display:flex;align-items:center;gap:8px;font:400 12px "Inter",sans-serif;color:#5b6672;margin:10px 0 0}.hmleg i{flex:0 0 140px;height:10px;border-radius:5px;background:linear-gradient(90deg,#f4f6e4,#c7d40d 45%,#d0612c 80%,#8f3510)}
+.hmsel{font:600 14px "Inter",sans-serif;margin:8px 0 0;min-height:20px}
+.ciclo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center}
+@media(max-width:760px){.ciclo{grid-template-columns:1fr}}
+#cy{width:100%;height:auto;max-width:560px;margin:0 auto;display:block}
+#cy .st{cursor:pointer}#cy .st circle.b{transition:r .25s,fill .25s}#cy .st.on circle.b{fill:#d0612c}#cy .st.on text.n{fill:#fff}
+.cpanel{background:#fff;border:1px solid var(--line);border-left:5px solid #d0612c;padding:18px 18px 16px;min-height:210px}
+.cpanel .m{font:700 12px "Inter",sans-serif;letter-spacing:.08em;color:#d0612c;margin:0}
+.cpanel h3{font:700 26px/1.1 "Oswald",sans-serif;text-transform:uppercase;margin:4px 0 8px}
+.cpanel p{font:400 16px/1.6 "Source Serif 4",Georgia,serif;margin:0}
+.cpanel .dato{display:flex;align-items:baseline;gap:10px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.cpanel .dato b{font:700 34px/1 "Oswald",sans-serif;color:#3f4c0a;white-space:nowrap}.cpanel .dato small{font:400 13px/1.4 "Inter",sans-serif;color:var(--mut)}
+.cpanel .nav2{display:flex;gap:8px;margin-top:14px}.cpanel .nav2 button{min-height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);background:#fff;font:600 13px "Inter",sans-serif;cursor:pointer}
+.fig2{min-height:420px}
+.db svg{width:100%;height:auto;display:block}
+
+#cy .st .ico path{transition:stroke .25s}#cy .st.on .ico path{stroke:#fff;stroke-dasharray:1;animation:draw 1.1s ease-out both}
+#cy .st.on .ico{animation:bob 2.2s ease-in-out infinite}
+#cy .st circle.b{transform-box:fill-box;transform-origin:center}#cy .st.on circle.b{animation:pulse 2.2s ease-in-out infinite}
+#cy .st:hover circle.b{stroke:#d0612c}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -3px}}
+@keyframes pulse{0%,100%{filter:drop-shadow(0 0 0 rgba(208,97,44,0))}50%{filter:drop-shadow(0 0 10px rgba(208,97,44,.55))}}
+@media(prefers-reduced-motion:reduce){#cy *{animation:none!important}}
+.blk .fig,.blk .db,.blk #rad{max-width:720px;margin-left:auto;margin-right:auto}
+.fig{min-height:0;height:270px}.fig2{height:330px;max-width:520px!important}
+.heroc{max-width:640px;margin-left:auto!important;margin-right:auto!important}
+.hm{max-width:520px;margin:0 auto;gap:2px}.hm .c{border-radius:3px}.hmleg,.hmsel{max-width:520px;margin-left:auto;margin-right:auto}
+#cy{max-width:430px}.ciclo{max-width:960px;margin:0 auto}.cpanel{min-height:0}.cpanel h3{font-size:22px}.cpanel .dato b{font-size:28px}
+.db{max-width:460px!important}
+.kpis{max-width:760px;margin-left:auto;margin-right:auto}
+.blk h2{font-size:clamp(24px,3.2vw,34px)}
+@media(max-width:600px){.fig{height:250px}#sc{min-height:0}.blk .fig:has(#sc){height:300px}.fig2{height:300px}}
+.claves{background:#f4f6e4;border-left:5px solid #c7d40d;padding:16px 18px 6px;margin:26px 0}
+.claves .ct{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#3f4c0a;margin:0 0 8px}
+.claves ul{margin:0;padding-left:18px}.claves li{font:400 16px/1.55 Inter,sans-serif;margin:0 0 10px}
+.sub3{font:700 clamp(21px,3vw,26px)/1.2 Oswald,sans-serif;text-transform:uppercase;margin:34px 0 10px;color:#1b2016}
+.lede2{font:400 18px/1.75 "Source Serif 4",Georgia,serif;margin:0 0 14px}
+.txt2 p{max-width:68ch;font:400 18px/1.7 "Source Serif 4",Georgia,serif;margin:0 0 16px}
+.cat .ci{width:22px;height:22px;vertical-align:-5px;margin-right:8px;color:#cf2f2b}
+.kpis .ki{float:right;width:30px;height:30px;fill:none;stroke:#c7a200;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.paises{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px;margin:18px 0 22px}
+.pa{background:#fff;border:1px solid var(--line);border-top:4px solid #3f4c0a;padding:14px 16px}
+.pa .pt{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px}.pa .pt b{font:700 20px Oswald,sans-serif;text-transform:uppercase}
+.pa .tuit{font:700 11px Inter,sans-serif;letter-spacing:.06em;color:#fff;background:#1b2016;padding:3px 8px;border-radius:10px;}
+.pa p{font:400 15px/1.55 Inter,sans-serif;margin:0 0 8px}.pa .pk{font:600 13px Inter,sans-serif;color:#d0612c;margin:0}
+.bal{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:10px}@media(max-width:700px){.bal{grid-template-columns:1fr}}
+.bal>div{background:#fff;border:1px solid var(--line);padding:16px 18px}.bal .bueno{border-top:4px solid #3f4c0a}.bal .malo{border-top:4px solid #d0612c}
+.bal .h{font:700 13px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;margin:0 0 8px}.bal ul{margin:0;padding-left:18px}.bal li{font:400 15.5px/1.55 Inter,sans-serif;margin:0 0 8px}
+.carriles{max-width:860px;margin:14px auto 0}
+.carriles .cab,.carriles .fila,.carriles .pie{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.carriles .cab b{font:700 13px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:8px 12px;border-radius:8px;text-align:center}
+.carriles .cab b:first-child{background:#f1dccf;color:#8f3510}.carriles .cab b:last-child{background:#e4ebb8;color:#2b3a07}
+.carriles .fila{position:relative;margin-top:10px}
+.carriles .paso{position:relative;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px 12px 48px;opacity:0;transform:translateY(14px);transition:opacity .5s ease,transform .5s ease;transition-delay:calc(var(--i)*.35s)}
+.carriles.ver .paso{opacity:1;transform:none}.carriles .paso.b{transition-delay:calc(var(--i)*.35s + .15s)}
+.carriles .paso:after{content:"↓";position:absolute;left:50%;bottom:-17px;transform:translateX(-50%);color:#9aa47a;font:700 14px Inter,sans-serif}
+.carriles .fila:last-of-type .paso:after{content:none}
+.carriles .nu{position:absolute;left:12px;top:12px;width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font:700 13px Oswald,sans-serif;background:#1b2016;color:#ecf0ad}
+.carriles .paso.a .nu{background:#d0612c;color:#fff}
+.carriles .paso b{display:block;font:700 15px Inter,sans-serif;margin-bottom:3px}.carriles .paso p{margin:0;font:400 14px/1.5 Inter,sans-serif;color:#3a4230}
+.carriles .paso.freno{border:2px solid #d0612c;background:#fff6f1}.carriles .paso.freno .nu{background:#d0612c;color:#fff}
+.carriles .paso.salida{border:2px dashed #d0612c}
+.carriles .pie{margin-top:12px}.carriles .pie span{font:600 13px Inter,sans-serif;text-align:center;padding:8px;border-radius:8px}
+.carriles .pie span:first-child{color:#8f3510;background:#f1dccf}.carriles .pie span:last-child{color:#2b3a07;background:#e4ebb8}
+@media(max-width:560px){.carriles .paso{padding:10px 10px 10px 40px}.carriles .nu{left:8px;width:24px;height:24px}.carriles .paso b{font-size:14px}.carriles .paso p{font-size:13px}}
+.mini{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin:14px 0 8px}
+.mc{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 10px 6px}.mc.dol{border:2px solid #3f4c0a;background:#f7f9e6}
+.mc .mt{display:flex;justify-content:space-between;align-items:baseline}.mc .mt b{font:700 13px Inter,sans-serif}.mc .mt span{font:700 16px Oswald,sans-serif;color:#d0612c}.mc.dol .mt span{color:#3f4c0a}
+.mc svg{width:100%;height:auto;display:block;margin-top:2px}.mc .ms{display:flex;justify-content:space-between;font:400 10px Inter,sans-serif;color:#8a94a0}
+.fig2b{height:380px!important}.fig3{height:230px!important}@media(max-width:600px){.fig2b{height:340px!important}}
+
+@media(min-width:1000px){
+.colz{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:36px;align-items:start;margin-top:22px}
+.colz .fc .fig{max-width:none!important}
+.colz .txt2 p:first-child{margin-top:0}
+.colz.wide{width:min(1080px,92vw);position:relative;left:50%;transform:translateX(-50%);grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+.colz.hk .heroc{max-width:none!important;margin:0!important}
+.colz.hk .kpis{grid-template-columns:1fr 1fr;margin:0;max-width:none;height:100%}
+.blk>p:not(.cat):not(.sub):not(.note),.blk>.in>p:not(.cat):not(.sub):not(.note),.blk .txt2:not(.colz .txt2){columns:2;column-gap:40px;max-width:none}
+.blk .txt2:not(.colz .txt2) p{max-width:none;margin-top:0}
+}
+</style>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+window.OneSignalDeferred=window.OneSignalDeferred||[];
+OneSignalDeferred.push(async function(OneSignal){
+  await OneSignal.init({appId:"ecaeba86-72ee-4277-9803-f3d34081e9bc",serviceWorkerPath:"OneSignalSDKWorker.js",serviceWorkerParam:{scope:"/"},notifyButton:{enable:false}});
+  const b=document.getElementById('bell');if(!b)return;
+  const upd=()=>{const on=OneSignal.Notifications.permission&&OneSignal.User.PushSubscription.optedIn;b.querySelector('.tx').textContent=on?'Avisos activados':'Recibir avisos';b.classList.toggle('on',!!on);};
+  upd();OneSignal.Notifications.addEventListener('permissionChange',upd);OneSignal.User.PushSubscription.addEventListener('change',upd);
+  b.onclick=async()=>{if(OneSignal.Notifications.permission){await OneSignal.User.PushSubscription.optIn();}else{await OneSignal.Notifications.requestPermission();}upd();};
+});
+</script>
+<style>
+.mast{background:radial-gradient(circle at 94% 55%,rgba(199,212,13,.38),rgba(219,227,100,.12) 18%,transparent 34%),#fff}
+.bell{--x:50%;--y:50%;position:relative;overflow:hidden;isolation:isolate;margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;cursor:pointer;white-space:nowrap;
+font:600 14px "Inter",system-ui,sans-serif;color:#1b2016;-webkit-tap-highlight-color:transparent;
+background:linear-gradient(135deg,rgba(255,255,255,.62),rgba(255,255,255,.16) 55%,rgba(199,212,13,.22));
+-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);
+border:1px solid rgba(255,255,255,.75);
+box-shadow:inset 0 1px 1px rgba(255,255,255,.95),inset 0 -3px 8px rgba(122,135,0,.18),inset 0 0 0 1px rgba(170,180,20,.28),0 10px 28px -10px rgba(110,122,0,.55),0 2px 6px rgba(27,32,22,.08);
+transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
+.bell::before{content:"";position:absolute;inset:1px 10% auto;height:48%;border-radius:999px;background:linear-gradient(rgba(255,255,255,.85),rgba(255,255,255,0));pointer-events:none;z-index:-1}
+.bell::after{content:"";position:absolute;inset:-40%;background:radial-gradient(circle at var(--x) var(--y),rgba(255,255,255,.75),transparent 28%);opacity:0;transition:opacity .3s;pointer-events:none;z-index:-1}
+.bell:hover::after{opacity:.6}
+.bell:hover{transform:translateY(-1px) scale(1.03)}
+.bell.press{transform:scale(.9);transition:transform .12s}
+.bell.jelly{animation:jelly .6s cubic-bezier(.34,1.56,.64,1)}
+.bell .ic{display:inline-block;transform-origin:50% 10%}
+.bell.jelly .ic{animation:ring .7s ease}
+.bell .rip{position:absolute;border-radius:50%;width:12px;height:12px;margin:-6px 0 0 -6px;background:radial-gradient(circle,rgba(255,255,255,.95),rgba(199,212,13,.45) 60%,transparent 70%);transform:scale(0);animation:rip .65s ease-out forwards;pointer-events:none;z-index:-1}
+.bell.on{color:#3f4c0a}
+@keyframes jelly{0%{transform:scale(.9)}30%{transform:scale(1.08,.94)}50%{transform:scale(.97,1.04)}70%{transform:scale(1.02,.99)}100%{transform:scale(1)}}
+@keyframes ring{0%,100%{transform:rotate(0)}15%{transform:rotate(18deg)}30%{transform:rotate(-16deg)}45%{transform:rotate(12deg)}60%{transform:rotate(-8deg)}75%{transform:rotate(4deg)}}
+@keyframes rip{to{transform:scale(22);opacity:0}}
+@media(max-width:700px){.mast .wrap{position:relative;padding-right:62px}.mast{background:radial-gradient(circle at 100% 0%,rgba(199,212,13,.3),transparent 26%),#fff}.bell{position:absolute;top:10px;right:12px;width:40px;min-height:40px;height:40px;padding:0;justify-content:center;gap:0}.bell .tx{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.bell .ic{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.bell,.bell .ic{animation:none!important;transition:none!important}}
+</style>
+<script>
+addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('bell');if(!b)return;let ac=null;
+const snd=()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();const t=ac.currentTime,o=ac.createGain();o.gain.value=.22;o.connect(ac.destination);
+[[1318.5,0,.35],[1975.5,.0,.22],[2637,.06,.28]].forEach(([f,d,len])=>{const s=ac.createOscillator(),g=ac.createGain();s.type='sine';s.frequency.value=f;g.gain.setValueAtTime(0,t+d);g.gain.linearRampToValueAtTime(.5,t+d+.005);g.gain.exponentialRampToValueAtTime(.0001,t+d+len);s.connect(g);g.connect(o);s.start(t+d);s.stop(t+d+len+.02);});
+const n=ac.createBuffer(1,ac.sampleRate*.03,ac.sampleRate),c=n.getChannelData(0);for(let i=0;i<c.length;i++)c[i]=(Math.random()*2-1)*Math.exp(-i/(c.length*.15));const ns=ac.createBufferSource(),hp=ac.createBiquadFilter();hp.type='highpass';hp.frequency.value=3000;ns.buffer=n;ns.connect(hp);hp.connect(o);ns.start(t);}catch(e){}};
+b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.setProperty('--x',(e.clientX-r.left)/r.width*100+'%');b.style.setProperty('--y',(e.clientY-r.top)/r.height*100+'%');});
+b.addEventListener('pointerdown',e=>{b.classList.remove('jelly');b.classList.add('press');const r=b.getBoundingClientRect(),s=document.createElement('span');s.className='rip';s.style.left=(e.clientX-r.left)+'px';s.style.top=(e.clientY-r.top)+'px';b.appendChild(s);setTimeout(()=>s.remove(),700);snd();});
+const up=()=>{if(!b.classList.contains('press'))return;b.classList.remove('press');void b.offsetWidth;b.classList.add('jelly');};
+b.addEventListener('pointerup',up);b.addEventListener('pointerleave',up);b.addEventListener('animationend',e=>{if(e.animationName==='jelly')b.classList.remove('jelly');});});
+</script>
+<script data-goatcounter="https://elcentrodelmundo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>document.documentElement.classList.add('ecm-js');setTimeout(()=>document.querySelectorAll('.ilu img').forEach(i=>i.classList.add('ya')),7000)</script>
+<style>.ilu{overflow:hidden}.ilu img{transition:filter 2.2s cubic-bezier(.3,.6,.2,1),transform 2.8s cubic-bezier(.2,.7,.2,1)}.ecm-js .ilu img:not(.ya){filter:grayscale(1) brightness(1.7) contrast(.55) blur(5px);transform:scale(1.045)}</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+<a class="logo" href="../" aria-label="El Centro del Mundo, portada"><svg viewBox="0 0 60 60" aria-hidden="true"><defs><linearGradient id="lg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdfdf6"/><stop offset="1" stop-color="#c7d40d"/></linearGradient></defs><rect width="60" height="60" rx="12" fill="url(#lg0)"/><g fill="#1b2016" stroke="#1b2016" stroke-width="1" stroke-linejoin="round"><path d="M38.2,39.3L38.0,39.9L37.9,40.1L37.8,40.8L37.6,41.1L37.4,41.6L37.2,42.1L36.6,43.4L36.8,44.1L36.6,44.6L35.9,45.1L35.3,45.9L35.1,46.4L34.7,47.0L34.3,47.0L33.8,46.9L33.1,46.7L32.8,46.5L32.5,46.1L32.2,45.3L32.2,44.6L31.8,44.5L30.6,44.4L29.9,43.9L29.2,43.5L28.8,43.3L28.4,43.4L27.8,44.2L27.3,44.3L27.7,43.0L26.9,42.7L26.8,42.3L26.9,41.9L27.4,41.7L28.0,41.7L28.7,41.1L28.5,41.0L28.4,40.4L28.4,40.2L28.4,39.9L28.3,39.6L28.3,39.2L28.1,39.0L27.9,38.6L27.7,38.4L27.9,38.3L28.0,38.2L28.7,38.2L29.2,37.6L29.4,37.9L29.7,37.6L30.0,36.9L30.2,36.3L30.6,35.2L31.0,34.4L30.9,33.7L30.5,33.3L30.4,32.5L30.4,32.2L30.3,32.0L30.3,31.7L30.6,31.4L30.5,31.4L30.2,31.6L30.1,32.3L30.1,34.0L29.6,34.4L29.3,34.3L29.5,33.8L29.8,33.7L29.9,33.6L29.6,33.6L29.5,33.2L29.7,33.0L29.7,32.8L29.4,33.0L28.4,34.4L28.2,34.4L28.1,34.6L28.3,35.0L27.6,34.7L27.3,34.5L25.9,33.3L25.0,32.9L24.6,32.6L24.2,32.1L24.2,32.0L24.5,32.1L25.2,32.0L25.5,31.0L25.7,30.7L25.4,29.6L25.0,29.1L25.2,28.6L25.5,28.3L25.5,27.9L25.1,27.0L24.8,26.0L25.1,25.7L25.4,25.5L25.7,25.4L26.0,25.5L26.3,25.5L26.7,24.8L27.1,23.7L27.4,23.9L27.8,23.9L27.3,23.5L27.1,23.0L27.1,22.4L27.5,21.8L27.9,21.5L28.9,20.6L29.1,20.2L29.4,19.4L29.4,18.6L29.5,18.8L29.6,18.5L29.3,17.9L29.5,17.5L29.2,17.1L29.0,16.8L29.4,16.1L29.9,15.9L30.5,15.7L30.8,15.4L31.4,15.2L31.5,15.8L31.4,15.7L31.5,15.3L32.4,14.8L33.2,14.7L33.7,14.7L34.6,14.0L34.9,14.5L35.2,14.0L35.3,13.9L35.5,13.7L35.7,13.6L35.6,13.3L35.8,12.9L36.5,13.6L36.9,13.7L37.2,14.1L37.7,14.2L38.9,15.1L40.6,15.8L40.7,16.0L41.1,16.2L42.0,16.5L42.8,17.0L43.2,18.2L44.3,18.6L44.9,18.6L45.7,18.9L46.1,19.2L46.9,19.2L47.4,19.1L47.9,19.3L48.6,18.4L48.9,18.3L49.2,18.0L49.8,18.3L50.1,18.4L50.6,18.5L51.0,19.3L51.8,19.9L52.4,20.1L53.0,20.2L53.8,20.7L54.6,21.1L54.1,21.3L53.3,21.1L52.8,21.1L52.9,21.4L53.3,21.6L53.8,22.4L54.2,23.0L54.6,23.2L54.7,23.3L54.8,23.8L54.6,24.0L54.6,24.3L54.8,25.4L55,25.6L54.3,25.6L53.9,25.7L53.2,28.5L52.5,29.3L51.2,30.9L49.7,32.3L48.1,33.5L46.7,34.4L43.4,35.5L41.0,36.3L39.6,37.8L39.2,38.5L39.3,39.0L38.9,39.1L38.4,38.5L38.3,38.8Z"/><path d="M16.5,27.6L16.7,27.9L16.0,27.7L16.4,27.6ZM12.1,27.0L12.5,27.0L12.6,27.2L12.7,27.2L12.7,27.3L12.6,27.4L12.6,27.5L12.4,27.6L12.1,27.6L11.9,27.4L12.0,27.1ZM18.3,24.1L18.6,24.1L18.5,24.5L18.0,24.9L17.9,25.1L17.7,25.4L17.3,25.5L17.1,25.6L16.9,25.5L16.6,25.4L16.8,25.2L17.1,24.8L17.4,24.7L17.7,24.4L18.0,24.2L18.3,24.1ZM13.4,23.2L13.4,23.3L13.6,23.3L13.6,23.7L13.7,23.9L13.6,24.1L13.4,24.3L13.3,24.4L12.9,24.6L12.7,24.6L12.3,24.5L12.2,24.4L12.0,24.2L11.8,24.1L11.8,23.6L12.0,23.3L12.3,23.2L12.5,23.2L12.6,23.2L13.3,23.1L13.4,23.1ZM6.9,21.9L7.2,22.1L7.2,22.9L6.7,23.1L6.5,23.0L6.2,22.9L6.1,22.9L6.1,22.8L5.9,22.5L5.8,22.0L6.7,21.9L6.9,21.9ZM10.5,21.3L11.1,21.5L11.7,22.0L11.7,22.0L11.6,22.3L11.3,22.4L10.6,22.3L10.3,22.3L10.1,21.9L10.2,21.5L10.4,21.3L10.5,21.3ZM7.5,19.7L7.7,20.0L7.8,20.3L8.0,20.5L8.2,20.5L8.3,20.8L8.4,21.7L8.7,22.0L8.7,22.1L9.3,22.5L9.4,22.6L9.6,22.7L9.5,22.8L9.6,23.3L9.4,23.6L9.5,23.6L9.9,23.8L10.0,24.0L10.1,24.2L10.4,24.4L10.5,24.5L10.2,24.6L10.1,25.4L9.8,25.6L9.5,25.6L9.1,25.8L8.3,26.0L7.1,25.9L7.0,25.7L6.9,25.5L6.7,25.2L7.0,24.6L7.7,24.1L7.9,24.1L8.2,24.0L8.3,24.1L8.5,24.1L8.6,24.0L8.7,23.7L8.9,23.6L8.7,23.4L8.4,23.2L8.1,22.7L8.0,22.4L7.9,22.4L7.5,22.1L7.2,21.8L7.3,21.5L7.2,21.2L7.1,20.9L7.0,20.5L6.4,20.7L6.1,20.6L6.2,20.5L6.7,20.1L6.9,19.9L7.2,19.8L7.4,19.7ZM12.2,19.1L12.0,19.0L11.8,18.9L11.8,18.7L12.1,18.5L12.4,18.7L12.4,19.0ZM5.0,13.2L5,13.2L5.0,13.1Z"/></g><path d="M2 30.0 H58" stroke="#c7d40d" stroke-width="2"/><path d="M2 30.0 H58" stroke="#fdfdf6" stroke-width="0.8" stroke-dasharray="2 1.5"/></svg>
+<div><b>EL CENTRO DEL MUNDO</b><span>Blog para curiosos</span></div></a>
+<button type="button" class="bell" id="bell" aria-label="Recibir avisos de nuevas publicaciones"><span class="ic" aria-hidden="true">🔔</span><span class="tx">Recibir avisos</span></button>
+</div></header>
+<nav class="nav" aria-label="Secciones"><div class="wrap">
+<a href="../">Portada</a><a href="../#economia" class="on">Economía</a><a href="../#mineria">Minería</a><a href="../#finanzas-publicas">Finanzas públicas</a><a href="../#comercio-exterior">Comercio exterior</a><a href="../datos/">Datos</a>
+</div></nav>
+
+<article class="art">
+<p class="cat">ECONOMÍA · TRABAJO · DATOS</p>
+<h1 class="tit">Sube el sueldo, ¿y los precios?</h1>
+<p class="meta">19 de diciembre de 2026 / Por <b>Freddy Ortega</b></p>
+
+<figure class="ilu" style="margin:26px 0 0"><img src="../revista/img/sueldo.jpg" alt="Dibujo a tinta: una etiqueta de precio convertida en monstruo, con colmillos y una flecha que sube, le arrebata una moneda de dólar a un trabajador asustado frente a un carrito de compras" width="1400" height="788"><figcaption>El monstruo de los precios: cuando sube el sueldo, ¿se lo comen los precios? Ilustración generada con IA.</figcaption></figure>
+
+<p class="lede">El salario básico unificado (SBU) pasará de USD 482 a USD 500 el 1 de enero de 2027, un alza de USD 18 o 3,73%, fijada por el Decreto Ejecutivo 538. Cada diciembre se repite la discusión. Para unos, subir el sueldo es justicia: la vida está cara y el trabajador necesita alcanzar la canasta. Para otros, es un tiro en el pie: si sube el costo de contratar, las empresas suben precios o contratan menos, y la inflación se come el aumento. La segunda idea tiene un nombre prestado de la biología: la hipótesis de la Reina Roja. En <i>A través del espejo</i> (1871), de Lewis Carroll, la Reina Roja le explica a Alicia que en su país hay que correr todo lo que se pueda solo para quedarse en el mismo sitio. En 1973 el biólogo Leigh Van Valen usó esa imagen para describir especies que evolucionan sin descanso solo para no quedarse atrás. Llevada a la economía, la pregunta es concreta: ¿el sueldo corre y los precios corren detrás, de modo que nadie avanza? Este análisis responde con datos oficiales de 2001 a 2025, comparando al Ecuador con su propia historia, con los otros dos países dolarizados de la región y con los países que no tienen salario mínimo por ley.</p>
+
+<aside class="claves"><p class="ct">En pocas palabras</p><ul>
+<li><b>El sueldo le ganó a los precios:</b> de 2007 a 2025 el SBU se multiplicó por 2,9 y los precios por 1,6.</li>
+<li><b>Dolarizados, con menos inflación:</b> entre 2015 y 2025, Ecuador, El Salvador y Panamá promediaron entre 0,6% y 1,6% de inflación anual; Colombia, 5,8%.</li>
+<li><b>Pero la carrera es cada vez más chica:</b> el empleo informal pasó de 39,7% de los ocupados en 2014 a 52,8% en mayo de 2026.</li>
+<li><b>Lo que tienen los países ricos no es la falta de mínimo legal:</b> es que 8 o 9 de cada 10 personas trabajan como asalariadas. En Ecuador, menos de la mitad.</li>
+</ul></aside>
+
+<h3 class="sub3">¿Qué tiene de bueno subir el sueldo?</h3>
+<p class="lede2">Primero, protege el poder de compra de quien tiene un empleo formal: si los precios suben y el sueldo no, el trabajador pierde. Segundo, sostiene el consumo, que en Ecuador pesa mucho: en 2025 el gasto de los hogares fue el 62,7% del PIB, según las cuentas trimestrales del Banco Central. Tercero, arrastra otros ingresos que se calculan sobre el SBU, como el décimo cuarto sueldo y las pensiones alimenticias. Y cuarto, funciona como referencia para negociar pagos aunque la ley no obligue a todos.</p>
+
+<h3 class="sub3">¿Y qué tiene de malo?</h3>
+<p class="lede2">El sueldo es lo que recibe el trabajador, pero no lo que paga la empresa. Según el Código del Trabajo y las tasas del IESS, a cada sueldo básico se suman el décimo tercero y el décimo cuarto (un doceavo del SBU cada uno al mes), el aporte patronal de 11,15% y, desde el segundo año, el fondo de reserva de 8,33%. Con USD 482, eso da USD 656 al mes en 2026; con USD 500, USD 681 en 2027. Para una gran empresa la diferencia es manejable; para un negocio pequeño puede decidir si contrata con afiliación o sin ella. En un mercado donde el 52,8% de los ocupados trabaja en el sector informal (INEC, mayo de 2026), el riesgo no es tanto el despido masivo como el empleo que nunca se formaliza.</p>
+
+<h3 class="sub3">¿Y la inflación? La carrera de la Reina Roja</h3>
+<p class="lede2">La espiral salarios–precios funciona así: sube el sueldo, sube el costo, las empresas suben precios, el trabajador pierde poder de compra y pide otro aumento. En un país con moneda propia esa rueda puede acelerarse, porque el banco central puede emitir dinero para acomodar precios más altos y la moneda se devalúa. En el Ecuador dolarizado la rueda tiene frenos: el Estado no imprime dólares y muchos productos compiten con importados cuyo precio no depende del sueldo local. Por eso, con alzas del SBU de entre 0% y 6,25% desde 2016, la inflación anual se movió entre −0,34% y 3,47%. Eso no quiere decir que el alza no cueste. Si el ajuste no puede hacerse por los precios ni por el tipo de cambio, se hace por la cantidad de empleo formal. En dolarización, la Reina Roja no corre detrás del sueldo: lo espera en la puerta del empleo.</p>
+
+<div class="colz wide hk"><figure class="heroc" style="margin-left:0;margin-right:0">
+<p class="t">La carrera: salario básico y precios (2007 = 100)</p>
+<p class="note" style="margin:2px 0 6px">Primero, el marcador: ¿quién va adelante desde 2007?</p>
+<div class="row" style="margin:8px 0 6px"><button data-c="idx" class="on">La carrera</button><button data-c="real">Sueldo real</button></div>
+<div class="fig"><canvas id="cr" role="img" aria-label="Índice del salario básico unificado y del índice de precios al consumidor, 2007 a 2025"></canvas></div>
+<p class="note" id="crnote" style="margin:6px 0 0"></p>
+</figure>
+
+<div class="kpis">
+<div><b>$500</b><small>Salario básico fijado para 2027 (+$18, +3,73%)</small></div>
+<div><b>×2,9</b><small>Crecimiento del SBU de 2007 a 2025; los precios crecieron ×1,6</small></div>
+<div><b>52,8%</b><small>De los ocupados trabaja en el sector informal (mayo 2026)</small></div>
+<div><b>$681</b><small>Costo mensual por ley de un sueldo básico en 2027, desde el segundo año</small></div>
+</div></div>
+</article>
+
+<section class="blk gris"><div class="in">
+<p class="cat">DOS CARRILES</p>
+<h2>¿Dónde se frena la rueda?</h2>
+<p class="sub">Si el sueldo va adelante, los precios no lo alcanzaron. ¿Por qué? La diferencia está en la moneda. Este es el mismo aumento recorrido paso a paso en un país con moneda propia (izquierda) y en el Ecuador dolarizado (derecha).</p>
+<div class="carriles" id="carriles"></div>
+</div></section>
+
+<section class="blk">
+<p class="cat">LÍNEA DE TIEMPO</p>
+<h2>¿Quién persigue a quién?</h2>
+<p class="sub">El esquema dice que en dolarización la rueda se frena en el paso 3. Los datos tienen que mostrarlo: si hubiera espiral, la inflación correría detrás de cada alza del sueldo. Aumento anual del salario básico y la inflación anual, 2002–2025.</p>
+<div class="fig"><canvas id="tl" role="img" aria-label="Aumento anual del salario básico y la inflación anual del Ecuador de 2002 a 2025"></canvas></div>
+<div class="colz"><div class="fc"><p class="sub" style="margin-top:22px">Correlación entre el aumento del sueldo de un año y la inflación de años anteriores (izquierda) o posteriores (derecha).</p>
+<div class="fig fig3"><canvas id="lg" role="img" aria-label="Correlación entre el aumento del salario básico y la inflación con distintos rezagos"></canvas></div>
+</div><div class="txt2">
+<p>Las dos líneas bajan juntas: en los primeros años de la dolarización el sueldo subía 10% o 20% al año y la inflación todavía era alta por la crisis de 1999; después ambas se moderaron. Esa tendencia común hace que cualquier correlación salga alta. El gráfico de barras ayuda a separar el orden de los hechos. Si el sueldo causara la inflación, la correlación con la inflación de los años siguientes sería mucho más alta que con la de los años anteriores. No es así: desde 2010 la correlación es parecida hacia atrás (0,75 con el año anterior) y hacia adelante (0,72 con el año siguiente), y es máxima en el mismo año (0,86). Lo que muestran los datos es que el sueldo y los precios responden al mismo ciclo, y que el Consejo Nacional de Trabajo y Salarios fija el alza mirando la inflación. No hay rastro de una espiral: desde 2017 el SBU subió casi todos los años más que los precios y la brecha no se cerró. La siguiente pregunta es si ese freno es propio del Ecuador o de la dolarización.</p>
+</div></div>
+</section>
+
+<section class="blk gris"><div class="in">
+<p class="cat">COMPARACIÓN REGIONAL</p>
+<h2>Dolarizados contra moneda propia</h2>
+<p class="sub">Si el freno viene del dólar, debería aparecer también en los otros países que lo usan. Inflación anual 2015–2025 en doce países de América Latina, ordenados de menor a mayor promedio. En verde, los tres dolarizados.</p>
+<div class="mini" id="mini"></div>
+<p class="note">Fuente: Banco Mundial, inflación de precios al consumidor (% anual). La línea punteada marca 0%.</p>
+<div class="txt2">
+<p>Los tres países que usan el dólar como moneda tienen las inflaciones más bajas del grupo: Panamá promedió 0,64% al año, Ecuador 1,26% y El Salvador 1,59%. Solo Costa Rica, con moneda propia y un banco central con meta de inflación, se les acerca. En el otro extremo, Uruguay promedió 7,45% y Colombia 5,75%. El dato importa para el debate del sueldo: en un país con inflación de 6% un alza de 4% es una pérdida de poder de compra; en Ecuador, con 0,71% en 2025, es una ganancia real. La dolarización hace que el aumento nominal se parezca mucho al aumento real, para bien del trabajador formal. La otra cara es que el país no tiene la inflación ni la devaluación para abaratar el costo laboral cuando la economía se frena: ese ajuste solo puede venir del empleo. Y eso es lo que muestran los datos del mercado laboral.</p>
+</div>
+</div></section>
+
+<section class="blk">
+<p class="cat">SUELDO E INFORMALIDAD</p>
+<h2>Más sueldo real, más informalidad</h2>
+<p class="sub">Es el paso 5 de los carriles: si el costo no se pasa a los precios, cae sobre el empleo formal. Cada punto es un diciembre. Horizontal: salario básico real (dólares de 2025). Vertical: porcentaje de ocupados en el sector informal. La línea une los años en orden.</p>
+<div class="colz"><div class="fc"><div class="fig fig2b"><canvas id="cn" role="img" aria-label="Recorrido del salario básico real y la informalidad del Ecuador de 2007 a 2025"></canvas></div>
+<p class="note">Fuente: INEC, ENEMDU (sector informal y empleo adecuado a diciembre); Ministerio del Trabajo (SBU); Banco Mundial (inflación para deflactar).</p></div><div class="txt2">
+<p>El recorrido tiene dos tramos. De 2007 a 2014 el sueldo real subió de USD 253 a USD 390 y, al mismo tiempo, la informalidad bajó de 45,1% a 39,7%: crecían la economía, el precio del petróleo y la afiliación. De 2014 a 2025 el sueldo real siguió subiendo, hasta USD 470, pero la informalidad se disparó hasta 58,0% en 2024 y cerró 2025 en 54,2%. El empleo adecuado, que exige ganar al menos el básico, hizo el camino inverso: 49,3% en 2014 y 37,1% en 2025. Sería un error atribuir todo al SBU: en ese periodo cayó el petróleo, vinieron el terremoto de 2016, la pandemia y la crisis eléctrica de 2024. Pero la forma del recorrido es coherente con lo que la teoría espera en una economía dolarizada: cuando el costo de un empleo formal sube y la economía no crece, el ajuste se hace contratando sin papeles. La evidencia académica para Ecuador está dividida: Carla Canelas (UNU-WIDER, 2014) encontró que el salario mínimo casi no afectó el empleo ni los salarios por el alto incumplimiento, mientras un estudio posterior encuentra un efecto negativo fuerte sobre el empleo informal y uno ambiguo sobre el formal. Si un piso salarial alto convive con tanta informalidad, la pregunta lógica es cómo funcionan las economías que no tienen un salario mínimo por ley.</p>
+</div></div>
+</section>
+
+<section class="blk gris"><div class="in">
+<p class="cat">SIN MÍNIMO LEGAL</p>
+<h2>¿Qué tienen las economías sin salario mínimo por ley?</h2>
+<p class="sub">Ocho países de la OCDE no fijan un salario mínimo nacional por ley. Seis de ellos están en Europa y figuran entre los de mayor ingreso del mundo. Compararlos con América Latina muestra qué condición tienen en común: casi todos sus trabajadores son asalariados.</p>
+<div class="colz"><div class="fc"><div class="fig fig2b"><canvas id="bb" role="img" aria-label="PIB por habitante y porcentaje de trabajadores asalariados en países de América Latina y de Europa sin salario mínimo legal"></canvas></div>
+<p class="note">PIB por habitante en paridad de poder de compra (dólares internacionales de 2021, escala logarítmica) y trabajadores asalariados como % del empleo total, 2024. Fuente: Banco Mundial (estimaciones de la OIT para asalariados).</p></div><div class="txt2">
+<p>Austria, Finlandia, Islandia, Noruega, Suecia y Suiza, junto con Dinamarca e Italia, no tienen un salario mínimo nacional fijado por ley. Eso no significa que no tengan piso: los sueldos mínimos se fijan en convenios colectivos por sector, negociados entre sindicatos y gremios de empresas, y la OIT estima que cubren a cerca de 9 de cada 10 trabajadores en Suecia, Finlandia e Islandia. Tampoco significa menos protección al salir del empleo: en Austria, por ejemplo, el empleador deposita cada mes el 1,53% del sueldo en un fondo que el trabajador cobra al terminar la relación laboral.</p>
+<p>El gráfico muestra la condición que hace funcionar ese modelo: en esos países entre 83% y 95% de las personas que trabajan son asalariadas; en Ecuador, el 47,6%. Entre los dieciocho países, la relación entre ingreso por habitante y peso del trabajo asalariado es muy fuerte (correlación de 0,89 con el ingreso en logaritmo). El argumento a favor del modelo nórdico es razonable: un piso negociado por sector se ajusta a la productividad de cada actividad, mientras un mínimo único puede quedar alto para el pequeño negocio rural y bajo para la gran empresa urbana. El argumento en contra también: ese modelo funciona porque casi todos tienen un contrato y un convenio que los cubre. En Ecuador, donde más de la mitad trabaja por cuenta propia o sin contrato, un convenio por sector alcanzaría a pocos. Por eso la comparación apunta a la misma conclusión que los gráficos anteriores: el problema de fondo no es el nivel del mínimo, sino cuántas personas tienen un empleo asalariado formal.</p>
+</div></div>
+<div class="paises" id="paises"></div>
+</div></section>
+
+<section class="blk">
+<p class="cat">BALANCE</p>
+<h2>Lo bueno y lo malo, lado a lado</h2>
+<p class="sub">Juntando la carrera, el freno del dólar, la comparación regional y el mercado laboral, el alza a USD 500 tiene dos caras.</p>
+<div class="bal">
+<div class="bueno"><p class="h">A favor del alza</p><ul>
+<li>En dolarización el aumento nominal se parece al real: con 0,71% de inflación en 2025, casi todo el alza es poder de compra.</li>
+<li>El sueldo real de 2025 casi duplica al de 2007 (USD 470 frente a USD 253, en dólares de 2025).</li>
+<li>Sostiene el consumo de los hogares, que es el 62,7% del PIB.</li>
+<li>Los datos no muestran una espiral salarios–precios en Ecuador.</li>
+</ul></div>
+<div class="malo"><p class="h">En contra del alza</p><ul>
+<li>Sube el costo de contratar: USD 681 al mes por un sueldo básico en 2027, desde el segundo año.</li>
+<li>Desde 2014 el sueldo real sube mientras la informalidad crece y el empleo adecuado cae.</li>
+<li>Sin devaluación posible, el ajuste a un costo laboral más alto solo puede venir del empleo.</li>
+<li>No llega al 52,8% que trabaja en el sector informal.</li>
+</ul></div>
+</div>
+<div class="txt2" style="margin-top:20px">
+<p><strong>¿Entonces?</strong> En el Ecuador dolarizado la Reina Roja no gana por los precios: quien tiene un empleo formal con el básico compra hoy casi el doble que en 2007. Donde sí gana es en el empleo: cada vez menos personas entran a la carrera, porque el empleo que paga al menos el básico se volvió más escaso. La discusión útil no es solo cuántos dólares sube el SBU, sino qué hace falta para que más gente llegue a cobrarlo.</p>
+</div>
+</section>
+
+<section class="blk gris"><div class="in">
+<p class="cat">MÉTODO</p>
+<h2>Cómo se hizo</h2>
+<p class="met">El salario básico unificado de cada año viene de los acuerdos ministeriales del Ministerio del Trabajo; el de 2027, del Decreto Ejecutivo 538. La inflación es la variación anual promedio del índice de precios al consumidor que publica el Banco Mundial con datos de los institutos de estadística de cada país, de 2001 a 2025; el sueldo real se expresa en dólares de 2025. No se usan proyecciones: 2026 y 2027 aparecen solo en valores nominales. Las correlaciones usan las variaciones anuales de 2003 a 2025 o de 2010 a 2025, y no implican causalidad. La informalidad (sector informal como % de los ocupados), el empleo adecuado y el subempleo son de la ENEMDU del INEC, a diciembre de cada año y a mayo de 2026. El costo para el empleador se calcula con las reglas vigentes: SBU, décimo tercero y décimo cuarto mensualizados, aporte patronal de 11,15% y fondo de reserva de 8,33%. El PIB por habitante y la proporción de asalariados son del Banco Mundial para 2024. La cobertura de convenios colectivos es la que reporta la OIT.</p>
+</div></section>
+
+<div class="art" style="padding-top:0"><div class="share" aria-label="Compartir">
+<span>Compartir:</span>
+<button type="button" data-sh="native">Compartir</button>
+<a data-sh="wa" target="_blank" rel="noopener">WhatsApp</a>
+<a data-sh="fb" target="_blank" rel="noopener">Facebook</a>
+<a data-sh="x" target="_blank" rel="noopener">X</a>
+<button type="button" data-sh="copy">Copiar enlace</button>
+<span class="ok" aria-live="polite"></span>
+</div>
+<script>{const u=location.href.split('#')[0],t=document.title.split(' · ')[0];const e=encodeURIComponent;
+document.querySelectorAll('.share').forEach(b=>{const q=s=>b.querySelector('[data-sh="'+s+'"]');
+q('wa').href='https://wa.me/?text='+e(t+' '+u);q('fb').href='https://www.facebook.com/sharer/sharer.php?u='+e(u);q('x').href='https://twitter.com/intent/tweet?text='+e(t)+'&url='+e(u);
+const n=q('native');if(!navigator.share)n.remove();else n.onclick=()=>navigator.share({title:t,url:u}).catch(()=>{});
+q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{b.querySelector('.ok').textContent='Enlace copiado';}).catch(()=>{b.querySelector('.ok').textContent=u;});};});}</script>
+</div>
+
+
+
+<section class="coment" id="comentarios">
+<p class="cat">COMENTARIOS</p>
+<h2>¿Qué opinas?</h2>
+<p class="sub">¿Te alcanza el sueldo básico? ¿El alza ayuda o perjudica? Deja tu comentario con datos y argumentos. Para comentar se inicia sesión con una cuenta gratuita de GitHub.</p>
+<script src="https://utteranc.es/client.js" repo="fredyaldairo-commits/finanzas-publicas-ecuador" issue-term="pathname" label="comentarios" theme="github-light" crossorigin="anonymous" async></script>
+</section>
+<div class="fuentes note">
+<p><b>Fuentes:</b> Decreto Ejecutivo 538 (SBU 2027); Ministerio del Trabajo (acuerdos de fijación del SBU); INEC, ENEMDU (tabulados de mercado laboral a mayo de 2026); Banco Central del Ecuador, cuentas nacionales trimestrales; Banco Mundial (inflación, PIB por habitante PPA, asalariados); OCDE y OIT (salarios mínimos sin ley y cobertura de convenios); Gobierno de Austria (Abfertigung Neu); Confederación Suiza, ch.ch (mínimos cantonales); Canelas (2014), UNU-WIDER; Alvarez et al. (2022), FMI; Van Valen (1973); Carroll (1871).</p>
+<p><b>Enlaces a las fuentes</b></p>
+<ul class="flinks">
+<li><a href="https://www.ecuadorencifras.gob.ec/estadisticas-laborales-enemdu/" target="_blank" rel="noopener">INEC · Estadísticas laborales ENEMDU</a> <span>Informalidad, empleo adecuado y subempleo.</span></li>
+<li><a href="https://data.worldbank.org/indicator/FP.CPI.TOTL.ZG" target="_blank" rel="noopener">Banco Mundial · Inflación anual</a> <span>Doce países de América Latina, 2001–2025.</span></li>
+<li><a href="https://data.worldbank.org/indicator/SL.EMP.WORK.ZS" target="_blank" rel="noopener">Banco Mundial · Asalariados (% del empleo)</a> <span>Estimación de la OIT, 2024.</span></li>
+<li><a href="https://data.worldbank.org/indicator/NY.GDP.PCAP.PP.KD" target="_blank" rel="noopener">Banco Mundial · PIB por habitante, PPA</a> <span>Dólares internacionales de 2021.</span></li>
+<li><a href="https://www.oecd.org/en/topics/employment-protection-and-minimum-wages.html" target="_blank" rel="noopener">OCDE · Protección del empleo y salarios mínimos</a> <span>Los ocho países sin mínimo legal.</span></li>
+<li><a href="https://www.ilo.org/resource/minimum-wages-nordic-countries" target="_blank" rel="noopener">OIT · Salarios mínimos en los países nórdicos</a> <span>Cobertura de convenios colectivos.</span></li>
+<li><a href="https://www.usp.gv.at/en/mitarbeiter/abfertigung/abfertigung-neu/abfertigung-neu-fuer-arbeitnehmer-und-freie-dienstnehmer.html" target="_blank" rel="noopener">Gobierno de Austria · Abfertigung Neu</a> <span>Aporte patronal de 1,53%.</span></li>
+<li><a href="https://www.ch.ch/en/work/salary/minimum-wage-and-average-salary" target="_blank" rel="noopener">Confederación Suiza · Salario mínimo</a> <span>Cantones con mínimo legal.</span></li>
+<li><a href="https://www.wider.unu.edu/publication/minimum-wage-and-informality-ecuador" target="_blank" rel="noopener">UNU-WIDER · Minimum Wage and Informality in Ecuador</a> <span>Canelas, 2014.</span></li>
+<li><a href="https://www.imf.org/en/Publications/WP/Issues/2022/11/11/Wage-Price-Spirals-What-is-the-Historical-Evidence-525073" target="_blank" rel="noopener">FMI · Wage-Price Spirals: What is the Historical Evidence?</a> <span>Alvarez et al., 2022.</span></li>
+</ul>
+<p class="vistas" id="vistas" hidden>👁 <b id="vn"></b> lecturas</p>
+<script>fetch('https://elcentrodelmundo.goatcounter.com/counter/'+encodeURIComponent(location.pathname)+'.json').then(r=>r.ok?r.json():null).then(d=>{if(d&&d.count){document.getElementById('vn').textContent=d.count;document.getElementById('vistas').hidden=false;}}).catch(()=>{});</script>
+
+<a class="volver" href="../">← Volver a la portada</a>
+</div>
+
+<footer class="pie"><div class="wrap">
+<span class="tag">BLOG NO OFICIAL</span>
+<p class="lema">Dile sí a los datos, no al relato</p>
+<div class="cols">
+<div><b>EL CENTRO DEL MUNDO</b><p>Blog para curiosos.</p></div>
+<div><strong>Sobre el blog</strong><p>Blog con fines académicos y de divulgación: comunicar la economía del Ecuador de forma clara y plasmar ideas con datos públicos, gráficos y mapas.</p></div>
+<div><strong>¿Quieres publicar?</strong><p>¿Tienes un tema que te gustaría plasmar con evidencia? Escríbenos a <b>fredyaldairo@gmail.com</b> y lo trabajamos juntos. <a href="mailto:fredyaldairo@gmail.com?subject=Propuesta%20de%20publicaci%C3%B3n%20%E2%80%93%20El%20Centro%20del%20Mundo&body=Hola%2C%0A%0AQuiero%20proponer%20una%20publicaci%C3%B3n%20para%20El%20Centro%20del%20Mundo.%0A%0ANombre%3A%0ATema%3A%0ADatos%20que%20usar%C3%A9%20%28fuente%29%3A%0AResumen%20%283%20a%205%20l%C3%ADneas%29%3A%0A%0AGracias." style="color:inherit;font-weight:700">Escribir correo</a></p></div>
+<div><strong>Aviso</strong><p>No es un medio oficial ni representa a ninguna institución. Las proyecciones son ejercicios propios y se indican como tales.</p></div>
+</div></div></footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+{
+const S={"sbu":[[2001,65,138.4,0,37.68],[2002,72,136.3,10.77,12.48],[2003,85,149.1,18.06,7.93],[2004,93,158.8,9.41,2.74],[2005,110,183.8,18.28,2.17],[2006,130,210.3,18.18,3.3],[2007,160,253.1,23.08,2.28],[2008,200,291.9,25.0,8.4],[2009,218,302.5,9.0,5.16],[2010,240,321.6,10.09,3.55],[2011,264,338.7,10.0,4.47],[2012,292,356.4,10.61,5.1],[2013,318,377.9,8.9,2.72],[2014,340,390.0,6.92,3.59],[2015,354,390.5,4.12,3.97],[2016,366,396.9,3.39,1.73],[2017,375,405.0,2.46,0.42],[2018,386,417.8,2.93,-0.22],[2019,394,425.3,2.07,0.27],[2020,400,433.2,1.52,-0.34],[2021,400,432.7,0.0,0.13],[2022,425,444.3,6.25,3.47],[2023,450,460.2,5.88,2.22],[2024,460,463.3,2.22,1.55],[2025,470,470.0,2.17,0.71]],"idx":[[2007,100.0,100.0],[2008,125.0,108.4],[2009,136.2,114.0],[2010,150.0,118.0],[2011,165.0,123.3],[2012,182.5,129.6],[2013,198.8,133.1],[2014,212.5,137.9],[2015,221.2,143.4],[2016,228.8,145.9],[2017,234.4,146.5],[2018,241.2,146.2],[2019,246.2,146.6],[2020,250.0,146.1],[2021,250.0,146.2],[2022,265.6,151.3],[2023,281.2,154.7],[2024,287.5,157.1],[2025,293.8,158.2]],"lags":{"2003-2025":{"-2":0.37,"-1":0.39,"0":0.68,"1":0.7,"2":0.59},"2010-2025":{"-2":0.62,"-1":0.75,"0":0.86,"1":0.72,"2":0.6}},"path":[[2007,253.1,45.1,43.2],[2008,291.9,43.5,44.8],[2009,302.5,43.8,39.2],[2010,321.6,42.8,44.7],[2011,338.7,42.7,45.5],[2012,356.4,40.8,46.5],[2013,377.9,40.1,47.9],[2014,390.0,39.7,49.3],[2015,390.5,40.4,46.5],[2016,396.9,43.7,41.2],[2017,405.0,44.1,42.3],[2018,417.8,46.2,40.6],[2019,425.3,46.7,38.8],[2020,433.2,51.6,30.4],[2021,432.7,50.6,33.9],[2022,444.3,53.4,36.0],[2023,460.2,55.7,35.9],[2024,463.3,58.0,33.0],[2025,470.0,54.2,37.1]],"wb":{"ECU":[3.97,1.73,0.42,-0.22,0.27,-0.34,0.13,3.47,2.22,1.55,0.71],"SLV":[-0.73,0.6,1.01,1.09,0.08,-0.37,3.47,7.2,4.05,0.85,0.26],"PAN":[0.14,0.74,0.88,0.76,-0.36,-1.55,1.63,2.86,1.49,0.69,-0.19],"COL":[4.99,7.51,4.31,3.24,3.52,2.53,3.5,10.18,11.74,6.61,5.14],"PER":[3.4,3.56,2.99,1.51,2.25,2.0,4.27,8.33,6.46,2.01,1.53],"CHL":[4.35,3.79,2.18,2.43,2.56,3.05,4.52,11.64,7.58,4.3,4.21],"MEX":[2.72,2.82,6.04,4.9,3.64,3.4,5.69,7.9,5.53,4.72,3.81],"BOL":[4.06,3.62,2.82,2.27,1.84,0.94,0.74,1.75,2.58,5.1,19.52],"URY":[8.67,9.64,6.22,7.61,7.88,9.76,7.75,9.1,5.87,4.85,4.65],"PRY":[3.13,4.09,3.6,3.98,2.76,1.77,4.79,9.77,4.63,3.84,4.04],"GTM":[2.39,4.45,4.42,3.75,3.7,3.21,4.26,6.89,6.21,2.87,1.49],"CRI":[0.8,-0.02,1.63,2.22,2.1,0.72,1.73,8.27,0.53,-0.41,-0.07]},"sal":{"AUT":87.8,"BOL":33.5,"CHE":83.2,"CHL":76.0,"COL":54.3,"CRI":73.2,"ECU":47.6,"FIN":87.5,"GTM":60.7,"ISL":86.7,"MEX":69.2,"NOR":95.1,"PAN":59.4,"PER":48.3,"PRY":58.4,"SLV":64.0,"SWE":89.7,"URY":71.9},"gdp":{"AUT":63788,"BOL":11329,"CHE":85448,"CHL":30268,"COL":18482,"CRI":27325,"ECU":13922,"FIN":55901,"GTM":12644,"ISL":68230,"MEX":21970,"NOR":94804,"PAN":36395,"PER":15709,"PRY":16367,"SLV":11647,"SWE":62558,"URY":32149}};
+const TX='#5b6672',GR='#e3e7ec',OS='#3f4c0a',CO='#d0612c',LI='#9bb10a',GO='#c7a200',GY='#b7bcae';
+const fm=v=>Math.round(v).toLocaleString('es-EC');const f1=v=>v.toFixed(1).replace('.',',');const f2=v=>v.toFixed(2).replace('.',',');
+const seg=(sel,attr,fn)=>{const bs=document.querySelectorAll(sel);bs.forEach(b=>b.onclick=()=>{bs.forEach(x=>x.classList.toggle('on',x===b));fn(b.dataset[attr]);});};
+
+/* íconos de sección */
+const CI=['M3 7h18v10H3zM12 9.5a2.5 2.5 0 1 1 0 5a2.5 2.5 0 1 1 0-5M6 10v4M18 10v4','M4 4v16M20 4v16M9 8l-2 4 2 4M15 8l2 4-2 4','M3 12h4l3-8 4 16 3-8h4','M3 5h18M3 12h18M3 19h18M8 3v4M16 10v4M11 17v4','M4 18l5-6 4 3 7-9M15 6h5v5','M12 3v18M5 8h14M3 14l2-6 2 6a2 2 0 0 1-4 0zM17 14l2-6 2 6a2 2 0 0 1-4 0z','M12 3v18M3 7h8M13 17h8','M4 6h16M4 12h10M4 18h7'];
+document.querySelectorAll('.art>.cat,.blk .cat').forEach((c,i)=>c.insertAdjacentHTML('afterbegin',`<svg class="ci" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${CI[i%CI.length]}"/></svg>`));
+
+/* 1. la carrera (área entre curvas) */
+const IDX=S.idx,SB=S.sbu;
+const cr=new Chart(document.getElementById('cr'),{type:'line',data:{labels:[],datasets:[]},options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{labels:{color:TX,boxWidth:12}}},scales:{x:{ticks:{color:TX,maxRotation:0,autoSkip:true,maxTicksLimit:10},grid:{display:false}},y:{ticks:{color:TX},grid:{color:GR}}}}});
+const setC=k=>{const n=document.getElementById('crnote');const o=cr.options;
+ if(k==='idx'){cr.config.type='line';cr.data.labels=IDX.map(r=>r[0]);cr.data.datasets=[
+  {label:'Salario básico',data:IDX.map(r=>r[1]),borderColor:OS,backgroundColor:'rgba(199,212,13,.28)',fill:'+1',borderWidth:3,pointRadius:0,tension:.15},
+  {label:'Precios (IPC)',data:IDX.map(r=>r[2]),borderColor:CO,borderWidth:3,pointRadius:0,tension:.15}];
+  o.scales.y.ticks.callback=v=>v;o.plugins.tooltip={callbacks:{label:c=>c.dataset.label+': '+fm(c.raw)}};
+  n.textContent='Índices con base 2007 = 100. El área verde es la ventaja del sueldo sobre los precios: en 2025 el SBU está en 294 y los precios en 158.';}
+ else{cr.config.type='bar';cr.data.labels=SB.map(r=>r[0]);cr.data.datasets=[{label:'Salario básico real (dólares de 2025)',data:SB.map(r=>r[2]),backgroundColor:SB.map(r=>r[0]<=2014?OS:CO),borderRadius:3}];
+  o.scales.y.ticks.callback=v=>'$'+v;o.plugins.tooltip={callbacks:{label:c=>{const r=SB[c.dataIndex];return ['Real: $'+fm(r[2])+' de 2025','Nominal: $'+r[1]];}}};
+  n.textContent='Lo que compra el salario básico de cada año, en dólares de 2025. Verde: 2001–2014; cobre: 2015–2025.';}
+ cr.update();};
+setC('idx');seg('.heroc [data-c]','c',setC);
+
+/* 2. dos carriles */
+const PA2=[
+ ['Sube el sueldo','El gobierno fija un salario básico más alto.','El SBU pasa de USD 482 a USD 500 en 2027.',0],
+ ['Sube el costo','Con décimos y aportes, cada dólar de sueldo cuesta más a la empresa.','Un sueldo básico cuesta USD 681 al mes por ley, desde el segundo año.',0],
+ ['Suben los precios','La empresa traslada el costo; el banco central emite y la moneda se devalúa.','Freno: no se puede emitir dólares y muchos productos compiten con importados. Subir precios hace perder clientes.',1],
+ ['Cae el poder de compra','Los precios alcanzan al sueldo: el trabajador compra lo mismo que antes.','El sueldo real sube: el básico de 2025 compra casi el doble que el de 2007.',2],
+ ['Se pide otro aumento','La rueda vuelve a girar, cada vez más rápido.','El ajuste se va al empleo: más informalidad y menos empleo adecuado.',3]];
+const cw=document.getElementById('carriles');
+cw.innerHTML='<div class="cab"><b>Con moneda propia</b><b>Ecuador dolarizado</b></div>'+PA2.map((p,i)=>`<div class="fila" style="--i:${i}"><div class="paso a"><span class="nu">${i+1}</span><b>${p[0]}</b><p>${p[1]}</p></div><div class="paso b ${p[3]===1?'freno':''}${p[3]===3?' salida':''}"><span class="nu">${p[3]===1?'✕':i+1}</span><b>${p[3]===1?'Aquí se frena':p[3]===3?'El ajuste va al empleo':p[0]}</b><p>${p[2]}</p></div></div>`).join('')+'<div class="pie"><span>↻ La rueda acelera: espiral salarios–precios</span><span>→ La rueda se frena, pero el costo cae sobre el empleo formal</span></div>';
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){cw.classList.add('ver');io.disconnect();}}),{threshold:.25});io.observe(cw);
+
+/* 3. línea de tiempo y rezagos */
+const TL=SB.filter(r=>r[0]>=2002);
+new Chart(document.getElementById('tl'),{type:'line',data:{labels:TL.map(r=>r[0]),datasets:[
+ {label:'Aumento del SBU (%)',data:TL.map(r=>r[3]),borderColor:OS,backgroundColor:OS,borderWidth:3,pointRadius:2.5,tension:.25,stepped:false},
+ {label:'Inflación anual (%)',data:TL.map(r=>r[4]),borderColor:CO,backgroundColor:CO,borderWidth:3,pointRadius:2.5,tension:.25,borderDash:[5,4]}]},
+ options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{labels:{color:TX,boxWidth:12}},tooltip:{callbacks:{label:c=>c.dataset.label+': '+f1(c.raw)+'%'}}},
+ scales:{x:{ticks:{color:TX,maxRotation:0,autoSkip:true,maxTicksLimit:9},grid:{display:false}},y:{ticks:{color:TX,callback:v=>v+'%'},grid:{color:c=>c.tick.value===0?'#9aa47a':GR}}}}});
+const LG=S.lags,KL=['-2','-1','0','1','2'],LL=['2 años antes','1 año antes','Mismo año','1 año después','2 años después'];
+new Chart(document.getElementById('lg'),{type:'bar',data:{labels:LL,datasets:[
+ {label:'2003–2025',data:KL.map(k=>LG['2003-2025'][k]),backgroundColor:GY,borderRadius:3},
+ {label:'2010–2025',data:KL.map(k=>LG['2010-2025'][k]),backgroundColor:KL.map(k=>+k<0?LI:+k>0?CO:OS),borderRadius:3}]},
+ options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:TX,boxWidth:12}},tooltip:{callbacks:{label:c=>c.dataset.label+': '+f2(c.raw)}}},
+ scales:{x:{ticks:{color:TX,font:{size:11}},grid:{display:false}},y:{min:0,max:1,ticks:{color:TX,callback:v=>f1(v)},grid:{color:GR}}}}});
+
+/* 4. pequeños múltiplos de inflación */
+const NOM={ECU:'Ecuador',SLV:'El Salvador',PAN:'Panamá',COL:'Colombia',PER:'Perú',CHL:'Chile',MEX:'México',BOL:'Bolivia',URY:'Uruguay',PRY:'Paraguay',GTM:'Guatemala',CRI:'Costa Rica'};
+const DOL=['ECU','SLV','PAN'];const W=S.wb;const avg=a=>a.reduce((s,x)=>s+x,0)/a.length;
+const ord=Object.keys(W).sort((a,b)=>avg(W[a])-avg(W[b]));const yMin=-2,yMax=20;
+document.getElementById('mini').innerHTML=ord.map(k=>{const v=W[k],w=160,h=64,X=i=>6+i*(w-12)/(v.length-1),Y=x=>h-6-(Math.min(x,yMax)-yMin)/(yMax-yMin)*(h-12);
+ const d=v.map((x,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+Y(x).toFixed(1)).join(' ');const c=DOL.includes(k)?OS:CO;const mx=Math.max(...v),im=v.indexOf(mx);
+ return `<div class="mc${DOL.includes(k)?' dol':''}"><div class="mt"><b>${NOM[k]}</b><span>${f1(avg(v))}%</span></div><svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Inflación de ${NOM[k]} 2015 a 2025, promedio ${f1(avg(v))}%"><line x1="0" x2="${w}" y1="${Y(0)}" y2="${Y(0)}" stroke="#c9cfb0" stroke-dasharray="3 3"/><path d="${d} L${X(v.length-1)} ${Y(0)} L${X(0)} ${Y(0)}Z" fill="${c}" opacity=".12"/><path d="${d}" fill="none" stroke="${c}" stroke-width="2.4" stroke-linejoin="round"/><circle cx="${X(im)}" cy="${Y(mx)}" r="3" fill="${c}"/><text x="${Math.min(X(im)+5,w-30)}" y="${Math.max(Y(mx)-4,10)}" style="font:600 10px Inter,sans-serif;fill:${c}">${f1(mx)}%</text></svg><div class="ms"><span>2015</span><span>2025</span></div></div>`;}).join('');
+
+/* 5. recorrido sueldo real e informalidad */
+const PT=S.path;
+const yl={id:'yl',afterDatasetsDraw(c){const{ctx}=c;const m=c.getDatasetMeta(0);ctx.save();ctx.font='600 10px Inter,sans-serif';
+ m.data.forEach((p,i)=>{const y=PT[i][0];if([2007,2010,2014,2016,2020,2022,2024,2025].includes(y)){ctx.fillStyle=y<=2014?OS:CO;ctx.fillText(y,p.x+7,p.y+(y===2025?12:-6));}});ctx.restore();}};
+new Chart(document.getElementById('cn'),{type:'scatter',data:{datasets:[{data:PT.map(r=>({x:r[1],y:r[2]})),showLine:true,borderColor:'#9aa47a',borderWidth:2,
+ segment:{borderColor:c=>PT[c.p1DataIndex][0]>2014?CO:OS},pointBackgroundColor:PT.map(r=>r[0]<=2014?OS:CO),pointRadius:PT.map((r,i)=>i===0||i===PT.length-1?7:4.5),tension:.25}]},plugins:[yl],
+ options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>{const r=PT[c.dataIndex];return r[0]+': SBU real $'+fm(r[1])+' · informalidad '+f1(r[2])+'% · empleo adecuado '+f1(r[3])+'%';}}}},
+ scales:{x:{min:230,max:490,title:{display:true,text:'Salario básico real (dólares de 2025)',color:TX},ticks:{color:TX,callback:v=>'$'+v},grid:{color:GR}},y:{min:36,max:60,title:{display:true,text:'Sector informal, % de ocupados',color:TX},ticks:{color:TX,callback:v=>v+'%'},grid:{color:GR}}}}});
+
+/* 6. burbujas: ingreso y asalariados */
+const SA=S.sal,GD=S.gdp,EU=['NOR','SWE','FIN','ISL','AUT','CHE'];
+const NOM2=Object.assign({NOR:'Noruega',SWE:'Suecia',FIN:'Finlandia',ISL:'Islandia',AUT:'Austria',CHE:'Suiza'},NOM);
+const BK=Object.keys(SA);
+const OFF={ISL:[7,-9],FIN:[-6,17,'right'],SWE:[0,-11,'center'],NOR:[8,4],AUT:[-9,4,'right'],CHE:[8,10],ECU:[-11,4,'right'],PER:[9,6],CRI:[-9,0,'right'],URY:[9,8],CHL:[8,-6],MEX:[8,6],GTM:[-9,4,'right'],SLV:[8,-6],PRY:[8,6],COL:[8,8],PAN:[8,4],BOL:[8,4]};
+const bl={id:'bl',afterDatasetsDraw(c){const{ctx}=c;ctx.save();ctx.font='600 10.5px Inter,sans-serif';c.data.datasets.forEach((ds,di)=>{const m=c.getDatasetMeta(di);m.data.forEach((p,i)=>{const k=ds.keys[i];const o=OFF[k]||[8,4];ctx.fillStyle=k==='ECU'?CO:di===1?'#2b3a07':'#5b6672';ctx.font=(k==='ECU'?'700 12px':'600 10.5px')+' Inter,sans-serif';ctx.textAlign=o[2]||'left';ctx.fillText(NOM2[k],p.x+o[0],p.y+o[1]);});});ctx.restore();}};
+const mk=(keys)=>keys.map(k=>({x:GD[k],y:SA[k],r:k==='ECU'?9:6}));
+const LA=BK.filter(k=>!EU.includes(k));
+new Chart(document.getElementById('bb'),{type:'bubble',data:{datasets:[
+ {label:'América Latina',keys:LA,data:mk(LA),backgroundColor:LA.map(k=>k==='ECU'?CO:DOL.includes(k)?'rgba(63,76,10,.55)':'rgba(155,164,122,.55)'),borderColor:LA.map(k=>k==='ECU'?CO:'#7d8566')},
+ {label:'Europa sin salario mínimo legal',keys:EU,data:mk(EU),backgroundColor:'rgba(199,212,13,.75)',borderColor:'#7f8c0a'}]},plugins:[bl],
+ options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:TX,boxWidth:12}},tooltip:{callbacks:{label:c=>{const k=c.dataset.keys[c.dataIndex];return NOM2[k]+': $'+fm(GD[k])+' por habitante · '+f1(SA[k])+'% asalariados';}}}},
+ scales:{x:{type:'logarithmic',min:9000,max:140000,title:{display:true,text:'PIB por habitante, PPA (escala logarítmica)',color:TX},ticks:{color:TX,callback:v=>[10000,20000,50000,100000].includes(v)?'$'+(v/1000)+' mil':''},grid:{color:GR}},
+ y:{min:25,max:100,title:{display:true,text:'Asalariados, % del empleo',color:TX},ticks:{color:TX,callback:v=>v+'%'},grid:{color:GR}}}}});
+
+/* 7. tarjetas de países */
+const PA=[
+ ['Noruega','Sin mínimo nacional por ley. Desde 2004 el Estado extiende a todo el sector los salarios de los convenios en ramas con muchos trabajadores migrantes.','Cobertura de convenios: ~67% (OIT)'],
+ ['Finlandia','Sin mínimo legal, pero todo convenio nacional que cubre a más de la mitad de un sector se vuelve obligatorio para todo el sector.','Cobertura de convenios: ~90% (OIT)'],
+ ['Suiza','Sin mínimo nacional, pero cinco cantones sí lo tienen por ley: Neuchâtel, Jura, Ginebra, Tesino y Basilea-Ciudad.','Mínimos cantonales por ley'],
+ ['Islandia','Sin mínimo legal, pero los salarios negociados se aplican a todos los que hacen un trabajo similar.','Cobertura de convenios: ~90% (OIT)'],
+ ['Austria','Sin mínimo legal: los pisos están en convenios por sector. Y sí hay indemnización: el empleador deposita cada mes el 1,53% del sueldo en un fondo.','Fondo de indemnización: 1,53% del sueldo'],
+ ['Suecia','Sin mínimo legal; los salarios mínimos se fijan solo en convenios colectivos entre sindicatos y empresas.','Cobertura de convenios: ~89% (OIT)']];
+document.getElementById('paises').innerHTML=PA.map(([n,t,k])=>`<div class="pa"><div class="pt"><b>${n}</b><span class="tuit">Sin mínimo legal</span></div><p>${t}</p><p class="pk">${k}</p></div>`).join('');
+}
+</script>
+<script src="../revista/lectura.js?v=1"></script>
+<script src="../revista/dibujar.js?v=1"></script>
+<script src="../revista/navidad.js?v=7"></script>
+</body>
+</html>

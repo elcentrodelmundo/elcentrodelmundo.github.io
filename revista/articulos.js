@@ -3,6 +3,16 @@
 // secciones válidas: "Economía", "Minería", "Finanzas públicas", "Comercio exterior", "Datos"
 window.ARTICULOS = [
   {
+    titulo: "Sube el sueldo, ¿y los precios?",
+    secciones: ["Economía", "Datos"],
+    fecha: "19 de diciembre de 2026",
+    autor: "Freddy Ortega",
+    resumen: "El salario básico llega a USD 500 en 2027. De 2007 a 2025 se multiplicó por 2,9 y los precios por 1,6: en dolarización la carrera de la Reina Roja no la ganan los precios, pero el empleo formal se vuelve cada vez más escaso. Comparación con 11 países y con las economías sin salario mínimo.",
+    url: "/sueldo/",
+    portada: "fiscal",
+    imagen: "/revista/img/sueldo.jpg"
+  },
+  {
     titulo: "Diciembre gasta, ¿enero paga?",
     secciones: ["Economía", "Datos"],
     fecha: "13 de diciembre de 2026",
