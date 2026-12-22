@@ -44,3 +44,10 @@ button.on{border-color:var(--ink);background:var(--ink);color:#fff}
 .pie .cols p{margin:4px 0 0}
 .pie .tag{display:inline-block;border:1.5px solid var(--ink);border-radius:4px;padding:2px 8px;font:700 12px "Inter",sans-serif;letter-spacing:.4px;margin-bottom:12px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* Descarga del cuaderno PDF */
+.pdfb{margin:12px 0 4px}
+.pdfb a{display:inline-flex;gap:9px;align-items:center;font:500 13.5px/1.3 Inter,sans-serif;color:#1b2016;background:#f4f6e4;border:1px solid #c7d40d;border-left:4px solid #3f4c0a;border-radius:6px;padding:8px 14px;text-decoration:none;transition:background .2s}
+.pdfb a b{color:#3f4c0a;font-weight:700}
+.pdfb a svg{color:#3f4c0a;flex:none}
+.pdfb a:hover{background:#e4ebb8}
