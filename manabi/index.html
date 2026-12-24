@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Una Navidad bajo tierra · El Centro del Mundo</title>
+<meta name="description" content="Manabí concentra el 38,6 % de los fallecidos por las lluvias de El Niño en Ecuador. Daños, servicios básicos, avisos, recuperación y costo para el país, con datos oficiales. Por Freddy Ortega.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../revista/estilo.css?v=14">
+<style>
+.art{max-width:860px;margin:0 auto;padding:34px max(4vw,16px) 0}
+.lede{font-size:19px;line-height:1.7;margin:28px 0 0}
+.lede2{font-size:19px;line-height:1.7;margin:18px 0 0}
+.lede::first-letter{float:left;font:700 64px/.85 "Oswald",sans-serif;color:var(--cobre);margin:6px 10px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:30px 0 0}
+.kpis div{background:#fff;padding:16px}
+.kpis b{display:block;font:700 clamp(28px,4vw,36px)/1.1 "Oswald",sans-serif;color:var(--azul);white-space:nowrap}
+.kpis small{color:var(--mut);font:400 13px/1.4 "Inter",sans-serif}
+.ilu img{display:block;width:100%;height:auto}
+.ilu figcaption{font:400 13px "Inter",sans-serif;color:var(--mut);padding-top:8px}
+.heroc{margin:26px 0 0;padding:16px 14px 10px;background:var(--suave);border:1px solid var(--line)}
+.heroc .t{font:700 15px "Inter",sans-serif;margin:0 0 4px}
+.fig{position:relative;min-height:340px}.fig canvas{position:absolute;inset:0;width:100%;height:100%}
+.blk{max-width:1100px;margin:0 auto;padding:44px max(4vw,16px) 0}
+.blk.gris{background:var(--suave);max-width:none;padding-bottom:40px;margin-top:44px}
+.blk.gris>.in{max-width:1100px;margin:0 auto}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+.lg{display:flex;flex-wrap:wrap;gap:12px;font:400 13px "Inter",sans-serif;color:var(--mut);margin:8px 0}.lg i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.pc{background:#fff;border:1px solid var(--line);padding:16px 16px 14px;font:400 14px/1.5 "Inter",sans-serif}
+.pc h3{font:700 22px/1.1 "Oswald",sans-serif;text-transform:uppercase;margin:0}
+.pc .per{color:var(--mut);font-size:13px;margin:4px 0 10px}
+.pc dl{display:grid;grid-template-columns:auto auto;gap:4px 12px;margin:10px 0 0}
+.pc dt{color:var(--mut)}.pc dd{margin:0;text-align:right;font-weight:600;white-space:nowrap}
+.sem{display:flex;align-items:center;gap:10px;margin-top:4px}
+.sem .bar{flex:1;height:10px;background:#eef0e2;border-radius:5px;position:relative;overflow:hidden}
+.sem .bar span{position:absolute;inset:0 auto 0 0;border-radius:5px}
+.tag{font:700 12px "Inter",sans-serif;padding:3px 8px;border-radius:4px;white-space:nowrap}
+.tag.good{background:#e3f3d6;color:#2c5c0a}.tag.warn{background:#fbeec7;color:#6b4a00}.tag.crit{background:#f8dcd2;color:#7a2a12}
+.txt2 p,.txt2{font:400 17px/1.7 "Source Serif 4",Georgia,serif;max-width:76ch;margin:0 0 14px}
+.lect{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}.lect>div{border-left:4px solid #c7d40d;padding:4px 0 4px 14px}.lect h3{font:700 18px/1.2 "Oswald",sans-serif;text-transform:uppercase;margin:0 0 6px}.lect p{font:400 15px/1.6 "Inter",sans-serif;margin:0;color:#33403a}
+.met{font:400 14px/1.6 "Inter",sans-serif;color:var(--mut);max-width:72ch}
+.cta{display:inline-block;margin-top:14px;padding:12px 18px;background:var(--grad);border:1px solid #d5dc7a;border-radius:6px;font:600 15px "Inter",sans-serif;text-decoration:none;color:var(--ink)}
+.coment{max-width:860px;margin:40px auto 0;padding:28px max(4vw,16px) 0;border-top:1px solid var(--line)}
+.fuentes{max-width:1100px;margin:40px auto 0;padding:0 max(4vw,16px)}
+.flinks{list-style:none;padding:0;margin:10px 0 16px;display:grid;gap:8px}.flinks li{padding:10px 14px;border-left:4px solid #c7d40d;background:var(--suave)}.flinks a{font-weight:600;color:var(--ink);text-decoration:none}.flinks a:hover{text-decoration:underline}.flinks span{display:block;font-size:13px;color:var(--mut)}
+.vistas{font:500 14px "Inter",sans-serif;color:var(--mut);margin:6px 0 0}.vistas b{color:var(--ink)}
+.volver{display:inline-block;margin-top:14px;font:600 15px "Inter",sans-serif;color:var(--cobre);text-decoration:none}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0 0;font:500 14px "Inter",sans-serif}.share>span:first-child{color:var(--mut)}.share a,.share button{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font:600 13px "Inter",sans-serif;cursor:pointer}.share a:hover,.share button:hover{border-color:var(--ink)}.share .ok{color:#3f4c0a;font-size:13px}
+.hm{display:grid;grid-template-columns:44px repeat(12,1fr);gap:3px;font:600 11px "Inter",sans-serif;color:#5b6672}
+.hm .h{text-align:center;padding-bottom:2px}.hm .y{display:flex;align-items:center}
+.hm .c{aspect-ratio:1/1;border-radius:4px;cursor:pointer;border:2px solid transparent;transition:transform .15s}
+.hm .c.sel{border-color:#1b2016;transform:scale(1.08)}.hm .c.na{background:repeating-linear-gradient(45deg,#eef0e2,#eef0e2 3px,#fff 3px,#fff 6px);cursor:default}
+.hmleg{display:flex;align-items:center;gap:8px;font:400 12px "Inter",sans-serif;color:#5b6672;margin:10px 0 0}.hmleg i{flex:0 0 140px;height:10px;border-radius:5px;background:linear-gradient(90deg,#f4f6e4,#c7d40d 45%,#d0612c 80%,#8f3510)}
+.hmsel{font:600 14px "Inter",sans-serif;margin:8px 0 0;min-height:20px}
+.ciclo{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center}
+@media(max-width:760px){.ciclo{grid-template-columns:1fr}}
+#cy{width:100%;height:auto;max-width:560px;margin:0 auto;display:block}
+#cy .st{cursor:pointer}#cy .st circle.b{transition:r .25s,fill .25s}#cy .st.on circle.b{fill:#d0612c}#cy .st.on text.n{fill:#fff}
+.cpanel{background:#fff;border:1px solid var(--line);border-left:5px solid #d0612c;padding:18px 18px 16px;min-height:210px}
+.cpanel .m{font:700 12px "Inter",sans-serif;letter-spacing:.08em;color:#d0612c;margin:0}
+.cpanel h3{font:700 26px/1.1 "Oswald",sans-serif;text-transform:uppercase;margin:4px 0 8px}
+.cpanel p{font:400 16px/1.6 "Source Serif 4",Georgia,serif;margin:0}
+.cpanel .dato{display:flex;align-items:baseline;gap:10px;margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.cpanel .dato b{font:700 34px/1 "Oswald",sans-serif;color:#3f4c0a;white-space:nowrap}.cpanel .dato small{font:400 13px/1.4 "Inter",sans-serif;color:var(--mut)}
+.cpanel .nav2{display:flex;gap:8px;margin-top:14px}.cpanel .nav2 button{min-height:36px;padding:0 14px;border-radius:18px;border:1px solid var(--line);background:#fff;font:600 13px "Inter",sans-serif;cursor:pointer}
+.fig2{min-height:420px}
+.db svg{width:100%;height:auto;display:block}
+
+#cy .st .ico path{transition:stroke .25s}#cy .st.on .ico path{stroke:#fff;stroke-dasharray:1;animation:draw 1.1s ease-out both}
+#cy .st.on .ico{animation:bob 2.2s ease-in-out infinite}
+#cy .st circle.b{transform-box:fill-box;transform-origin:center}#cy .st.on circle.b{animation:pulse 2.2s ease-in-out infinite}
+#cy .st:hover circle.b{stroke:#d0612c}
+@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -3px}}
+@keyframes pulse{0%,100%{filter:drop-shadow(0 0 0 rgba(208,97,44,0))}50%{filter:drop-shadow(0 0 10px rgba(208,97,44,.55))}}
+@media(prefers-reduced-motion:reduce){#cy *{animation:none!important}}
+.blk .fig,.blk .db,.blk #rad{max-width:720px;margin-left:auto;margin-right:auto}
+.fig{min-height:0;height:270px}.fig2{height:330px;max-width:520px!important}
+.heroc{max-width:640px;margin-left:auto!important;margin-right:auto!important}
+.hm{max-width:520px;margin:0 auto;gap:2px}.hm .c{border-radius:3px}.hmleg,.hmsel{max-width:520px;margin-left:auto;margin-right:auto}
+#cy{max-width:430px}.ciclo{max-width:960px;margin:0 auto}.cpanel{min-height:0}.cpanel h3{font-size:22px}.cpanel .dato b{font-size:28px}
+.db{max-width:460px!important}
+.kpis{max-width:760px;margin-left:auto;margin-right:auto}
+.blk h2{font-size:clamp(24px,3.2vw,34px)}
+@media(max-width:600px){.fig{height:250px}#sc{min-height:0}.blk .fig:has(#sc){height:300px}.fig2{height:300px}}
+.claves{background:#f4f6e4;border-left:5px solid #c7d40d;padding:16px 18px 6px;margin:26px 0}
+.claves .ct{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#3f4c0a;margin:0 0 8px}
+.claves ul{margin:0;padding-left:18px}.claves li{font:400 16px/1.55 Inter,sans-serif;margin:0 0 10px}
+.sub3{font:700 clamp(21px,3vw,26px)/1.2 Oswald,sans-serif;text-transform:uppercase;margin:34px 0 10px;color:#1b2016}
+.lede2{font:400 18px/1.75 "Source Serif 4",Georgia,serif;margin:0 0 14px}
+.txt2 p{max-width:68ch;font:400 18px/1.7 "Source Serif 4",Georgia,serif;margin:0 0 16px}
+.cat .ci{width:22px;height:22px;vertical-align:-5px;margin-right:8px;color:#cf2f2b}
+.kpis .ki{float:right;width:30px;height:30px;fill:none;stroke:#c7a200;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+window.OneSignalDeferred=window.OneSignalDeferred||[];
+OneSignalDeferred.push(async function(OneSignal){
+  await OneSignal.init({appId:"ecaeba86-72ee-4277-9803-f3d34081e9bc",serviceWorkerPath:"OneSignalSDKWorker.js",serviceWorkerParam:{scope:"/"},notifyButton:{enable:false}});
+  const b=document.getElementById('bell');if(!b)return;
+  const upd=()=>{const on=OneSignal.Notifications.permission&&OneSignal.User.PushSubscription.optedIn;b.querySelector('.tx').textContent=on?'Avisos activados':'Recibir avisos';b.classList.toggle('on',!!on);};
+  upd();OneSignal.Notifications.addEventListener('permissionChange',upd);OneSignal.User.PushSubscription.addEventListener('change',upd);
+  b.onclick=async()=>{if(OneSignal.Notifications.permission){await OneSignal.User.PushSubscription.optIn();}else{await OneSignal.Notifications.requestPermission();}upd();};
+});
+</script>
+<style>
+.mast{background:radial-gradient(circle at 94% 55%,rgba(199,212,13,.38),rgba(219,227,100,.12) 18%,transparent 34%),#fff}
+.bell{--x:50%;--y:50%;position:relative;overflow:hidden;isolation:isolate;margin-left:auto;flex:none;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 18px;border-radius:999px;cursor:pointer;white-space:nowrap;
+font:600 14px "Inter",system-ui,sans-serif;color:#1b2016;-webkit-tap-highlight-color:transparent;
+background:linear-gradient(135deg,rgba(255,255,255,.62),rgba(255,255,255,.16) 55%,rgba(199,212,13,.22));
+-webkit-backdrop-filter:blur(14px) saturate(180%);backdrop-filter:blur(14px) saturate(180%);
+border:1px solid rgba(255,255,255,.75);
+box-shadow:inset 0 1px 1px rgba(255,255,255,.95),inset 0 -3px 8px rgba(122,135,0,.18),inset 0 0 0 1px rgba(170,180,20,.28),0 10px 28px -10px rgba(110,122,0,.55),0 2px 6px rgba(27,32,22,.08);
+transition:transform .35s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
+.bell::before{content:"";position:absolute;inset:1px 10% auto;height:48%;border-radius:999px;background:linear-gradient(rgba(255,255,255,.85),rgba(255,255,255,0));pointer-events:none;z-index:-1}
+.bell::after{content:"";position:absolute;inset:-40%;background:radial-gradient(circle at var(--x) var(--y),rgba(255,255,255,.75),transparent 28%);opacity:0;transition:opacity .3s;pointer-events:none;z-index:-1}
+.bell:hover::after{opacity:.6}
+.bell:hover{transform:translateY(-1px) scale(1.03)}
+.bell.press{transform:scale(.9);transition:transform .12s}
+.bell.jelly{animation:jelly .6s cubic-bezier(.34,1.56,.64,1)}
+.bell .ic{display:inline-block;transform-origin:50% 10%}
+.bell.jelly .ic{animation:ring .7s ease}
+.bell .rip{position:absolute;border-radius:50%;width:12px;height:12px;margin:-6px 0 0 -6px;background:radial-gradient(circle,rgba(255,255,255,.95),rgba(199,212,13,.45) 60%,transparent 70%);transform:scale(0);animation:rip .65s ease-out forwards;pointer-events:none;z-index:-1}
+.bell.on{color:#3f4c0a}
+@keyframes jelly{0%{transform:scale(.9)}30%{transform:scale(1.08,.94)}50%{transform:scale(.97,1.04)}70%{transform:scale(1.02,.99)}100%{transform:scale(1)}}
+@keyframes ring{0%,100%{transform:rotate(0)}15%{transform:rotate(18deg)}30%{transform:rotate(-16deg)}45%{transform:rotate(12deg)}60%{transform:rotate(-8deg)}75%{transform:rotate(4deg)}}
+@keyframes rip{to{transform:scale(22);opacity:0}}
+@media(max-width:700px){.mast .wrap{position:relative;padding-right:62px}.mast{background:radial-gradient(circle at 100% 0%,rgba(199,212,13,.3),transparent 26%),#fff}.bell{position:absolute;top:10px;right:12px;width:40px;min-height:40px;height:40px;padding:0;justify-content:center;gap:0}.bell .tx{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.bell .ic{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.bell,.bell .ic{animation:none!important;transition:none!important}}
+</style>
+<script>
+addEventListener('DOMContentLoaded',()=>{const b=document.getElementById('bell');if(!b)return;let ac=null;
+const snd=()=>{try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();const t=ac.currentTime,o=ac.createGain();o.gain.value=.22;o.connect(ac.destination);
+[[1318.5,0,.35],[1975.5,.0,.22],[2637,.06,.28]].forEach(([f,d,len])=>{const s=ac.createOscillator(),g=ac.createGain();s.type='sine';s.frequency.value=f;g.gain.setValueAtTime(0,t+d);g.gain.linearRampToValueAtTime(.5,t+d+.005);g.gain.exponentialRampToValueAtTime(.0001,t+d+len);s.connect(g);g.connect(o);s.start(t+d);s.stop(t+d+len+.02);});
+const n=ac.createBuffer(1,ac.sampleRate*.03,ac.sampleRate),c=n.getChannelData(0);for(let i=0;i<c.length;i++)c[i]=(Math.random()*2-1)*Math.exp(-i/(c.length*.15));const ns=ac.createBufferSource(),hp=ac.createBiquadFilter();hp.type='highpass';hp.frequency.value=3000;ns.buffer=n;ns.connect(hp);hp.connect(o);ns.start(t);}catch(e){}};
+b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.setProperty('--x',(e.clientX-r.left)/r.width*100+'%');b.style.setProperty('--y',(e.clientY-r.top)/r.height*100+'%');});
+b.addEventListener('pointerdown',e=>{b.classList.remove('jelly');b.classList.add('press');const r=b.getBoundingClientRect(),s=document.createElement('span');s.className='rip';s.style.left=(e.clientX-r.left)+'px';s.style.top=(e.clientY-r.top)+'px';b.appendChild(s);setTimeout(()=>s.remove(),700);snd();});
+const up=()=>{if(!b.classList.contains('press'))return;b.classList.remove('press');void b.offsetWidth;b.classList.add('jelly');};
+b.addEventListener('pointerup',up);b.addEventListener('pointerleave',up);b.addEventListener('animationend',e=>{if(e.animationName==='jelly')b.classList.remove('jelly');});});
+</script>
+<script data-goatcounter="https://elcentrodelmundo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>document.documentElement.classList.add('ecm-js');setTimeout(()=>document.querySelectorAll('.ilu img').forEach(i=>i.classList.add('ya')),7000)</script>
+<style>.ilu{overflow:hidden}.ilu img{transition:filter 2.2s cubic-bezier(.3,.6,.2,1),transform 2.8s cubic-bezier(.2,.7,.2,1)}.ecm-js .ilu img:not(.ya){filter:grayscale(1) brightness(1.7) contrast(.55) blur(5px);transform:scale(1.045)}</style>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600&display=swap" rel="stylesheet">
+<style>
+.ia{--tx:#1b2016;--mu:#5b6672;--ln:#e6e9d8;--cy:#d0612c;--li:#3f4c0a;--lf:#c7d40d}
+.ia .art{padding-bottom:20px}
+.ia .lede2{margin-top:18px}
+.red{position:relative;margin:26px 0 0;background:#f8faea;border:1px solid var(--ln)}
+.red canvas{display:block;width:100%;height:clamp(220px,40vw,380px)}
+.red .sys{position:absolute;left:14px;top:12px;font:600 11px/1 "JetBrains Mono",ui-monospace,monospace;letter-spacing:.16em;color:var(--li)}
+.red .sys i{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--lf);margin-right:8px;animation:lat 1.6s infinite}
+@keyframes lat{50%{opacity:.25}}
+.red figcaption{font:400 13px "Inter",sans-serif;color:var(--mu);padding:8px 12px;border-top:1px solid var(--ln);background:#fff}
+.hud{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--ln);border:1px solid var(--ln);margin:30px 0 10px}
+.hud div{background:#fff;padding:16px}
+.hud b{display:block;font:700 clamp(28px,4vw,34px)/1.1 "Oswald",sans-serif;color:#2f3a12;white-space:nowrap}
+.hud small{color:var(--mu);font:400 13px/1.4 "Inter",sans-serif}
+.q{font:700 clamp(22px,3.2vw,30px)/1.2 "Oswald",sans-serif;text-transform:uppercase;margin:52px 0 14px;color:var(--tx)}
+.q .n{display:block;font:600 12px/1 "JetBrains Mono",ui-monospace,monospace;color:var(--li);letter-spacing:.18em;margin-bottom:10px;text-transform:none}
+.q .n:before{content:"// "}
+.ct{color:#2f3a12;font-weight:600;text-decoration:none;white-space:nowrap;border-bottom:1px dotted var(--li)}
+.panel{margin:24px 0 20px;border:1px solid var(--ln);background:#fff;padding:16px 16px 12px;position:relative}
+.panel:before,.panel:after{content:"";position:absolute;width:10px;height:10px;border:2px solid var(--lf)}
+.panel:before{left:-1px;top:-1px;border-right:0;border-bottom:0}.panel:after{right:-1px;bottom:-1px;border-left:0;border-top:0}
+.ft{font:700 15px/1.3 "Inter",sans-serif;color:var(--tx);margin:0 0 10px}
+.ft span{font:600 11px "JetBrains Mono",ui-monospace,monospace;color:var(--li);letter-spacing:.12em;margin-right:8px}
+.src{font:400 12.5px/1.5 "Inter",sans-serif;color:var(--mu);margin:10px 0 0!important}
+.an{background:#f8faea;border-left:4px solid var(--lf);padding:12px 16px}
+.an b{color:#2f3a12}
+.svgw{width:100%}.svgw svg{display:block;width:100%;height:auto;overflow:visible}.svgw text{font-family:"Inter",sans-serif}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 8px}
+.chips button{font:500 12px "Inter",sans-serif;min-height:30px;padding:0 10px;border-radius:4px}
+.chips button.on{background:#3f4c0a;color:#fff;border-color:#3f4c0a}
+.tt{position:fixed;z-index:200;max-width:280px;background:#1b2016;color:#f4f6e4;font:400 13px/1.45 "Inter",sans-serif;padding:9px 11px;border-radius:6px;box-shadow:0 6px 18px rgba(0,0,0,.18);pointer-events:none;border-left:3px solid #c7d40d}.tt b{color:#fff}.tt i{color:#c9cfb0}
+.rings{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.ring{text-align:center}.ring svg{width:100%;max-width:170px;height:auto}
+.ring b{display:block;font:700 14px "Inter",sans-serif;color:var(--tx)}.ring small{font:400 12px/1.35 "Inter",sans-serif;color:var(--mu);display:block}
+.duo{display:grid;grid-template-columns:1fr 1.5fr;gap:18px;align-items:end}
+@media(max-width:640px){.duo{grid-template-columns:1fr}.rings{gap:4px}}
+.waf{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.wf h4{font:700 14px "Inter",sans-serif;margin:0 0 8px}.wf h4 b{color:#3f4c0a;font:700 24px "Oswald",sans-serif;margin-left:6px}.wf.ec h4 b{color:#d0612c}
+.wf .g{display:grid;grid-template-columns:repeat(10,1fr);gap:3px}
+.wf .g i{aspect-ratio:1;background:#eef1e0;border-radius:2px;transition:background .3s}
+.wf .g i.x{background:#3f4c0a}.wf.ec .g i.x{background:#d0612c}.wf .g i{cursor:pointer}.wf .g i:hover{outline:2px solid #c7d40d}
+.bal{margin:56px 0 0;border:1px solid var(--ln);border-top:4px solid var(--lf);padding:20px;background:#f8faea}
+.k{font:700 12px "Inter",sans-serif;letter-spacing:.14em;color:#6f7c00;margin:0 0 8px!important}
+.bal h2{font:700 clamp(22px,3vw,28px)/1.2 "Oswald",sans-serif;text-transform:uppercase;margin:0 0 14px}
+.bg{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px}
+.bg div{background:#fff;border:1px solid var(--ln);padding:12px}.bg b{font:700 15px "Inter",sans-serif;color:#2f3a12}.bg p{font:400 14.5px/1.55 "Inter",sans-serif;color:var(--mu);margin:4px 0 0}
+.met{margin-top:40px}.met p{font-size:15px;color:var(--mu)}
+.refs{margin-top:26px}.refs ol{padding-left:20px;margin:0}.refs li{font:400 14px/1.6 "Inter",sans-serif;color:var(--mu);margin:0 0 10px}
+.refs li:target{background:#f4f6e4}.refs a{color:#2f3a12;word-break:break-all}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .8s,transform .8s}.rv.on{opacity:1;transform:none}
+.draw{stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset 1.6s ease}.on .draw{stroke-dashoffset:0}
+.grow{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);transition:transform 1.1s cubic-bezier(.2,.8,.2,1)}.on .grow{transform:scaleX(1)}.grow.r{transform-origin:right center}
+@media (prefers-reduced-motion:reduce){.rv,.draw,.grow{transition:none!important;opacity:1;transform:none;stroke-dashoffset:0}}
+.radw{max-width:480px;margin:0 auto}
+@media(min-width:1000px){
+.colz{width:min(1100px,94vw);position:relative;left:50%;transform:translateX(-50%);display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:34px;margin:26px 0}
+.colz>figure.panel{grid-column:1;grid-row:1/3;margin:0;align-self:start}
+.colz>.ci{grid-column:2;grid-row:1;margin-top:0}
+.colz>.an{grid-column:2;grid-row:2;align-self:start;margin-top:4px}
+}
+</style>
+<style>.rng{width:100%;accent-color:#d0612c;margin:10px 0 2px}.hud{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}</style>
+<meta property="og:title" content="Una Navidad bajo tierra · El Centro del Mundo">
+<meta property="og:description" content="Manabí tiene el 9,4 % de la población del país y el 38,6 % de los fallecidos por las lluvias de El Niño. Datos oficiales.">
+<meta property="og:image" content="https://elcentrodelmundo.github.io/revista/img/manabi.jpg">
+<meta property="og:type" content="article">
+</head>
+<body>
+<header class="mast"><div class="wrap">
+<a class="logo" href="../" aria-label="El Centro del Mundo, portada"><svg viewBox="0 0 60 60" aria-hidden="true"><defs><linearGradient id="lg0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdfdf6"/><stop offset="1" stop-color="#c7d40d"/></linearGradient></defs><rect width="60" height="60" rx="12" fill="url(#lg0)"/><g fill="#1b2016" stroke="#1b2016" stroke-width="1" stroke-linejoin="round"><path d="M38.2,39.3L38.0,39.9L37.9,40.1L37.8,40.8L37.6,41.1L37.4,41.6L37.2,42.1L36.6,43.4L36.8,44.1L36.6,44.6L35.9,45.1L35.3,45.9L35.1,46.4L34.7,47.0L34.3,47.0L33.8,46.9L33.1,46.7L32.8,46.5L32.5,46.1L32.2,45.3L32.2,44.6L31.8,44.5L30.6,44.4L29.9,43.9L29.2,43.5L28.8,43.3L28.4,43.4L27.8,44.2L27.3,44.3L27.7,43.0L26.9,42.7L26.8,42.3L26.9,41.9L27.4,41.7L28.0,41.7L28.7,41.1L28.5,41.0L28.4,40.4L28.4,40.2L28.4,39.9L28.3,39.6L28.3,39.2L28.1,39.0L27.9,38.6L27.7,38.4L27.9,38.3L28.0,38.2L28.7,38.2L29.2,37.6L29.4,37.9L29.7,37.6L30.0,36.9L30.2,36.3L30.6,35.2L31.0,34.4L30.9,33.7L30.5,33.3L30.4,32.5L30.4,32.2L30.3,32.0L30.3,31.7L30.6,31.4L30.5,31.4L30.2,31.6L30.1,32.3L30.1,34.0L29.6,34.4L29.3,34.3L29.5,33.8L29.8,33.7L29.9,33.6L29.6,33.6L29.5,33.2L29.7,33.0L29.7,32.8L29.4,33.0L28.4,34.4L28.2,34.4L28.1,34.6L28.3,35.0L27.6,34.7L27.3,34.5L25.9,33.3L25.0,32.9L24.6,32.6L24.2,32.1L24.2,32.0L24.5,32.1L25.2,32.0L25.5,31.0L25.7,30.7L25.4,29.6L25.0,29.1L25.2,28.6L25.5,28.3L25.5,27.9L25.1,27.0L24.8,26.0L25.1,25.7L25.4,25.5L25.7,25.4L26.0,25.5L26.3,25.5L26.7,24.8L27.1,23.7L27.4,23.9L27.8,23.9L27.3,23.5L27.1,23.0L27.1,22.4L27.5,21.8L27.9,21.5L28.9,20.6L29.1,20.2L29.4,19.4L29.4,18.6L29.5,18.8L29.6,18.5L29.3,17.9L29.5,17.5L29.2,17.1L29.0,16.8L29.4,16.1L29.9,15.9L30.5,15.7L30.8,15.4L31.4,15.2L31.5,15.8L31.4,15.7L31.5,15.3L32.4,14.8L33.2,14.7L33.7,14.7L34.6,14.0L34.9,14.5L35.2,14.0L35.3,13.9L35.5,13.7L35.7,13.6L35.6,13.3L35.8,12.9L36.5,13.6L36.9,13.7L37.2,14.1L37.7,14.2L38.9,15.1L40.6,15.8L40.7,16.0L41.1,16.2L42.0,16.5L42.8,17.0L43.2,18.2L44.3,18.6L44.9,18.6L45.7,18.9L46.1,19.2L46.9,19.2L47.4,19.1L47.9,19.3L48.6,18.4L48.9,18.3L49.2,18.0L49.8,18.3L50.1,18.4L50.6,18.5L51.0,19.3L51.8,19.9L52.4,20.1L53.0,20.2L53.8,20.7L54.6,21.1L54.1,21.3L53.3,21.1L52.8,21.1L52.9,21.4L53.3,21.6L53.8,22.4L54.2,23.0L54.6,23.2L54.7,23.3L54.8,23.8L54.6,24.0L54.6,24.3L54.8,25.4L55,25.6L54.3,25.6L53.9,25.7L53.2,28.5L52.5,29.3L51.2,30.9L49.7,32.3L48.1,33.5L46.7,34.4L43.4,35.5L41.0,36.3L39.6,37.8L39.2,38.5L39.3,39.0L38.9,39.1L38.4,38.5L38.3,38.8Z"/><path d="M16.5,27.6L16.7,27.9L16.0,27.7L16.4,27.6ZM12.1,27.0L12.5,27.0L12.6,27.2L12.7,27.2L12.7,27.3L12.6,27.4L12.6,27.5L12.4,27.6L12.1,27.6L11.9,27.4L12.0,27.1ZM18.3,24.1L18.6,24.1L18.5,24.5L18.0,24.9L17.9,25.1L17.7,25.4L17.3,25.5L17.1,25.6L16.9,25.5L16.6,25.4L16.8,25.2L17.1,24.8L17.4,24.7L17.7,24.4L18.0,24.2L18.3,24.1ZM13.4,23.2L13.4,23.3L13.6,23.3L13.6,23.7L13.7,23.9L13.6,24.1L13.4,24.3L13.3,24.4L12.9,24.6L12.7,24.6L12.3,24.5L12.2,24.4L12.0,24.2L11.8,24.1L11.8,23.6L12.0,23.3L12.3,23.2L12.5,23.2L12.6,23.2L13.3,23.1L13.4,23.1ZM6.9,21.9L7.2,22.1L7.2,22.9L6.7,23.1L6.5,23.0L6.2,22.9L6.1,22.9L6.1,22.8L5.9,22.5L5.8,22.0L6.7,21.9L6.9,21.9ZM10.5,21.3L11.1,21.5L11.7,22.0L11.7,22.0L11.6,22.3L11.3,22.4L10.6,22.3L10.3,22.3L10.1,21.9L10.2,21.5L10.4,21.3L10.5,21.3ZM7.5,19.7L7.7,20.0L7.8,20.3L8.0,20.5L8.2,20.5L8.3,20.8L8.4,21.7L8.7,22.0L8.7,22.1L9.3,22.5L9.4,22.6L9.6,22.7L9.5,22.8L9.6,23.3L9.4,23.6L9.5,23.6L9.9,23.8L10.0,24.0L10.1,24.2L10.4,24.4L10.5,24.5L10.2,24.6L10.1,25.4L9.8,25.6L9.5,25.6L9.1,25.8L8.3,26.0L7.1,25.9L7.0,25.7L6.9,25.5L6.7,25.2L7.0,24.6L7.7,24.1L7.9,24.1L8.2,24.0L8.3,24.1L8.5,24.1L8.6,24.0L8.7,23.7L8.9,23.6L8.7,23.4L8.4,23.2L8.1,22.7L8.0,22.4L7.9,22.4L7.5,22.1L7.2,21.8L7.3,21.5L7.2,21.2L7.1,20.9L7.0,20.5L6.4,20.7L6.1,20.6L6.2,20.5L6.7,20.1L6.9,19.9L7.2,19.8L7.4,19.7ZM12.2,19.1L12.0,19.0L11.8,18.9L11.8,18.7L12.1,18.5L12.4,18.7L12.4,19.0ZM5.0,13.2L5,13.2L5.0,13.1Z"/></g><path d="M2 30.0 H58" stroke="#c7d40d" stroke-width="2"/><path d="M2 30.0 H58" stroke="#fdfdf6" stroke-width="0.8" stroke-dasharray="2 1.5"/></svg>
+<div><b>EL CENTRO DEL MUNDO</b><span>Blog para curiosos</span></div></a>
+<button type="button" class="bell" id="bell" aria-label="Recibir avisos de nuevas publicaciones"><span class="ic" aria-hidden="true">🔔</span><span class="tx">Recibir avisos</span></button>
+</div></header>
+<nav class="nav" aria-label="Secciones"><div class="wrap">
+<a href="../">Portada</a><a href="../#economia" class="on">Economía</a><a href="../#mineria">Minería</a><a href="../#finanzas-publicas">Finanzas públicas</a><a href="../#comercio-exterior">Comercio exterior</a><a href="../datos/">Datos</a>
+</div></nav>
+
+<main class="ia">
+<article class="art">
+<p class="cat">SOCIEDAD · CLIMA · ECONOMÍA</p>
+<h1 class="tit">Una Navidad bajo tierra</h1>
+<p class="meta">24 de diciembre de 2026 / Por <b>Freddy Ortega</b></p>
+<p class="pdfb"><a href="/pdf/manabi.pdf" data-goatcounter-click="pdf-manabi" download="Una Navidad bajo tierra en Manabí - El Centro del Mundo.pdf"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>¿Prefieres leerlo sin internet? <b>Descárgalo aquí en PDF</b><em class="pdfn" hidden></em></span></a></p>
+<figure class="ilu"><img src="../revista/img/manabi.jpg" alt="Una vivienda de ladrillo cubierta de lodo hasta las ventanas, con una lavadora volcada y troncos arrastrados por la corriente" loading="eager"><figcaption>Una vivienda cubierta de lodo tras las lluvias de diciembre de 2026 en Manabí.</figcaption></figure>
+<p class="lede">Lamentablemente, el viernes 18 de diciembre de 2026 la lluvia no paró en Manabí. Durante horas cayó sobre San Vicente, Manta, Jipijapa y Rocafuerte. Se desbordaron quebradas y ríos, y en las laderas la tierra bajó sobre casas de caña con familias adentro. Esa noche, muchas familias no buscaban regalos: buscaban a los suyos entre el lodo.</p>
+<p class="lede2">Hoy es 24 de diciembre. Según la Secretaría Nacional de Gestión de Riesgos, desde finales de agosto las lluvias de El Niño han dejado 88 fallecidos en el Ecuador, y 34 son de Manabí; 29 de ellos, de San Vicente (SNGR, 2026b). En muchas casas de la provincia la mesa de Nochebuena tiene una silla vacía, y en otras ya no hay mesa ni casa. Es una Navidad bajo tierra.</p>
+<p class="lede2">Duele decirlo, pero no fue una sorpresa. Este artículo no busca culpables con nombre propio. Busca entender, con datos oficiales y estudios académicos, qué se perdió, por qué golpea más a Manabí, cuánto tarda una provincia en levantarse y qué le cuesta al país.</p>
+
+<div class="hud">
+<div><b>34</b><small>fallecidos en Manabí desde agosto, 23 de ellos en cinco días</small></div>
+<div><b>65.202</b><small>personas impactadas en la provincia</small></div>
+<div><b>23.758</b><small>viviendas afectadas y 142 destruidas</small></div>
+<div><b>9,4&nbsp;%</b><small>de la población del país vive en Manabí</small></div>
+</div>
+
+<h2 class="q rv"><span class="n">01</span>¿Qué dejaron cinco días de lluvia?</h2>
+<div class="colz">
+<p class="ci">La Secretaría de Gestión de Riesgos publica cada día un informe de situación con la cuenta acumulada desde el 29 de agosto. Comparar el informe del 17 de diciembre, un día antes del golpe, con el del 22 permite ver cuánto se perdió en apenas cinco días (SNGR, 2026a, 2026b).</p>
+<figure class="panel rv">
+<figcaption class="ft"><span>FIG. 01</span>Cuánto subió el agua en cinco días</figcaption>
+<div class="chips" id="chAD"></div>
+<div id="antes" class="svgw"></div>
+<p class="src">Fuente: SNGR, informes de situación n.º 151 (17/12/2026, 15h30) y n.º 160 (22/12/2026, 09h38), acumulado desde el 29/08/2026. Cada recipiente se llena hasta el valor de cada fecha. Cambia de indicador y toca cada uno.</p>
+</figure>
+<p class="an"><b>Análisis.</b> Hasta el 17 de diciembre Manabí contaba 11 fallecidos en casi cuatro meses de lluvias. Cinco días después eran 34. Las personas impactadas pasaron de 35.625 a 65.202 y las viviendas afectadas, de 14.891 a 23.758. De los 25 fallecidos que sumó el país en esos días, 23 fueron manabitas.</p>
+</div>
+
+<h2 class="q rv"><span class="n">02</span>¿Por qué golpea más a Manabí?</h2>
+<div class="colz">
+<p class="ci">En Manabí vive el 9,4&nbsp;% de la población del país: 1.592.840 personas, según el Censo 2022 (INEC, 2023a). Si el daño se repartiera según la población, la provincia tendría cerca de 9 de cada 100 víctimas y viviendas dañadas. El informe del 22 de diciembre muestra otra cosa.</p>
+<figure class="panel rv">
+<figcaption class="ft"><span>FIG. 02</span>Lo que le toca a Manabí, de cada 100 en el país</figcaption>
+<div id="peso" class="svgw"></div>
+<p class="src">Fuente: SNGR (2026b) e INEC, Censo 2022. Cálculo propio: participación de Manabí en cada total nacional. Línea punteada: participación en la población. Cambia de indicador y toca la provincia.</p>
+</figure>
+<p class="an"><b>Análisis.</b> Manabí concentra el 38,6&nbsp;% de los fallecidos, el 55,7&nbsp;% de los heridos, el 42,8&nbsp;% de las viviendas destruidas y el 28,1&nbsp;% de las afectadas: entre tres y seis veces su peso en la población. Las lluvias cayeron sobre toda la Costa, pero el daño se concentró aquí.</p>
+</div>
+<div class="colz">
+<p class="ci">Parte de la respuesta está en las casas. Una vivienda sin alcantarillado ni red de agua está más cerca de la quebrada, depende de pozos y canales, y queda más expuesta cuando el agua baja con lodo. El Censo 2022 permite comparar a Manabí con el promedio nacional (INEC, 2023a, 2023b).</p>
+<figure class="panel rv">
+<figcaption class="ft"><span>FIG. 03</span>Cien casas: cuántas tienen servicios básicos</figcaption>
+<div id="serv" class="svgw"></div>
+<p class="src">Fuente: INEC, Censo de Población y Vivienda 2022. Las casas en blanco, con agua a los pies, no tienen el servicio. Cambia de servicio y toca cada casa.</p>
+</figure>
+<p class="an"><b>Análisis.</b> En el país, el 65,8&nbsp;% de las viviendas tiene alcantarillado; en Manabí, el 43,6&nbsp;%. El agua por red pública llega al 84,2&nbsp;% de las viviendas del país y al 61,1&nbsp;% de las manabitas. La lluvia es la misma: la diferencia está en qué tan preparadas están las casas que la reciben.</p>
+</div>
+
+<h2 class="q rv"><span class="n">03</span>¿Se pudo prever?</h2>
+<div class="colz">
+<p class="ci">El aviso existió. El comité técnico que estudia El Niño en el país advirtió, en su informe del 8 de diciembre, que Manabí estaba entre las zonas con mayor actividad de lluvias para el 19 y 20 de diciembre. Los cantones ya estaban en emergencia. La literatura explica por qué, aun así, la prevención llega tarde: con datos de Estados Unidos, Healy y Malhotra (2009) encontraron que los votantes premian al gobierno por el gasto de ayuda después del desastre, pero no por el de prevención, aunque cada dólar de prevención ahorra unos 15 de ayuda posterior. Prevenir no se ve; reconstruir, sí.</p>
+<figure class="panel rv">
+<figcaption class="ft"><span>FIG. 04</span>Diciembre de 2026: los avisos y el golpe</figcaption>
+<div id="tiempo" class="svgw"></div>
+<p class="src">Fuente: SNGR, informes de situación n.º 124 a 160 (declaratorias de emergencia y cifras acumuladas); CN-ERFEN, informe técnico del 8/12/2026. La lluvia se intensifica hacia el 18 de diciembre como esquema, no como medición. Toca cada hito.</p>
+</figure>
+<p class="an"><b>Análisis.</b> Entre la primera declaratoria cantonal, la de Chone el 2 de diciembre, y el golpe del 18 pasaron 16 días; entre el aviso técnico y el desastre, 10. El calendario muestra que hubo tiempo para alertar. Lo que no hubo fue suficiente tiempo, ni casas, para que alertar bastara.</p>
+</div>
+
+<h2 class="q rv"><span class="n">04</span>¿Cuánto tarda en levantarse?</h2>
+<div class="colz">
+<p class="ci">La recuperación no se mide en días. Después de El Niño de 1997–98, la pobreza rural de Manabí aumentó cerca de 8&nbsp;%, unas 35.000 personas más, y la provincia contó 4.337 viviendas dañadas o destruidas (Vos, Velasco y Labastida, 1999). A escala mundial, ese mismo Niño frenó el crecimiento de los países tropicales por más de cinco años (Callahan y Mankin, 2023). Manabí tiene su propia referencia reciente: el terremoto de abril de 2016.</p>
+<figure class="panel rv">
+<figcaption class="ft"><span>FIG. 05</span>La economía de Manabí antes y después del terremoto</figcaption>
+<div id="vab" class="svgw"></div>
+<p class="src">Fuente: BCE, cuentas regionales, citado en Puentes Solórzano, Valencia Macías y Tomalá Parrales (2026). VAB nominal de Manabí, millones de USD; se muestran los años que el estudio publica. Toca cada punto.</p>
+</figure>
+<p class="an"><b>Análisis.</b> En 2017, con el dinero de la reconstrucción, el valor agregado de Manabí llegó a su máximo: USD 6.212 millones. Cuando ese gasto terminó, la economía se encogió. En 2023, seis años después, todavía estaba un 5&nbsp;% por debajo de ese pico, aun en dólares corrientes. Para una provincia, levantarse toma años, no meses.</p>
+</div>
+
+<h2 class="q rv"><span class="n">05</span>¿Qué le cuesta al Ecuador?</h2>
+<div class="colz">
+<p class="ci">Manabí genera alrededor del 5&nbsp;% del valor agregado del país (Puentes Solórzano et al., 2026), y su peso se siente en la pesca, el atún y el campo de la Costa. Además, cada reconstrucción la paga el presupuesto nacional. En 2016 el Gobierno estimó la del terremoto en USD 3.344 millones, el 67&nbsp;% a cargo del sector público (Senplades, 2016).</p>
+<figure class="panel rv">
+<figcaption class="ft"><span>FIG. 06</span>El tamaño de una reconstrucción</figcaption>
+<div id="circ" class="svgw"></div>
+<p class="src">Fuentes: Senplades (2016); BCE, citado en Puentes Solórzano et al. (2026). El área de cada gota es proporcional al monto. Toca cada gota.</p>
+</figure>
+<p class="an"><b>Análisis.</b> La reconstrucción de 2016 equivalió a más de la mitad de todo lo que Manabí produjo en su mejor año. Hoy el país enfrenta El Niño con un estado de emergencia nacional y con 17 años seguidos de déficit fiscal. Cada dólar que no se invirtió en prevenir se paga después, multiplicado, en reconstruir.</p>
+</div>
+
+<section class="bal rv">
+<p class="k">BALANCE</p>
+<h2>Lo que deja esta Navidad</h2>
+<div class="bg">
+<div><b>Un golpe concentrado</b><p>Manabí tiene el 9,4&nbsp;% de la población, pero el 38,6&nbsp;% de los fallecidos del país.</p></div>
+<div><b>Casas más expuestas</b><p>Menos de la mitad de las viviendas manabitas tiene alcantarillado.</p></div>
+<div><b>Hubo avisos</b><p>El aviso técnico llegó 10 días antes; la prevención, no.</p></div>
+<div><b>Años para levantarse</b><p>Seis años después del terremoto, Manabí no volvía a su pico de 2017.</p></div>
+</div>
+</section>
+
+<section class="met">
+<p class="k">MÉTODO</p>
+<p>Las cifras de daños provienen de los informes de situación de la Secretaría Nacional de Gestión de Riesgos, acumuladas desde el 29 de agosto de 2026 y con corte al 22 de diciembre a las 09h38; pueden cambiar en informes posteriores. Las participaciones de Manabí son cálculos propios sobre esos totales y sobre la población del Censo 2022. Los servicios básicos son del Censo 2022 del INEC. El valor agregado provincial es del BCE, tal como lo publica el estudio citado. No se usan cifras de prensa ni proyecciones.</p>
+</section>
+
+<section class="refs" id="referencias">
+<p class="k">REFERENCIAS</p>
+<ol>
+<li>Callahan, C. W. y Mankin, J. S. (2023). Persistent effect of El Niño on global economic growth. <i>Science, 380</i>(6649), 1064–1069. <a href="https://doi.org/10.1126/science.adf2983" target="_blank" rel="noopener">https://doi.org/10.1126/science.adf2983</a></li>
+<li>Healy, A. y Malhotra, N. (2009). Myopic voters and natural disaster policy. <i>American Political Science Review, 103</i>(3), 387–406. <a href="https://doi.org/10.1017/S0003055409990104" target="_blank" rel="noopener">https://doi.org/10.1017/S0003055409990104</a></li>
+<li>INEC. (2023a). <i>Censo Ecuador 2022: resultados de Manabí</i>. Instituto Nacional de Estadística y Censos.</li>
+<li>INEC. (2023b). <i>A escala nacional el acceso a servicios básicos en el Ecuador revela un progreso gradual</i>. Instituto Nacional de Estadística y Censos.</li>
+<li>Puentes Solórzano, J., Valencia Macías, L. y Tomalá Parrales, M. (2026). Análisis comparativo del VAB del cantón Chone y del VAB de la provincia de Manabí. <i>Revista Científica y Arbitrada Eloy Alfaro de Economía y Gestión</i>, marzo 2026, 59–82.</li>
+<li>Secretaría Nacional de Gestión de Riesgos. (2026a). <i>Informe de situación n.º 151: lluvias, 29/08/2026 al 17/12/2026</i>.</li>
+<li>Secretaría Nacional de Gestión de Riesgos. (2026b). <i>Informe de situación n.º 160: lluvias, 29/08/2026 al 22/12/2026</i>.</li>
+<li>Senplades. (2016). <i>Evaluación de los costos de reconstrucción: terremoto del 16 de abril de 2016</i>. Secretaría Nacional de Planificación y Desarrollo.</li>
+<li>Vos, R., Velasco, M. y Labastida, E. (1999). <i>Economic and social effects of El Niño in Ecuador, 1997–1998</i> (POV-107). Banco Interamericano de Desarrollo.</li>
+</ol>
+</section>
+</article>
+</main>
+<div class="art" style="padding-top:0"><div class="share" aria-label="Compartir">
+<span>Compartir:</span>
+<button type="button" data-sh="native">Compartir</button>
+<a data-sh="wa" target="_blank" rel="noopener">WhatsApp</a>
+<a data-sh="fb" target="_blank" rel="noopener">Facebook</a>
+<a data-sh="x" target="_blank" rel="noopener">X</a>
+<button type="button" data-sh="copy">Copiar enlace</button>
+<span class="ok" aria-live="polite"></span>
+</div>
+<script>{const u=location.href.split('#')[0],t=document.title.split(' · ')[0];const e=encodeURIComponent;
+document.querySelectorAll('.share').forEach(b=>{const q=s=>b.querySelector('[data-sh="'+s+'"]');
+q('wa').href='https://wa.me/?text='+e(t+' '+u);q('fb').href='https://www.facebook.com/sharer/sharer.php?u='+e(u);q('x').href='https://twitter.com/intent/tweet?text='+e(t)+'&url='+e(u);
+const n=q('native');if(!navigator.share)n.remove();else n.onclick=()=>navigator.share({title:t,url:u}).catch(()=>{});
+q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{b.querySelector('.ok').textContent='Enlace copiado';}).catch(()=>{b.querySelector('.ok').textContent=u;});};});}</script>
+</div>
+
+
+
+<section class="coment" id="comentarios">
+<p class="cat">COMENTARIOS</p>
+<h2>¿Qué opinas?</h2>
+<p class="sub">¿Cómo se vive esta emergencia en tu cantón? Deja tu comentario con datos y respeto. Para comentar se inicia sesión con una cuenta gratuita de GitHub.</p>
+<script src="https://utteranc.es/client.js" repo="fredyaldairo-commits/finanzas-publicas-ecuador" issue-term="pathname" label="comentarios" theme="github-light" crossorigin="anonymous" async></script>
+</section>
+<p class="vistas" id="vistas" hidden>👁 <b id="vn"></b> lecturas</p>
+<script>fetch('https://elcentrodelmundo.goatcounter.com/counter/'+encodeURIComponent(location.pathname)+'.json').then(r=>r.ok?r.json():null).then(d=>{if(d&&d.count){document.getElementById('vn').textContent=d.count;document.getElementById('vistas').hidden=false;}}).catch(()=>{});</script>
+
+<a class="volver" href="../">← Volver a la portada</a>
+</div>
+
+<footer class="pie"><div class="wrap">
+<span class="tag">BLOG NO OFICIAL</span>
+<p class="lema">Dile sí a los datos, no al relato</p>
+<div class="cols">
+<div><b>EL CENTRO DEL MUNDO</b><p>Blog para curiosos.</p></div>
+<div><strong>Sobre el blog</strong><p>Blog con fines académicos y de divulgación: comunicar la economía del Ecuador de forma clara y plasmar ideas con datos públicos, gráficos y mapas.</p></div>
+<div><strong>¿Quieres publicar?</strong><p>¿Tienes un tema que te gustaría plasmar con evidencia? Escríbenos a <b>fredyaldairo@gmail.com</b> y lo trabajamos juntos. <a href="mailto:fredyaldairo@gmail.com?subject=Propuesta%20de%20publicaci%C3%B3n%20%E2%80%93%20El%20Centro%20del%20Mundo&body=Hola%2C%0A%0AQuiero%20proponer%20una%20publicaci%C3%B3n%20para%20El%20Centro%20del%20Mundo.%0A%0ANombre%3A%0ATema%3A%0ADatos%20que%20usar%C3%A9%20%28fuente%29%3A%0AResumen%20%283%20a%205%20l%C3%ADneas%29%3A%0A%0AGracias." style="color:inherit;font-weight:700">Escribir correo</a></p></div>
+<div><strong>Aviso</strong><p>No es un medio oficial ni representa a ninguna institución. Las proyecciones son ejercicios propios y se indican como tales.</p></div>
+</div></div></footer>
+
+
+<script>(()=>{
+/* Paleta del blog */
+const OL='#3f4c0a',LF='#c7d40d',OR='#d0612c',DR='#8f3510',SG='#9aa47a',PL='#e4ebb8',LN='#e6e9d8',MU='#5b6672',TX='#1b2016',BG='#f4f6e4';
+const EC=OR; /* Ecuador siempre en naranja */
+const NS='http://www.w3.org/2000/svg';
+const S=(t,a,p)=>{const e=document.createElementNS(NS,t);for(const k in a)if(a[k]!=null)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e;};
+const T=(p,x,y,s,a={})=>{const e=S('text',Object.assign({x,y,fill:MU},a),p);e.textContent=s;return e;};
+const fmt=(v,d=1)=>(+v).toFixed(d).replace('.',',');
+const svg=(el,W,H)=>{el.innerHTML='';return S('svg',{viewBox:`0 0 ${W} ${H}`,role:'img'},el);};
+const w=el=>Math.max(300,Math.min(el.clientWidth||700,760));
+const btns=(id,opts,cur,cb)=>{const el=document.getElementById(id);if(!el)return;el.innerHTML='';opts.forEach(([k,l])=>{const b=document.createElement('button');b.type='button';b.textContent=l;if(k===cur)b.className='on';b.onclick=()=>{el.querySelectorAll('button').forEach(z=>z.classList.toggle('on',z===b));cb(k);};el.appendChild(b);});};
+
+/* ---------- tooltip compartido ---------- */
+const tt=document.createElement('div');tt.className='tt';tt.hidden=true;document.body.appendChild(tt);
+const showT=(e,h)=>{tt.innerHTML=h;tt.hidden=false;const r=tt.getBoundingClientRect();let x=e.clientX+14,y=e.clientY+14;if(x+r.width>innerWidth-8)x=e.clientX-r.width-14;if(y+r.height>innerHeight-8)y=e.clientY-r.height-14;tt.style.left=Math.max(8,x)+'px';tt.style.top=Math.max(8,y)+'px';};
+const hideT=()=>{tt.hidden=true;};
+const tip=(el,h,on,off)=>{el.style.cursor='pointer';const H=()=>typeof h==='function'?h():h;
+el.addEventListener('pointerenter',e=>{showT(e,H());on&&on();});el.addEventListener('pointermove',e=>showT(e,H()));
+el.addEventListener('pointerleave',e=>{if(e.pointerType==='mouse'){hideT();off&&off();}});
+el.addEventListener('click',e=>{e.stopPropagation();showT(e,H());on&&on();});};
+document.addEventListener('click',hideT);addEventListener('scroll',()=>{if(!tt.hidden)hideT();},{passive:true});
+
+/* ---------- datos ---------- */
+const AD={fall:['Fallecidos',11,34],imp:['Personas impactadas',35625,65202],viv:['Viviendas afectadas',14891,23758]};
+const SH=[['Fallecidos',34,88],['Viviendas destruidas',142,332],['Viviendas afectadas',23758,84500],['Personas impactadas',65202,350483],['Heridos',49,88]];
+const POB=1592840/16938986*100;
+const SV=[['Alcantarillado',43.6,65.8],['Agua por red pública',61.1,84.2],['Recolección de basura',80.7,88.7],['Electricidad',96.2,97.5]];
+const HITOS=[[2,'Chone declara emergencia','Primera declaratoria cantonal de Manabí en diciembre (vigente hasta el 31/01/2027).'],[7,'Manta declara emergencia','Emergencia territorial en todo el cantón hasta el 7/03/2027.'],[8,'Aviso técnico','El CN-ERFEN advierte mayor actividad de lluvias en Manabí hacia el 19 y 20 de diciembre.'],[13,'Emergencia nacional','El país declara estado de emergencia por 90 días.'],[17,'11 fallecidos','Acumulado de Manabí desde el 29 de agosto (SitRep 151).'],[18,'El golpe','Lluvias intensas, desbordamientos y deslizamientos en varios cantones.'],[22,'34 fallecidos','Acumulado de Manabí (SitRep 160): 29 en San Vicente.']];
+const VAB=[[2007,2678.7],[2017,6212.3],[2022,5496.6],[2023,5903.5]];
+const mil=v=>Math.round(v).toLocaleString('es-EC').replace(/,/g,'.');
+
+/* ---------- agua: utilidades ---------- */
+const WA='#6f98ad',WD='#4b7891',WL='#dde9ee';
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ANIM=new Set();let raf=0;const loop=t=>{ANIM.forEach(f=>f(t));raf=ANIM.size?requestAnimationFrame(loop):0;};
+const anim=f=>{if(RM){f(0);return;}ANIM.add(f);if(!raf)raf=requestAnimationFrame(loop);};
+const waveD=(x0,x1,yv,t,amp=3,len=38)=>{let d=`M${x0},${yv}`;for(let x=x0;x<=x1+4;x+=4)d+=`L${x},${yv+Math.sin((x/len)*Math.PI*2+t/500)*amp}`;return d;};
+const ease=(a,b,k)=>a+(b-a)*k;
+/* gotas que caen dentro de un recorte */
+const rain=(g,W,H,n,clip,dens=()=>1)=>{const gg=S('g',{'clip-path':clip?`url(#${clip})`:null,'pointer-events':'none'},g);const D=[];
+for(let i=0;i<n;i++){const l=S('line',{stroke:WD,'stroke-width':1.3,'stroke-linecap':'round',opacity:.55},gg);D.push({l,x:Math.random()*W,y:Math.random()*H,v:2+Math.random()*2.5,on:Math.random()});}
+anim(t=>{const k=dens();D.forEach(d=>{d.y+=d.v*(RM?0:1);if(d.y>H){d.y=-10;d.x=Math.random()*W;d.on=Math.random();}const vis=d.on<k;d.l.setAttribute('x1',d.x);d.l.setAttribute('x2',d.x-1.5);d.l.setAttribute('y1',d.y);d.l.setAttribute('y2',d.y+9);d.l.setAttribute('opacity',vis?.55:0);});});return gg;};
+
+/* FIG 01 dos pluviómetros que se llenan */
+let ad='fall';const AST={lv:[0,0]};
+const antes=()=>{const el=document.getElementById('antes');if(!el)return;el.classList.add('vivo');const W=w(el),H=260,g=svg(el,W,H),[lb,a,b]=AD[ad],mx=b*1.12;
+const tw=Math.min(110,W*.22),th=170,top=38,cx=W<480?[W*.2,W*.8]:[W*.3,W*.7],vals=[a,b];
+const defs=S('defs',{},g);const waves=[],lvls=[];
+cx.forEach((c,i)=>{const id='tk'+i;const cp=S('clipPath',{id},defs);S('rect',{x:c-tw/2,y:top,width:tw,height:th,rx:10},cp);
+S('rect',{x:c-tw/2,y:top,width:tw,height:th,rx:10,fill:BG,stroke:TX,'stroke-width':1.5},g);
+for(let k=1;k<5;k++){const yy=top+th-k*th/5;S('line',{x1:c-tw/2,x2:c-tw/2+12,y1:yy,y2:yy,stroke:MU},g);}
+const wg=S('g',{'clip-path':`url(#${id})`},g);const body=S('rect',{x:c-tw/2,width:tw,fill:i?WA:'#a9c3cf'},wg);const wv=S('path',{fill:i?WA:'#a9c3cf'},wg);
+waves.push([wv,body,c]);rain(g,W,top+th,10,id,()=>i?1:.35);
+const tx=T(g,c,top-10,'',{'text-anchor':'middle','font-size':20,'font-weight':700,fill:i?WD:TX,'font-family':'Oswald,sans-serif'});lvls.push(tx);
+T(g,c,H-14,i?'22 de diciembre':'17 de diciembre',{'text-anchor':'middle','font-size':12,fill:TX});
+const hit=S('rect',{x:c-tw/2,y:top,width:tw,height:th,fill:'transparent'},g);tip(hit,`<b>${lb}</b><br>${i?'22':'17'} de diciembre: ${mil(vals[i])}`);});
+T(g,W/2,top+th/2-4,'+'+mil(b-a),{'text-anchor':'middle','font-size':15,'font-weight':700,fill:DR});T(g,W/2,top+th/2+13,'en cinco días',{'text-anchor':'middle','font-size':11});
+const tgt=vals.map(v=>v/mx),t0=performance.now(),from=AST.lv.slice();
+anim(t=>{const k=Math.min(1,(t-t0)/1600),e=1-Math.pow(1-k,3);waves.forEach(([wv,body,c],i)=>{const lv=ease(from[i],tgt[i],RM?1:e);AST.lv[i]=lv;const yv=top+th-lv*th;
+body.setAttribute('y',yv);body.setAttribute('height',th-(yv-top)+2);wv.setAttribute('d',waveD(c-tw/2,c+tw/2,yv,t+i*300)+`L${c+tw/2},${yv+6}L${c-tw/2},${yv+6}Z`);lvls[i].textContent=mil(vals[i]*(RM?1:e));});});};
+btns('chAD',[['fall','Fallecidos'],['imp','Personas impactadas'],['viv','Viviendas afectadas']],ad,k=>{ad=k;ANIM.clear();all();});
+
+/* FIG 02 Manabí se llena de agua */
+const MAN=[[0.37,-80.04],[0.07,-80.05],[-0.2,-80.27],[-0.47,-80.46],[-0.6,-80.43],[-0.8,-80.5],[-0.94,-80.73],[-1.06,-80.91],[-1.35,-80.75],[-1.56,-80.82],[-1.68,-80.81],[-1.66,-80.5],[-1.55,-80.2],[-1.35,-80.12],[-1.1,-79.93],[-0.85,-79.82],[-0.55,-79.62],[-0.3,-79.43],[0.02,-79.55],[0.25,-79.78]];
+let ps=0;const PST={lv:0};
+const peso=()=>{const el=document.getElementById('peso');if(!el)return;el.classList.add('vivo');const W=w(el),H=Math.round(Math.min(W*.95,440)),g=svg(el,W,H);
+const lat0=0.45,lat1=-1.75,lon0=-80.98,lon1=-79.38,sc=Math.min((W*.62)/(lon1-lon0),(H-40)/(lat0-lat1)),ox=12,oy=14,P=([la,lo])=>[ox+(lo-lon0)*sc,oy+(lat0-la)*sc];
+const pts=MAN.map(P),d='M'+pts.map(p=>p.join(',')).join('L')+'Z',ys=pts.map(p=>p[1]),yT=Math.min(...ys),yB=Math.max(...ys),hh=yB-yT,mw=(lon1-lon0)*sc+ox;
+const defs=S('defs',{},g),cp=S('clipPath',{id:'mnb'},defs);S('path',{d},cp);
+S('path',{d,fill:BG,stroke:TX,'stroke-width':1.5},g);
+let sea=`M${ox},${oy}`;S('path',{d:`M${ox-4},${P([0.4,-80.98])[1]}`},g);
+const wg=S('g',{'clip-path':'url(#mnb)'},g),body=S('rect',{x:0,width:mw+20,fill:WA,opacity:.85},wg),wv=S('path',{fill:WA,opacity:.85},wg);
+rain(g,mw+10,H,26,'mnb');
+const yPob=yB-POB/100*hh;S('line',{x1:ox,x2:mw+6,y1:yPob,y2:yPob,stroke:TX,'stroke-width':1.3,'stroke-dasharray':'5 4'},g);
+T(g,mw+10,yPob+4,W<480?`población: ${fmt(POB)} %`:`si fuera por población: ${fmt(POB)} %`,{'font-size':11,fill:TX});
+[['San Vicente',-0.6,-80.41],['Manta',-0.95,-80.72],['Portoviejo',-1.05,-80.45],['Chone',-0.7,-80.1],['Jipijapa',-1.35,-80.58]].forEach(([n,la,lo])=>{const [x,y]=P([la,lo]);S('circle',{cx:x,cy:y,r:3,fill:TX},g);T(g,x+5,y+4,n,{'font-size':10.5,fill:TX});});
+const [k,a,b]=SH[ps],v=a/b*100,lbl=T(g,mw+10,0,'',{'font-size':22,'font-weight':700,fill:WD,'font-family':'Oswald,sans-serif'}),sub=T(g,mw+10,0,'',{'font-size':11,fill:TX});
+const hit=S('path',{d,fill:'transparent'},g);tip(hit,()=>`<b>${k}</b><br>Manabí: ${mil(a)} de ${mil(b)} en el país<br>${fmt(v)} %, ${fmt(v/POB)} veces su peso en la población`);
+T(g,ox,H-6,'Silueta esquemática de Manabí',{'font-size':10.5});
+const t0=performance.now(),from=PST.lv;
+anim(t=>{const q=Math.min(1,(t-t0)/1800),e=1-Math.pow(1-q,3),lv=ease(from,v/100,RM?1:e);PST.lv=lv;const yv=yB-lv*hh;
+body.setAttribute('y',yv);body.setAttribute('height',yB-yv+4);wv.setAttribute('d',waveD(0,mw+20,yv,t)+`L${mw+20},${yv+6}L0,${yv+6}Z`);
+lbl.setAttribute('y',Math.min(yv+8,yB));lbl.textContent=fmt(lv*100)+' %';sub.setAttribute('y',Math.min(yv+24,yB+16));sub.textContent=k.toLowerCase();});};
+const pesoB=()=>{let el=document.getElementById('chPs');if(!el){el=document.createElement('div');el.className='chips';el.id='chPs';const t=document.getElementById('peso');t.parentNode.insertBefore(el,t);}btns('chPs',SH.map((s,i)=>[i,s[0]]),ps,k=>{ps=k;peso();});};
+pesoB();
+
+/* FIG 03 cien casas */
+let sv=0;
+const house=(g,x,y,s,f,st)=>S('path',{d:`M${x},${y+s*.45}L${x+s/2},${y}L${x+s},${y+s*.45}L${x+s*.86},${y+s*.45}L${x+s*.86},${y+s}L${x+s*.14},${y+s}L${x+s*.14},${y+s*.45}Z`,fill:f,stroke:st,'stroke-width':1},g);
+const serv=()=>{const el=document.getElementById('serv');if(!el)return;el.classList.add('vivo');const W=w(el),H=Math.round(Math.min(W*.66,350)),g=svg(el,W,H);
+const cell=Math.min((W/2-30)/10,(H-90)/10),[k,m,n]=SV[sv];
+[[m,'Manabí',OR],[n,'Ecuador',OL]].forEach(([v,s,c],q)=>{const ox=q?W/2+10:20,on=Math.round(v),wet=[];
+for(let i=0;i<100;i++){const r=Math.floor(i/10),cl=i%10,ok=i<on,x=ox+cl*cell,y=40+(9-r)*cell;
+const hs=house(g,x+1,y+1,cell-4,ok?c:'#fff',ok?'none':MU);if(!ok){const wl=S('path',{fill:'none',stroke:WD,'stroke-width':1.2},g);wet.push([wl,x+1,y+cell-3,cell-4]);}
+tip(hs,`<b>${s}</b><br>${k}: ${fmt(v)} % de las viviendas<br>${ok?'esta casa tiene el servicio':'esta casa no lo tiene'}`);}
+if(wet.length)anim(t=>wet.forEach(([p,x,y,s2],j)=>p.setAttribute('d',waveD(x,x+s2,y-2,t+j*90,1.2,s2/1.5))));
+T(g,ox,26,s,{'font-size':14,'font-weight':700,fill:c,'font-family':'Oswald,sans-serif'});T(g,ox+10*cell-2,26,fmt(v)+' %',{'text-anchor':'end','font-size':14,'font-weight':700,fill:c});});
+T(g,W/2,H-8,W<480?`Sin el servicio: ${100-Math.round(m)} en Manabí, ${100-Math.round(n)} en el país`:`${k}: de cada 100 casas, ${100-Math.round(m)} sin el servicio en Manabí y ${100-Math.round(n)} en el país`,{'text-anchor':'middle','font-size':12,fill:TX});};
+const servB=()=>{let el=document.getElementById('chSv');if(!el){el=document.createElement('div');el.className='chips';el.id='chSv';const t=document.getElementById('serv');t.parentNode.insertBefore(el,t);}btns('chSv',SV.map((s,i)=>[i,s[0]]),sv,k=>{sv=k;serv();});};
+servB();
+
+/* FIG 04 línea de tiempo */
+const tiempo=()=>{const el=document.getElementById('tiempo');if(!el)return;const W=w(el),sm=W<520,H=sm?HITOS.length*52+30:270,g=svg(el,W,H);
+if(sm){const x0=60;S('line',{x1:x0,x2:x0,y1:14,y2:H-14,stroke:LN,'stroke-width':3},g);
+HITOS.forEach(([d,t,s],i)=>{const yy=26+i*52,hot=d>=18,c=S('circle',{cx:x0,cy:yy,r:hot?10:7,fill:hot?OR:d===8?OL:SG,stroke:'#fff','stroke-width':2},g);T(g,x0-16,yy+4,d+' dic',{'text-anchor':'end','font-size':11,fill:TX,'font-weight':700});
+T(g,x0+18,yy+5,t,{'font-size':12.5,fill:hot?OR:TX,'font-weight':700});tip(c,`<b>${d} de diciembre</b><br>${s}`);});return;}
+const x=d=>30+(d-1)/22*(W-60),yy=120;el.classList.add('vivo');{const gg=S('g',{'pointer-events':'none'},g),D=[];for(let i=0;i<70;i++){const l=S('line',{stroke:WD,'stroke-width':1.2,'stroke-linecap':'round'},gg);D.push({l,x:30+Math.random()*(W-60),y:Math.random()*90,v:2+Math.random()*2});}anim(t=>D.forEach(o=>{o.y+=o.v;if(o.y>yy-12){o.y=0;o.x=30+Math.random()*(W-60);}const day=1+(o.x-30)/(W-60)*22,p=day<8?.15:day<18?.15+(day-8)/10*.6:day<20?1:.5;o.l.setAttribute('x1',o.x);o.l.setAttribute('x2',o.x-1.2);o.l.setAttribute('y1',o.y);o.l.setAttribute('y2',o.y+7);o.l.setAttribute('opacity',Math.random()<p?.6:0);}));}
+S('line',{x1:x(1),x2:x(23),y1:yy,y2:yy,stroke:LN,'stroke-width':3},g);
+[1,8,15,22].forEach(d=>T(g,x(d),yy+22,d+' dic',{'text-anchor':'middle','font-size':11}));
+S('rect',{x:x(8),y:yy-6,width:x(18)-x(8),height:12,fill:LF,opacity:.55},g);T(g,(x(8)+x(18))/2,H-8,'10 días entre el aviso técnico y el golpe',{'text-anchor':'middle','font-size':11.5,fill:OL,'font-weight':700});
+S('path',{d:`M${x(8)},${H-30}L${x(8)},${H-24}L${x(18)},${H-24}L${x(18)},${H-30}`,fill:'none',stroke:OL,'stroke-width':1.2},g);
+const LY=[-78,62,-46,90,-78,62,-46];
+HITOS.forEach(([d,t,s],i)=>{const hot=d>=18,ly=yy+LY[i];
+S('line',{x1:x(d),x2:x(d),y1:yy,y2:LY[i]<0?ly+6:ly-14,stroke:hot?OR:SG,'stroke-width':1},g);
+const c=S('circle',{cx:x(d),cy:yy,r:hot?10:7,fill:hot?OR:d===8?OL:SG,stroke:'#fff','stroke-width':2},g);
+T(g,x(d),ly,t,{'text-anchor':d<4?'start':d>20?'end':'middle','font-size':11.5,fill:hot?OR:TX,'font-weight':700});tip(c,`<b>${d} de diciembre</b><br>${s}`);});};
+
+/* FIG 05 VAB */
+const vab=()=>{const el=document.getElementById('vab');if(!el)return;const W=w(el),H=Math.round(Math.min(W*.6,300)),m={l:50,r:24,t:30,b:30},g=svg(el,W,H),x=a=>m.l+(a-2007)/16*(W-m.l-m.r),y=v=>m.t+(7000-v)/5000*(H-m.t-m.b);
+[2000,3000,4000,5000,6000,7000].forEach(v=>{S('line',{x1:m.l,x2:W-m.r,y1:y(v),y2:y(v),stroke:LN},g);T(g,m.l-6,y(v)+4,mil(v),{'text-anchor':'end','font-size':11});});
+[2007,2011,2016,2020,2023].forEach(a=>T(g,x(a),H-8,a,{'text-anchor':'middle','font-size':11}));
+S('line',{x1:x(2016.3),x2:x(2016.3),y1:m.t-10,y2:H-m.b,stroke:DR,'stroke-width':1.5,'stroke-dasharray':'4 3'},g);T(g,x(2016.3)-6,m.t-14,'terremoto, abril 2016',{'text-anchor':'end','font-size':11,fill:DR,'font-weight':700});
+S('line',{x1:x(2017),x2:W-m.r,y1:y(6212.3),y2:y(6212.3),stroke:OR,'stroke-width':1,'stroke-dasharray':'2 3'},g);
+S('path',{d:'M'+VAB.map(([a,v])=>x(a)+','+y(v)).join('L'),fill:'none',stroke:SG,'stroke-width':2,'stroke-dasharray':'6 4'},g);
+VAB.forEach(([a,v],i)=>{const hot=a===2017||a===2023,c=S('circle',{cx:x(a),cy:y(v),r:hot?8:6,fill:hot?OR:OL,stroke:'#fff','stroke-width':2},g);
+T(g,x(a)+(a===2023?-10:a===2007?10:0),y(v)+(a===2022?22:-14),mil(v),{'text-anchor':a===2023?'end':a===2007?'start':'middle','font-size':12,'font-weight':700,fill:hot?OR:TX});
+tip(c,`<b>${a}</b><br>VAB de Manabí: USD ${mil(v)} M${a===2023?'<br>5 % por debajo del pico de 2017':''}`);});
+T(g,x(2019.4),y(6212.3)+16,'pico de 2017',{'text-anchor':'middle','font-size':10.5,fill:OR});};
+
+/* FIG 06 gotas */
+const drop=(cx,cy,r)=>`M${cx},${cy-r*1.55}C${cx+r*.35},${cy-r*.9} ${cx+r},${cy-r*.4} ${cx+r},${cy+r*.1}A${r},${r} 0 0 1 ${cx-r},${cy+r*.1}C${cx-r},${cy-r*.4} ${cx-r*.35},${cy-r*.9} ${cx},${cy-r*1.55}Z`;
+const circ=()=>{const el=document.getElementById('circ');if(!el)return;el.classList.add('vivo');const W=w(el),H=Math.round(Math.min(W*.62,320)),g=svg(el,W,H);
+const D=[['VAB de Manabí, 2017','su mejor año',6212.3,'#a9c3cf'],['Reconstrucción 2016','costo estimado',3344,WA],['A cargo del Estado','67 %',2253,WD]];
+const k=(H*.3)/Math.sqrt(6212.3),rs=D.map(d=>Math.sqrt(d[2])*k),tot=rs.reduce((s,r)=>s+2*r,0)+(W<480?90:40),sc=Math.min(1,(W-20)/tot);let cx=(W-tot*sc)/2;const items=[];
+D.forEach(([t,s2,v,c],i)=>{const r=rs[i]*sc;cx+=r;const cy=H/2+10,p=S('path',{d:drop(cx,cy,r),fill:c},g);items.push([p,cx,cy,r]);
+S('path',{d:`M${cx-r*.45},${cy-r*.2}Q${cx-r*.5},${cy-r*.75} ${cx-r*.12},${cy-r*1.1}`,fill:'none',stroke:'#fff','stroke-width':Math.max(1.5,r*.06),opacity:.6,'stroke-linecap':'round'},g);
+T(g,cx,cy+r*.25,'$'+mil(v)+' M',{'text-anchor':'middle','font-size':Math.max(11,r*.24),'font-weight':700,fill:i?'#fff':TX});
+T(g,cx,cy+r+20,W<480?t.replace('VAB de Manabí, 2017','VAB 2017').replace('Reconstrucción 2016','Reconstrucción').replace('A cargo del Estado','Estado'):t,{'text-anchor':'middle','font-size':11.5,fill:TX,'font-weight':700});T(g,cx,cy+r+34,s2,{'text-anchor':'middle','font-size':10.5});
+tip(p,`<b>${t}</b><br>USD ${mil(v)} millones${i?`<br>${fmt(v/6212.3*100,0)} % del VAB manabita de 2017`:''}`);cx+=r+(W<480?45:20)*sc;});
+anim(t=>items.forEach(([p,x,y,r],i)=>p.setAttribute('transform',`translate(0,${Math.sin(t/700+i)*2})`)));};
+
+const all=()=>{ANIM.clear();antes();peso();serv();tiempo();vab();circ();};
+all();let rz;addEventListener('resize',()=>{clearTimeout(rz);rz=setTimeout(all,200);});
+})();
+</script>
+<script src="../revista/lectura.js?v=1"></script>
+<script src="../revista/dibujar.js?v=1"></script>
+<script src="../revista/saludo.js?v=2"></script>
+<script src="../revista/guia.js?v=1"></script>
+<script src="../revista/navidad.js?v=7"></script>
+<script>fetch('https://elcentrodelmundo.goatcounter.com/counter/pdf-manabi.json').then(r=>r.ok?r.json():null).then(d=>{const e=document.querySelector('.pdfn');if(e&&d&&d.count&&d.count!=='0'){e.textContent=' · '+d.count+(d.count==='1'?' descarga':' descargas');e.hidden=false;}}).catch(()=>{});</script>
+</body>
+</html>

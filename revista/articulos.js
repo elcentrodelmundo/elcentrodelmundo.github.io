@@ -3,6 +3,16 @@
 // secciones válidas: "Economía", "Minería", "Finanzas públicas", "Comercio exterior", "Datos"
 window.ARTICULOS = [
   {
+    titulo: "Una Navidad bajo tierra",
+    secciones: ["Economía", "Datos"],
+    fecha: "24 de diciembre de 2026",
+    autor: "Freddy Ortega",
+    resumen: "Las lluvias de El Niño dejaron 34 fallecidos en Manabí: la provincia tiene el 9,4% de la población del país y el 38,6% de las víctimas. Qué se perdió, por qué golpea más a Manabí, si se pudo prever y cuánto tarda en levantarse, con datos de la SNGR, el INEC y el BCE.",
+    url: "/manabi/",
+    portada: "navidad",
+    imagen: "/revista/img/manabi.jpg"
+  },
+  {
     titulo: "Sube el sueldo, ¿y los precios?",
     secciones: ["Economía", "Datos"],
     fecha: "19 de diciembre de 2026",
