@@ -51,3 +51,4 @@ button.on{border-color:var(--ink);background:var(--ink);color:#fff}
 .pdfb a b{color:#3f4c0a;font-weight:700}
 .pdfb a svg{color:#3f4c0a;flex:none}
 .pdfb a:hover{background:#e4ebb8}
+.pdfb a .pdfn{font-style:normal;color:#5b6672;font-weight:500}

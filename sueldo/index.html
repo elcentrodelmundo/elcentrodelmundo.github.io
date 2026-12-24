@@ -7,7 +7,7 @@
 <meta name="description" content="El salario básico sube a USD 500 en 2027. ¿La inflación se lo come? Sueldo, precios e informalidad en el Ecuador dolarizado, comparado con América Latina y los países nórdicos. Datos oficiales 2001–2025. Por Freddy Ortega.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../revista/estilo.css?v=13">
+<link rel="stylesheet" href="../revista/estilo.css?v=14">
 <style>
 .art{max-width:860px;margin:0 auto;padding:34px max(4vw,16px) 0}
 .lede{font-size:19px;line-height:1.7;margin:28px 0 0}
@@ -199,7 +199,7 @@ b.addEventListener('pointerup',up);b.addEventListener('pointerleave',up);b.addEv
 <p class="cat">ECONOMÍA · TRABAJO · DATOS</p>
 <h1 class="tit">Sube el sueldo, ¿y los precios?</h1>
 <p class="meta">19 de diciembre de 2026 / Por <b>Freddy Ortega</b></p>
-<p class="pdfb"><a href="/pdf/sueldo.pdf" download="El salario básico y los precios en el Ecuador - El Centro del Mundo.pdf"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>¿Prefieres leerlo sin internet? <b>Descárgalo aquí en PDF</b></span></a></p>
+<p class="pdfb"><a href="/pdf/sueldo.pdf" data-goatcounter-click="pdf-sueldo" download="El salario básico y los precios en el Ecuador - El Centro del Mundo.pdf"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M4 19h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>¿Prefieres leerlo sin internet? <b>Descárgalo aquí en PDF</b><em class="pdfn" hidden></em></span></a></p>
 
 <figure class="ilu" style="margin:26px 0 0"><img src="../revista/img/sueldo.jpg" alt="Dibujo a tinta: una etiqueta de precio convertida en monstruo, con colmillos y una flecha que sube, le arrebata una moneda de dólar a un trabajador asustado frente a un carrito de compras" width="1400" height="788"><figcaption>El monstruo de los precios: cuando sube el sueldo, ¿se lo comen los precios? Ilustración generada con IA.</figcaption></figure>
 
@@ -471,5 +471,6 @@ document.getElementById('paises').innerHTML=PA.map(([n,t,k])=>`<div class="pa"><
 <script src="../revista/lectura.js?v=1"></script>
 <script src="../revista/dibujar.js?v=1"></script>
 <script src="../revista/navidad.js?v=7"></script>
+<script>fetch('https://elcentrodelmundo.goatcounter.com/counter/pdf-sueldo.json').then(r=>r.ok?r.json():null).then(d=>{const e=document.querySelector('.pdfn');if(e&&d&&d.count&&d.count!=='0'){e.textContent=' · '+d.count+(d.count==='1'?' descarga':' descargas');e.hidden=false;}}).catch(()=>{});</script>
 </body>
 </html>

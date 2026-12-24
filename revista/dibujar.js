@@ -13,7 +13,7 @@ const st=document.createElement('style');
 st.textContent='.lt{opacity:0}.lt.v{opacity:1}.rv{opacity:1!important;transform:none!important}';
 document.head.appendChild(st);
 const ZONA='article,.blk,main';
-const fuera=e=>e.closest('header,nav,footer,.coment,.share,.tt,.lectura,.chips,button,.ilu,.cat');
+const fuera=e=>e.closest('header,nav,footer,.coment,.share,.tt,.lectura,.chips,button,.ilu,.cat,.vivo');
 const cl=v=>v<0?0:v>1?1:v;
 
 /* ---- gráficos ---- */
