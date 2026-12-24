@@ -136,6 +136,7 @@ b.addEventListener('pointerup',up);b.addEventListener('pointerleave',up);b.addEv
 <script>{const it=[...document.querySelectorAll('.acc-i')];if(it.length){const on=i=>it.forEach((e,j)=>e.classList.toggle('on',j===i));on(0);
 it.forEach((e,i)=>{e.addEventListener('mouseenter',()=>{if(matchMedia('(hover:hover)').matches)on(i);});e.addEventListener('click',ev=>{if(!e.classList.contains('on')){ev.preventDefault();on(i);}});e.addEventListener('focus',()=>on(i));e.addEventListener('keydown',ev=>{if(ev.key==='ArrowRight'||ev.key==='ArrowDown'){ev.preventDefault();it[(i+1)%it.length].focus();}if(ev.key==='ArrowLeft'||ev.key==='ArrowUp'){ev.preventDefault();it[(i-1+it.length)%it.length].focus();}});});
 document.querySelectorAll('.acc-n').forEach(n=>fetch('https://elcentrodelmundo.goatcounter.com/counter/pdf-'+n.dataset.n+'.json').then(r=>r.ok?r.json():null).then(d=>{if(d&&d.count&&d.count!=='0'){n.textContent=d.count+(d.count==='1'?' descarga':' descargas');n.hidden=false;}}).catch(()=>{}));}}</script>
+<script src="../revista/saludo.js?v=1"></script>
 <script src="../revista/navidad.js?v=7"></script>
 </body>
 </html>
